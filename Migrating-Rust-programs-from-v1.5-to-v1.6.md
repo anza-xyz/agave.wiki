@@ -1,6 +1,6 @@
 The v1.6 release line requires some minor changes to Rust program source that previously used v1.5.14 or earlier.  These changes can be made with a ~v1.5.15 release as well, to prepare your program for the upgrade to v1.6.
 
-As reference, https://github.com/solana-labs/example-helloworld/pull/158/files updates the helloworld example to 1.5.15 in preparation for a future upgrade to v1.6.
+As reference, https://github.com/solana-labs/example-helloworld/pull/158/files makes the necessary changes to the helloworld example 
 
 #### Remove the explicit tokio dependency from your program crate
 1. Edit your Cargo.toml and remove the `tokio = { version = "0.3", features = ["macros"]}` from your `[dev-dependencies]`. A compatible tokio can now be imported from program-test with a `use solana_program_test::tokio;` statement. 
