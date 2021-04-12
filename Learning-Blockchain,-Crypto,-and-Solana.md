@@ -4,6 +4,10 @@ Understanding Solana benefits from an understanding of Blockchain and Cryptocurr
 
 Many videos on learning Crypto in general, plus extensive articles/readings further down on the page.
 
+## [Solana's 8 Innovations](https://medium.com/solana-labs/7-innovations-that-make-solana-the-first-web-scale-blockchain-ddc50b1defda)
+
+Anatoly wrote up a bunch of articles about Solana's technology innovations.  Very useful to get an overview of what those technologies are.
+
 ## [Programming on Solana](https://paulx.dev/blog/2021/01/14/programming-on-solana-an-introduction/)
 
 Writing smart contracts (programs) is a core concept of Solana.  This page shows how to setup and write a program that runs on Solana.
