@@ -2,7 +2,7 @@ When a unit test is failing, running it inside a debugger is a useful tool to ha
 
 ## Procedure
 
-1. Build the code in debug mode (debug mode is the default mode)
+1. Build the code in debug mode (debug mode is the default mode for `cargo build`)
     - This is obvious, but worthwhile to mention.  It's likely that the code has already built and the tests have been run, which prompted the reason to run the test(s) in a debugger.
 1. Locate the binary to debug
     - The unit test binaries are in `target/debug/deps`.
