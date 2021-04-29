@@ -1,0 +1,33 @@
+# Logging
+Although it isn't the most advanced procedure, sometimes logging a variable to the screen is sufficient to solve a problem. The following outlines how to add logging statements to a desired test.
+
+### Procedure
+1. Make sure the following line of code is at the top of your test to “route” log statements to terminal:
+`solana_logger::setup()`
+
+1. Add any of the following statements to display whatever information you'd like:
+`error!(), info!(), warn!(), debug!(), trace!()`
+   - Note that the codebase contains these statements which will also be displayed on screen. As such, if you want to reduce "noise", it may be preferable to choose a higher level (error or info).
+
+1. Set the `RUST_LOG` environment variable, making sure to choose a level equal to or lower than the statement in previous step.
+   - For example: `export RUST_LOG=solana=error`
+   - The level can also be specified for a single command: `RUST_LOG=solana=error cargo test your_desired_test`
+
+For more info, check out the official documentation: https://docs.rs/log/latest/log/index.html
+
+# Debugger
+Running a failing unit test inside a debugger provides much more detail, and is a useful tool to have in your tool belt. The following outlines the process for setting up and running unit tests with `rust-lldb`.
+
+### Procedure
+
+1. Build the code in debug mode (debug mode is the default mode for `cargo build`)
+    - This is obvious, but worthwhile to mention.  It's likely that the code has already built and the tests have been run, which prompted the reason to run the test(s) in a debugger.
+1. Locate the binary to debug
+    - The unit test binaries are in `target/debug/deps`.
+    - Binaries have a hash appended as a string to the end of the binary's filename.
+1. Launch `rust-lldb`
+    - `$ rust-lldb target/debug/deps/solana_binary_to_debug-SOMEHASH`
+1. Set a breakpoint
+    - `(lldb) breakpoint set -r test_name_here`
+1. Run
+    - `(lldb) run -- test_name_here`
