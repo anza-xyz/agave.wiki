@@ -6,5 +6,6 @@ Since the Solana codebase is in [Rust](https://www.rust-lang.org), it's importan
 - [Programming Rust](https://www.oreilly.com/library/view/programming-rust/9781491927274/) is a well-written book, full of useful examples beyond the basic examples of _The_ Book
 - [Rust Language Cheat Sheet](https://cheats.rs/)
 - [Rust Memory Container Cheat Sheet](https://github.com/usagi/rust-memory-container-cs)
+- [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 
 For even more, including podcasts/videos/etc, check out: [Where to go to learn Rust in 2021](https://loige.co/where-to-go-to-learn-rust-in-2021/).
