@@ -4,6 +4,7 @@ Since the Solana codebase is in [Rust](https://www.rust-lang.org), it's importan
 - [Rust By Example](https://doc.rust-lang.org/stable/rust-by-example/)
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 - [Programming Rust](https://www.oreilly.com/library/view/programming-rust/9781491927274/) is a well-written book, full of useful examples beyond the basic examples of _The_ Book
+- Coming from C++/C#/C/Java and want to learn Rust through building an application? [This one is for you](https://fasterthanli.me/articles/i-am-a-java-csharp-c-or-cplusplus-dev-time-to-do-some-rust).
 - [Rust Language Cheat Sheet](https://cheats.rs/)
 - [Rust Memory Container Cheat Sheet](https://github.com/usagi/rust-memory-container-cs)
 - [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
