@@ -11,7 +11,8 @@ Although it isn't the most advanced procedure, sometimes logging a variable to t
 
 1. Set the `RUST_LOG` environment variable, making sure to choose a level equal to or lower than the statement in previous step.
    - For example: `export RUST_LOG=solana=error`
-   - The level can also be specified for a single command: `RUST_LOG=solana=error cargo test your_desired_test`
+   - The level can also be specified for a single command: `RUST_LOG=solana=error cargo test your_test`
+   - The level can also be specified on a per-crate basis, such as: `RUST_LOG=solana_ledger=trace,solana_core=info cargo test your_test`
 
 For more info, check out the official documentation: https://docs.rs/log/latest/log/index.html
 
