@@ -19,3 +19,8 @@ This README is specific to a hackathon, but it does contain a bunch of resources
 ## The [Solana Docs](https://docs.solana.com)
 
 The Solana docs themselves are a good resource to learn about Solana.  Presented more as a reference.
+
+## The [Solana Cookbook](https://solanacookbook.com/)
+
+To quote the cookbook directly:
+> The Solana Cookbook is a developer resource that provides the essential concepts and recipes for building applications on Solana.
