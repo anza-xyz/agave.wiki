@@ -6,7 +6,13 @@ Incremental Snapshots are a means to speedup validator startup when needing to b
 
 ## How to Enable
 
-To enable incremental snapshots, ensure you are running v1.9.0 or later, then add `--incremental-snapshots` to your validator args.
+### For v1.9
+
+To enable incremental snapshots, add `--incremental-snapshots` to your validator args.
+
+### For v1.10 and later
+
+Incremental snapshots are enabled by default. To disable, use `--no-incremental-snapshots`.
 
 ## Configuration
 
@@ -40,6 +46,6 @@ For example, if the known validators have a full snapshot at slot 700,000 and an
 
 ### Q: Why am I downloading full snapshots all the time?
 
-* A0: Ensure you have v1.9.0 and enabled incremental snapshots (see How to Enable)
+* A0: Ensure you have v1.9 or later, and have enabled incremental snapshots (see How to Enable)
 * A1: Your full snapshot interval is different from the known validators (see Best Practices)
 * A2: The known validators have not yet enabled incremental snapshots, so there are none to download
