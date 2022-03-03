@@ -34,6 +34,10 @@ Set how many full snapshots to retain. Older snapshots are automatically removed
 
 Set how many incremental snapshots to retain. Older snapshots are automatically removed as new snapshots are taken. Note, incremental snapshots are only retained for the _newest_ full snapshot; once a new full snapshot is taken, all incremental snapshots based on older full snapshots are removed.
 
+### Default Values
+
+https://github.com/solana-labs/solana/blob/master/runtime/src/snapshot_utils.rs
+
 ## Best Practices
 
 ### Use the same full snapshot interval as your known validators
