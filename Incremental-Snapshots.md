@@ -36,7 +36,7 @@ Set how many incremental snapshots to retain. Older snapshots are automatically 
 
 ### Default Values
 
-https://github.com/solana-labs/solana/blob/master/runtime/src/snapshot_utils.rs
+https://github.com/solana-labs/solana/blob/master/runtime/src/snapshot_utils.rs#L47-L56
 
 ## Best Practices
 
