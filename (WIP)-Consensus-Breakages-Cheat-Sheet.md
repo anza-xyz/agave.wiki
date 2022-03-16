@@ -21,14 +21,16 @@ Once the offending slot is known, the next step is collecting a ledger to reliab
 
 With a ledger in-hand, `solana-ledger-tool verify` can be used to replay up to `BREAK_SLOT`:
 ```
-solana-ledger-tool verify --ledger <LEDGER_DIR> --halt-at-slot <BREAK_SLOT>
+solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot BREAK_SLOT
 ```
-Perform the following steps:
-1. Backup the `rocksdb` folder somewhere just incase **(see note below).
-1. Run with the cluster suggested software version to get a set of good results.
-1. Run with the version that broke to get a set of bad results.
 
-Notes:
+Perform the following steps to confirm that the correct & incorrect behavior can be reproduced locally:
+1. Backup the `rocksdb` folder somewhere just incase **(see note below).
+1. Using the command above, replay with the cluster majority software version and confirm the correct bank hash is calculated for `BREAK_SLOT`.
+1. Using the command above, replay with the version that broke and confirm the incorrect bank hash is calculated for `BREAK_SLOT`.
+
+- Apply patch / re-run with debug / grep logs for updated accounts / diff / ledger-tool slot -vv 
+
 ** This step can be removed once https://github.com/solana-labs/solana/pull/23391 has hit stable branch.
 
 ## Finding the Root Cause
