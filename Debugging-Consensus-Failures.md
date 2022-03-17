@@ -1,30 +1,46 @@
-This page is meant to provide steps to help identify and narrow down the cause of consensus failures.
+This page is meant to provide some steps to identify and narrow down the cause of consensus failures on nodes.
 
-## Identifying a Consensus Break
-- Typical log statements
-- RAM consumption
-- Lack of roots
-- ...
+## Identifying a Consensus Failure
+There are several symptoms that are indicative of a consensus failure; these include:
+- Sharp increase in memory usage
+- No new roots being made
+
+That being said, logs provide the ultimate source of truth. The below section includes some log statements that would confirm if a node had a consensus failure.
 
 ## Finding the Offending Slot
+Scanning the validator logs is the best route to finding the slot where consensus broke. Finding the latest new root is a good starting point:
+```
+[TIMESTAMP INFO  solana_core::replay_stage] new root {}
+```
+With the last new root known, search the surrounding "area" (both before and after) for the following log statements:
+```
+[TIMESTAMP WARN  solana_core::cluster_slot_state_verifier] Cluster duplicate confirmed slot {} with hash {}, but our version has hash {}
+[TIMESTAMP WARN  solana_vote_program::vote_state] {} dropped vote slots {:?} failed to match hash {} {}
+```
+Sometimes, a node that has experienced a consensus failure will get into a loop of checking / failing / purging / repairing a slot. Seeing the bank frozen log line for the same slot repeatedly is a quick way to identify this (and further inspection should show the repeated purges/repairs as well):
+```
+[TIMESTAMP INFO  solana_runtime::bank] bank frozen: SLOT hash: BANK_HASH accounts_delta: ACCOUNT_HASH signature_count: M last_blockhash: BLOCK_HASH capitalization: N
+``` 
+
+
 - Scan logs + mention typical log statements to look for
 - Make sure blockhash matches
 
-For the rest of this guide, `BREAK_SLOT` will refer to the slot where the failure was identified.
+For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure was identified.
 
 ## Finding the Offending Transaction
 ### Collect a Ledger
 Once the offending slot is known, the first step is collecting a ledger to reliably and quickly reproduce the issue. This process can be a little complicated in itself, and more details on this can be found TODO. Namely, a ledger with the following is needed to replay:
-- A snapshot at slot `SNAPSHOT_SLOT` where `SNAPSHOT_SLOT` < `BREAK_SLOT`.
-- The shreds (transaction data) for slots [`SNAPSHOT_SLOT`, `BREAK_SLOT`].
+- A snapshot at slot `SNAPSHOT_SLOT` where `SNAPSHOT_SLOT` < `FAIL_SLOT`.
+- The shreds (transaction data) for slots [`SNAPSHOT_SLOT`, `FAIL_SLOT`].
    - For good measure and if available, grab the shreds for slot `SNAPSHOT_SLOT - 1` as well.
 - The cluster specific `genesis.bin` file.
    - Running `solana-validator` will sync this so this file can be copied from the node that break was found on.
 
 ### Reproduce Locally
-With a ledger in-hand, `solana-ledger-tool verify` can be used to replay `BREAK_SLOT` with the following command:
+With a ledger in-hand, `solana-ledger-tool verify` can be used to replay `FAIL_SLOT` with the following command:
 ```
-$ solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot BREAK_SLOT
+$ solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot FAIL_SLOT
 ```
 Replaying will log bank hashes; the log statement to look for is:
 ```
@@ -33,8 +49,8 @@ Replaying will log bank hashes; the log statement to look for is:
 
 Perform the following steps to confirm that the correct & incorrect behavior can be reproduced locally:
 1. Backup the `rocksdb` folder somewhere just incase.
-1. Using the command above, replay with the cluster majority software version and confirm the correct bank hash is calculated for `BREAK_SLOT`.
-1. Using the command above, replay with the version that broke and confirm the incorrect bank hash is calculated for `BREAK_SLOT`.
+1. Using the command above, replay with the cluster majority software version and confirm the correct bank hash is calculated for `FAIL_SLOT`.
+1. Using the command above, replay with the version that broke and confirm the incorrect bank hash is calculated for `FAIL_SLOT`.
 
 ### Log Updated Accounts
 
@@ -87,10 +103,10 @@ index 54aaa5c475..252dd44833 100644
 </details>
 
 Perform the following steps to finally narrow down on divergent trasnaction:
-1. Apply the above patch - make sure to plug in the actual value of `BREAK_SLOT`.
+1. Apply the above patch - make sure to plug in the actual value of `FAIL_SLOT`.
 1. Replay with both the good and bad software versions using the same command as above; however, make the following tweaks to get more verbose output and write to file (make sure to change the output log filename for good and bad):
 ```
-$ RUST_LOG=solana=debug solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot BREAK_SLOT 2> {good|bad}_output.log
+$ RUST_LOG=solana=debug solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot FAIL_SLOT 2> {good|bad}_output.log
 ```
 3. Run the following command on each output file to parse out the "Updated Account" statements.
 ```
@@ -99,7 +115,7 @@ $ < {good|bad}_output.log grep "Updated Account: .*" > {good|bad}_updated_accoun
 4. Diff the files from previous step that contain all updated accounts for each software version, and note any differing accounts (the pubkey is first element in tuple). Suppose that `DIFF_PUBKEY` is the / one of the accounts that has different state.
 5. Run `solana-ledger-tool slot` to display all transaction information for that slot, and search for account from previous step:
 ```
-$ solana-ledger-tool slot BREAK_SLOT -vv | grep DIFF_PUBKEY
+$ solana-ledger-tool slot FAIL_SLOT -vv | grep DIFF_PUBKEY
 ```
 
 ## Finding the Root Cause
@@ -115,6 +131,11 @@ If a transaction had different result between versions, it is very possible that
 ```
 $ < output.log grep TX_SIGNATURE
 ```
+Depending on the situation, adding the flags to include lines before and after match might be helpful. But, there will be a line of log output that includes the signature, and also includes the error right at the start.
+```
+[TIMESTAMP DEBUG solana_runtime::bank] tx error: Err(...
+```
+This error will provide a good starting point to search the codebase and determine what is causing logic to fall through to error case.
 
 ### Git Bisect
-Given that replaying should only take several minutes, running a bisect to find the breaking commit should be doable in a reasonable amount of time.
+Given that replaying should only take several minutes if the snapshot is at the slot before `FAIL_SLOT`, running a bisect to find the breaking commit is manageable.
