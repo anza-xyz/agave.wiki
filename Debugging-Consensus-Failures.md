@@ -22,8 +22,8 @@ Sometimes, a node that has experienced a consensus failure will get into a loop 
 [TIMESTAMP INFO  solana_runtime::bank] bank frozen: {} hash: {} accounts_delta: {} signature_count: {} last_blockhash: {} capitalization: {}
 ``` 
 One other thing to check is that the blockhash reported in the above log statement matches what is reported by the cluster; you can check against a good set of logs or against https://explorer.solana.com/
-- If the blockhash is different, the node got bad shreds somehow and obviously computed the wrong result. This might point to an issue in transport.
-- If the blockhash is the same, the node had the correct shreds, but computed the wrong hash. This points to a divergence in transaction processing.
+- If the blockhash is different, the node got bad shreds somehow and obviously computed the wrong result. This could point to an issue with transport and/or storage (ie maybe blockstore corrupting shreds on insert).
+- If the blockhash is the same, the node had the correct shreds, but computed the wrong hash. This likely points to a change in behavior in transaction processing between the node's and cluster's software versions.
 
 For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure was identified.
 
