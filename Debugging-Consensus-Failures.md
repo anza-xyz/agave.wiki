@@ -92,7 +92,7 @@ index 54aaa5c475..252dd44833 100644
 +    pub fn accumulate_account_hashes(slot: Slot, mut hashes: Vec<(Pubkey, Hash)>) -> Hash {
          Self::sort_hashes_by_pubkey(&mut hashes);
 -
-+        if slot == 0 {
++        if slot == FAIL_SLOT {
 +            for hash in hashes.iter() {
 +                warn!("Updated Account: {:?}", hash);
 +            }
