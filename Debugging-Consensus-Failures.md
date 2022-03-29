@@ -138,4 +138,4 @@ Depending on the situation, adding the flags to include lines before and after m
 This error will provide a good starting point to search the codebase and determine what is causing logic to fall through to error case.
 
 ### Git Bisect
-Given that replaying should only take several minutes if the snapshot is at the slot before `FAIL_SLOT`, running a bisect to find the breaking commit is manageable.
+Given that replaying should only take several minutes if the snapshot is at a slot shortly before `FAIL_SLOT`, running a bisect to find the breaking commit is manageable.
