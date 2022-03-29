@@ -3,4 +3,5 @@
   * [Learning Rust](Learning-Rust)
 * **Technical**
   * [Debugging a Unit Test](Debugging-a-Unit-Test)
+  * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
