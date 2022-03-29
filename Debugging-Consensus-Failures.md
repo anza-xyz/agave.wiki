@@ -1,9 +1,9 @@
 This page is meant to provide some steps to identify and narrow down the cause of consensus failures on nodes.
 
 ## Identifying a Consensus Failure
-There are several symptoms that are indicative of a consensus failure; these include:
-- Sharp increase in memory usage
+There are several symptoms that could be indicative of a consensus failure; these include:
 - No new roots being made
+- Sharp increase in memory usage
 
 That being said, logs provide the ultimate source of truth. The below section includes some log statements that would confirm if a node had a consensus failure.
 
