@@ -40,6 +40,10 @@ https://github.com/solana-labs/solana/blob/master/runtime/src/snapshot_utils.rs#
 
 ## Best Practices
 
+### Use the same `--incremental-snapshots` flag as your known validators
+
+If your known validators have incremental snapshots enabled, it is recommended to do the same. Alternatively, change your known validators to match _your_ incremental snapshots setting.
+
 ### Use the same full snapshot interval as your known validators
 
 Since downloading snapshots during bootstrap relies on matching snapshots from known validators, it is recommended to use the same full snapshot interval.
