@@ -57,3 +57,11 @@ For example, if the known validators have a full snapshot at slot 700,000 and an
 * A0: Ensure you have v1.9 or later, and have enabled incremental snapshots (see How to Enable)
 * A1: Your full snapshot interval is different from the known validators (see Best Practices)
 * A2: The known validators have not yet enabled incremental snapshots, so there are none to download
+
+### Q: Why am I downloading very old full snapshots?
+
+This can happen when (1) your node has incremental snapshots *disabled*, and (2) a known validator has incremental snapshots *enabled*. In this scenario, it is possible that the bootstrap logic will only wait long enough to discover the snapshots from known validator in (2). 
+
+Since that known validator as incremental snapshots enabled, its full snapshot interval will be 25,000 slots (assuming defaults) instead of 100 slots, and therefore its highest full snapshot may be from a slot 25,000 slots ago. Your node will then download this very old full snapshot, and then *will not* download an incremental snapshot.
+
+The fix is to use the same `--incremental-snapshots` flag as your known validators.
