@@ -40,7 +40,7 @@ For example, given the following schedule:
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | 7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 | 331 | 332 | Executables incur CPI data costs | v1.10.24 |
-| DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP | 333 |     | quick bail on panic | v1.10.25 |
+| DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP | 333 | 334 | quick bail on panic | v1.10.25 |
 | 98std1NSHqXi9WYvFShfVepRdCoq1qvsp8fsR2XZtG8g | 332 | 332 | add compute budget ix for setting a compute unit price | v1.10.24 |
 | J2QdYx8crLbTVK8nur1jeLsmc3krDbfjoxoea2V1Uy5Q | 326 | 328 | Default max tx-wide compute units calculated per instruction | v1.10.12 |
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.0 |
