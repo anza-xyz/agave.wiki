@@ -26,10 +26,10 @@ To determine which feature will be activated next:
 For example, given the following schedule:
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
-| 7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 | 331 | 332 | Executables incur CPI data costs | |
-| DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP | 333 |     | quick bail on panic | |
-| 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | |
-| nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  |     |     | check physical overlapping regions | |
+| 7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 | 331 | 332 | Executables incur CPI data costs | v1.10.24 |
+| DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP | 333 |     | quick bail on panic | v1.10.25 |
+| 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | v1.10.3 |
+| nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  |     |     | check physical overlapping regions | v1.10.1 |
 
 `nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ will be activated on devnet next`
 `DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP will be activated on testnet next`
