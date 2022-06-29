@@ -46,7 +46,7 @@ For example, given the following schedule:
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.0 |
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | v1.10.3 |
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
-| 3aJdcZqxoLpSBxgeYGjPwaYS1zzcByxUDqJkbzWAH1Zb | 334 |     | move the CPI stack overflow check to the end of push | v1.10.0 |
+| 3aJdcZqxoLpSBxgeYGjPwaYS1zzcByxUDqJkbzWAH1Zb | 334 | 335 | [move the CPI stack overflow check to the end of push](https://github.com/solana-labs/solana/issues/24965) | v1.10.13 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  |     |     | check physical overlapping regions | v1.10.1 |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 |     |     | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
