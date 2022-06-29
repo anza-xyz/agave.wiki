@@ -54,5 +54,6 @@ For example, given the following schedule:
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 |     | deprecate fee calculator | v1.10.0 |
+| qywiJyZmqTKspFg2LeuUHqcA5nNvBgobqb9UprywS9N  |     |     | [cap the accounts data size per block](https://github.com/solana-labs/solana/issues/25517) | v1.10.26 |
 
 Note: version floor is v1.10.0
