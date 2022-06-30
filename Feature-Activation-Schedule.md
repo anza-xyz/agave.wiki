@@ -56,5 +56,6 @@ For example, given the following schedule:
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 |     | deprecate fee calculator | v1.10.0 |
 | qywiJyZmqTKspFg2LeuUHqcA5nNvBgobqb9UprywS9N  |     |     | [cap the accounts data size per block](https://github.com/solana-labs/solana/issues/25517) | v1.10.26 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  |     |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
+| BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2  |     |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
 
 Note: version floor is v1.10.0
