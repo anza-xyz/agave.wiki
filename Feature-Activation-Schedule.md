@@ -11,7 +11,8 @@ Feature activation so far has been ad-hoc, to help organize and communicate the 
 
 - Features are ordered by priority, highest at the top, priority might change and circumvent activation.
 - When a feature is activated on a network, the epoch will be added to the table by the person who activated the feature.
-- Once a feature is activated on mainnet the person who activated the feature must remove it from the table.
+- The first feature in the first row is implicitly next to be activated on mainnet beta
+- Once a feature is activated on mainnet beta the person who activated the feature must remove it from the table.
 - Feature owners are responsible for inserting their features into this list following the above principles, exceptions will occur, get consensus from others before re-ordering priority.
 - Some features will need to be soaked before being activated on the next network, soaking will delay all lower-priority features, exceptions will occur.
 - Features should be activated one at a time per network, exceptions will occur.
@@ -19,7 +20,7 @@ Feature activation so far has been ad-hoc, to help organize and communicate the 
 
 To determine which feature will be activated next:
 
-- Features must be activated on Testnet, then Devnet, then mainnet
+- Features must be activated on Testnet, then Devnet, then mainnet beta
 - For each network, the next feature that has not been enabled will be enabled next
 
 
@@ -33,7 +34,7 @@ For example, given the following schedule:
 
 `nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ will be activated on devnet next`
 `DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP will be activated on testnet next`
-`7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 will be activated on mainnet next`
+`7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 will be activated on mainnet beta next`
 
 ## Current Schedule
 
