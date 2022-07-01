@@ -29,7 +29,9 @@ For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure
 ### Collect a Ledger
 Once the offending slot is known, the first step is collecting a ledger to reliably and quickly reproduce the issue. This process can be a little complicated in itself, and more details on this can be found TODO. Namely, a ledger with the following is needed to replay:
 - A snapshot at slot `SNAPSHOT_SLOT` where `SNAPSHOT_SLOT` < `FAIL_SLOT`.
+   - This is the file of form `snapshot-SNAPSHOT_SLOT-HASH.tar.zst` 
 - The shreds (transaction data) for slots [`SNAPSHOT_SLOT`, `FAIL_SLOT`].
+   - This is the data contained in `rocksdb` directory.
    - For good measure and if available, grab the shreds for slots `SNAPSHOT_SLOT - 1` and `FAIL_SLOT + 1` as well
 - The cluster specific `genesis.bin` file.
    - Running `solana-validator` will sync this so this file can be copied from the node that break was found on.
