@@ -43,7 +43,7 @@ For example, given the following schedule:
 | DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP | 333 | 334 | quick bail on panic | v1.10.25 |
 | 98std1NSHqXi9WYvFShfVepRdCoq1qvsp8fsR2XZtG8g | 332 | 332 | add compute budget ix for setting a compute unit price | v1.10.24 |
 | J2QdYx8crLbTVK8nur1jeLsmc3krDbfjoxoea2V1Uy5Q | 326 | 328 | Default max tx-wide compute units calculated per instruction | v1.10.12 |
-| CBkDroRDqm8HwHe6ak9cguPjUomrASEkfmxEaZ5CNNxz | 263 | 306 | enforce max number of locked accounts per transaction
+| CBkDroRDqm8HwHe6ak9cguPjUomrASEkfmxEaZ5CNNxz | 263 | 306 | enforce max number of locked accounts per transaction | v1.9.3 |
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.0 |
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | v1.10.3 |
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
