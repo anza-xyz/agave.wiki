@@ -58,5 +58,6 @@ For example, given the following schedule:
 | qywiJyZmqTKspFg2LeuUHqcA5nNvBgobqb9UprywS9N  |     |     | [cap the accounts data size per block](https://github.com/solana-labs/solana/issues/25517) | v1.10.26 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  |     |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2  |     |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
+| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 
 Note: version floor is v1.10.25
