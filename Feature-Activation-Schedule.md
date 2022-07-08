@@ -47,7 +47,7 @@ For example, given the following schedule:
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
 | 3aJdcZqxoLpSBxgeYGjPwaYS1zzcByxUDqJkbzWAH1Zb | 334 | 335 | [move the CPI stack overflow check to the end of push](https://github.com/solana-labs/solana/issues/24965) | v1.10.13 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | 335 | 338 | check physical overlapping regions | v1.10.1 |
-| 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 |     | deprecate fee calculator | v1.10.0 |
+| 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 |     | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
