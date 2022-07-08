@@ -11,7 +11,7 @@ Feature activation so far has been ad-hoc, to help organize and communicate the 
 
 - Features are ordered by priority, highest at the top, priority might change and circumvent activation.
 - When a feature is activated on a network, the epoch will be added to the table by the person who activated the feature.
-- The first feature in the first row is implicitly next to be activated on mainnet beta
+- The feature in the first row is implicitly next to be activated on mainnet beta
 - Once a feature is activated on mainnet beta the person who activated the feature must remove it from the table.
 - Feature owners are responsible for inserting their features into this list following the above principles, exceptions will occur, get consensus from others before re-ordering priority.
 - Some features will need to be soaked before being activated on the next network, soaking will delay all lower-priority features, exceptions will occur.
