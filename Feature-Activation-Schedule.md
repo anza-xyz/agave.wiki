@@ -50,11 +50,15 @@ For example, given the following schedule:
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 |     | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
+| H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | 263 | 317 | fix owner for instructions sysvar | v1.9.0 |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
+| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC |     |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
+| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY |     |     | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.13 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  |     |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2  |     |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
-
+| FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV  |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
+| 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo  |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | v1.11.0 |
 Note: version floor is v1.10.25
