@@ -52,6 +52,7 @@ For example, given the following schedule:
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
 | H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | 263 | 317 | fix owner for instructions sysvar | v1.9.0 |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
+| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | 339 |     | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | v1.10.0 |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC |     |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
