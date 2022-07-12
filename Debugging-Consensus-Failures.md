@@ -25,7 +25,7 @@ Bank hashes are computed [here](https://github.com/solana-labs/solana/blob/0e0f3
 
 For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure was identified.
 
-## Finding the Offending Transaction
+## Finding the Offending Account and/or Transaction
 ### Collect a Ledger
 Once the offending slot is known, the first step is collecting a ledger to reliably and quickly reproduce the issue. This process can be a little complicated in itself, and more details on this can be found TODO. Namely, a ledger with the following is needed to replay:
 - A snapshot at slot `SNAPSHOT_SLOT` where `SNAPSHOT_SLOT` < `FAIL_SLOT`.
@@ -53,7 +53,7 @@ Perform the following steps to confirm that the correct & incorrect behavior can
 
 ### Log Updated Accounts
 
-Looking at list of updated accounts will shed some light on which transaction had a different result between the two software versions. The following patch is a simple change that will log all updated accounts.
+Looking at list of updated accounts will shed some light on which transaction had a different result between the two software versions. Note that looking at accounts could reveal a difference in a Sysvar, which may not necessarily be tied to a specific transaction. The following patch is a simple change that will log all updated accounts.
 <details>
 <summary>Patch to Print Updated Accounts</summary>
 
@@ -118,7 +118,7 @@ $ solana-ledger-tool slot FAIL_SLOT -vv | grep DIFF_PUBKEY
 ```
 
 ## Finding the Root Cause
-At this point, it should be known which transaction caused the consensus break. However, that may not provide enough insight to actually solve the underlying problem. Here are some tips 
+At this point, it should be known which account(s)/transaction(s) caused the consensus break. If the failure can be traced to a specific transaction, the below sections provide some more insight into how one could learn more about why the transaction is differing between two versions. If the failure isn't tied to a specific transaction, it is likely that the affected account is "special" in some way, and digging through the explorer.solana.com and/or the code to see how/when that account is updated is likely necessary.
 
 ### Examine Transaction Details
 Look for things that might be "special" about this transaction, such as the slot, involved programs, last deploy date, read/write, etc.
