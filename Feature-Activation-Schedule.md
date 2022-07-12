@@ -41,7 +41,6 @@ For example, given the following schedule:
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | 98std1NSHqXi9WYvFShfVepRdCoq1qvsp8fsR2XZtG8g | 332 | 332 | add compute budget ix for setting a compute unit price | v1.10.24 |
-| J2QdYx8crLbTVK8nur1jeLsmc3krDbfjoxoea2V1Uy5Q | 326 | 328 | Default max tx-wide compute units calculated per instruction | v1.10.12 |
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.0 |
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 | 338 | limit secp256k1 recovery id | v1.10.3 |
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
