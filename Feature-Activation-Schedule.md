@@ -61,4 +61,5 @@ For example, given the following schedule:
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV  |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo  |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | v1.11.0 |
+| 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  |     |     | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.11.0 |
 Note: version floor is v1.10.25
