@@ -51,7 +51,7 @@ Perform the following steps to confirm that the correct & incorrect behavior can
 1. Using the command above, replay with the cluster majority software version and confirm the correct bank hash is calculated for `FAIL_SLOT`.
 1. Using the command above, replay with the version that broke and confirm the incorrect bank hash is calculated for `FAIL_SLOT`.
 
-### Log Updated Accounts
+### Find Differing Accounts
 
 Looking at list of updated accounts will shed some light on which transaction had a different result between the two software versions. Note that looking at accounts could reveal a difference in a Sysvar, which may not necessarily be tied to a specific transaction. The following patch is a simple change that will log all updated accounts.
 <details>
@@ -112,7 +112,43 @@ $ RUST_LOG=solana=debug solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-
 $ grep -o "Updated Account: .*" {good|bad}_output.log grep > {good|bad}_updated_accounts.txt
 ```
 4. Diff the files from previous step that contain all updated accounts for each software version, and note any differing accounts (the pubkey is first element in tuple). Suppose that `DIFF_PUBKEY` is the / one of the accounts that has different state.
-5. Run `solana-ledger-tool slot` to display all transaction information for that slot, and search for account from previous step:
+
+### Log Differing Account(s) Details
+With known differing accounts, additional logging can be done to print out specifics of these accounts. The following patch shows where to plug into to print state for specific accounts.
+
+<details>
+<summary>Patch to Print Specific Account Details</summary>
+
+```rust
+diff --git a/runtime/src/bank.rs b/runtime/src/bank.rs
+index 50e8aed5fa..a451ba6ed6 100644
+--- a/runtime/src/bank.rs
++++ b/runtime/src/bank.rs
+@@ -158,6 +158,7 @@ use {
+         ops::{Deref, Div, RangeInclusive},
+         path::PathBuf,
+         rc::Rc,
++        str::FromStr,
+         sync::{
+             atomic::{
+                 AtomicBool, AtomicI64, AtomicU64, AtomicUsize,
+@@ -6660,6 +6661,10 @@ impl Bank {
+     /// Hash the `accounts` HashMap. This represents a validator's interpretation
+     ///  of the delta of the ledger since the last vote and up to now
+     fn hash_internal_state(&self) -> Hash {
++        if self.slot() == FAIL_SLOT {
++            warn!("Account details: {:?}", self.get_account_with_fixed_root(&Pubkey::from_str("DIFF_PUBKEY").unwrap()));
++        }
++
+         // If there are no accounts, return the hash of the previous state and the latest blockhash
+         let accounts_delta_hash = self
+             .rc
+```
+</details>
+
+### Find Transactions that Touch Differing Account(s)
+
+1. Run `solana-ledger-tool slot` to display all transaction information for a given slot. Combined with account pubkey(s) that differed between runs before, run the following to see what transaction(s) involve the differing account(s).
 ```
 $ solana-ledger-tool slot FAIL_SLOT -vv | grep DIFF_PUBKEY
 ```
