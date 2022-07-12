@@ -146,6 +146,8 @@ index 50e8aed5fa..a451ba6ed6 100644
 ```
 </details>
 
+With this patch in place, run `solana-ledger-tool verify` with same arguments to yield the new log statements.
+
 ### Find Transactions that Touch Differing Account(s)
 
 1. Run `solana-ledger-tool slot` to display all transaction information for a given slot. Combined with account pubkey(s) that differed between runs before, run the following to see what transaction(s) involve the differing account(s).
