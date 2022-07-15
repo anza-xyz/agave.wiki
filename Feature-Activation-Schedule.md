@@ -24,7 +24,13 @@ To determine which feature will be activated next:
 - For each network, the next feature that has not been enabled will be enabled next
 
 
-For example, given the following schedule:
+### Example
+Given the following schedule:
+
+* nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ will be activated on testnet next
+* DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP will be activated on devnet next
+* 7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 will be activated on mainnet beta next
+
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | 7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 | 331 | 332 | Executables incur CPI data costs | v1.10.24 |
@@ -32,9 +38,12 @@ For example, given the following schedule:
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | v1.10.3 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  |     |     | check physical overlapping regions | v1.10.1 |
 
-`nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ will be activated on testnet next`
-`DpJREPyuMZ5nDfU6H3WTqSqUFSXAfw8u7xqmWtEwJDcP will be activated on devnet next`
-`7GUcYgq4tVtaqNCKT3dho9r4665Qp5TxCZ27Qgjx3829 will be activated on mainnet beta next`
+## Version Floor
+The version floor is the highest software version where an active feature was introduced on each cluster.  Any lower software version is **incompatible** with the given cluster
+
+| Testnet  | Devnet   | Mainnet Beta |
+| :------: | :------: | :----------: |
+| v1.10.25 | v1.10.25 | v1.10.25     |
 
 ## Current Schedule
 
@@ -62,4 +71,3 @@ For example, given the following schedule:
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo  |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | v1.11.0 |
 | 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  |     |     | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.11.0 |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | v1.11.4 |
-Note: version floor is v1.10.25
