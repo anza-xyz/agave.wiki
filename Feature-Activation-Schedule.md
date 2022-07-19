@@ -49,8 +49,7 @@ The version floor is the highest software version where an active feature was in
 
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
-| 98std1NSHqXi9WYvFShfVepRdCoq1qvsp8fsR2XZtG8g | 332 | 332 | add compute budget ix for setting a compute unit price | v1.10.24 |
-| 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.0 |
+| 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.30 |
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 | 338 | limit secp256k1 recovery id | v1.10.3 |
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | 335 | 338 | check physical overlapping regions | v1.10.1 |
