@@ -54,7 +54,7 @@ The version floor is the highest software version where an active feature was in
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | 335 | 338 | check physical overlapping regions | v1.10.1 |
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
-| HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 |     | syscalls use saturated math | v1.10.1 |
+| HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 | 346 | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
 | H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | 263 | 317 | fix owner for instructions sysvar | v1.9.0 |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
