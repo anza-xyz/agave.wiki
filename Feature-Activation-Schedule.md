@@ -50,9 +50,7 @@ The version floor is the highest software version where an active feature was in
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.30 |
-| 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 | 338 | limit secp256k1 recovery id | v1.10.3 |
 | 4ApgRX3ud6p7LNMJmsuaAcZY5HWctGPr5obAsjB3A54d | 277 | 297 | prevent calling precompiles as programs | v1.10.0 |
-| nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | 335 | 338 | check physical overlapping regions | v1.10.1 |
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 | 346 | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
