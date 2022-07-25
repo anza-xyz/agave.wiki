@@ -62,6 +62,7 @@ The version floor is the highest software version where an active feature was in
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC |     |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY |     |     | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.13 |
+| 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x  |     |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  |     |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2  |     |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
