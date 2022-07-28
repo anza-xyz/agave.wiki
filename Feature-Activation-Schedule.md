@@ -70,3 +70,4 @@ The version floor is the highest software version where an active feature was in
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo  |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | v1.11.0 |
 | 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  |     |     | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.11.0 |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | v1.11.4 |
+| 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx |     |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | v1.11.5 |
