@@ -1,5 +1,5 @@
 # Logging
-Although it isn't the most advanced procedure, sometimes logging a variable to the screen is sufficient to solve a problem. The following outlines how to add logging statements to a desired test.
+Although it isn't the most advanced procedure, sometimes logging state to the screen is sufficient to figure out a problem. The following outlines how to add logging statements to a desired test.
 
 ### Procedure
 1. Make sure the following line of code is at the top of your test to “route” log statements to terminal:
@@ -13,6 +13,8 @@ Although it isn't the most advanced procedure, sometimes logging a variable to t
    - For example: `export RUST_LOG=solana=error`
    - The level can also be specified for a single command: `RUST_LOG=solana=error cargo test your_test`
    - The level can also be specified on a per-crate basis, such as: `RUST_LOG=solana_ledger=trace,solana_core=info cargo test your_test`
+
+Adding log statements to executables, such as `solana-validator`, is similar. Same as before, make sure your executable is run with the proper log level, and consider adding any prints at a high level to avoid excessive output.
 
 For more info, check out the official documentation: https://docs.rs/log/latest/log/index.html
 
