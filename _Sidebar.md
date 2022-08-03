@@ -4,6 +4,6 @@
 * **Features**
   * [Feature Activation Schedule](Feature-Activation-Schedule)
 * **Technical**
-  * [Debugging a Unit Test](Debugging-a-Unit-Test)
+  * [Debugging](Debugging-a-Unit-Test)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
