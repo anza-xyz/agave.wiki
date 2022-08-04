@@ -58,7 +58,7 @@ The version floor is the highest software version where an active feature was in
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | v1.10.0 |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) | v1.10.3 |
-| 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  |     |     | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.10.26 |
+| 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  | 347 |     | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.10.26 |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC |     |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
