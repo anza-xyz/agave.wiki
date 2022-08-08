@@ -34,3 +34,22 @@ Running a failing unit test inside a debugger provides much more detail, and is 
     - `(lldb) breakpoint set -r test_name_here`
 1. Run
     - `(lldb) run -- test_name_here`
+
+# Core Dumps
+Inspecting core dumps can be useful for examining the state of a program at the time of a crash.
+
+## Generating Core Dumps
+System configuration may not allow the generation of core dumps by default. Perform the following steps to allo
+
+1. Check that a program is configured to handle core patterns by printing the contents of `/proc/sys/kernel/core_pattern`. For example,
+```
+$ cat /proc/sys/kernel/core_pattern 
+|/lib/systemd/systemd-coredump %P %u %g %s %t 9223372036854775808 %h
+```
+2. Confirm that the service in step above is enabled; it might be disabled by default.
+3. Confirm that the limit for created core files is large enough.
+```
+$ ulimit -c
+unlimited
+```
+If the above is `0`, no core files will be created.
