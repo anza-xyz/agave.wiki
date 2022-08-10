@@ -68,6 +68,8 @@ The version floor is the highest software version where an active feature was in
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV  |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo  |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | v1.11.0 |
+| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX  |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | v1.11.0 |
+| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b  |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | v1.11.0 |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme |     |     | [enable the ExtendProgramData ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | v1.11.3 |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | v1.11.4 |
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | v1.11.4 |
