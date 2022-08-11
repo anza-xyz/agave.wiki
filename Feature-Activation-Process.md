@@ -21,6 +21,7 @@ Message that you intend to activate a feature. Specify the cluster (i.e. Testnet
 > ```
 
 🙋 *TODO: How much time before the next epoch should this message happen?*
+
 🙋 *TODO: How much time should you wait before activating?*
 
 
