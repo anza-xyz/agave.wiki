@@ -11,20 +11,31 @@ Run `solana feature status -u[tdm]` to see if feature activation is allowed for 
 Refer to the [Feature Activation Schedule] to make sure this feature is next to be activated. If not, do not proceed without further coordination in [`#releng`] on the [Solana Discord].
 
 
-### 3. Post intent-to-activate in [`#releng`]
+### 3. Message intent-to-activate in [`#releng`]
 
-Post that you intend to activate a feature. Specify the cluster (i.e. Testnet, Devnet, Mainnet-beta), and the feature name/description.  For example:
+Message that you intend to activate a feature. Specify the cluster (i.e. Testnet, Devnet, Mainnet-beta), and the feature name/description.  For example:
 
 > 🚨 **Feature Activation** 🚨 Any objections to activating this feature on *Testnet*?
 > ```
 > Ftok4njE8b7tDffYkC5bAbCaQv5sL6jispYrprzatUwN | SPL Token Program version 3.4.0 release #24740
 > ```
 
-🙋 *TODO: How much time before the next epoch should this post happen?*
+🙋 *TODO: How much time before the next epoch should this message happen?*
+🙋 *TODO: How much time should you wait before activating?*
+
 
 ### 4. Activate the feature
 
-Perform the feature activation and update the [Feature Activation Schedule] afterwards. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
+**Double check you are specifying the correct cluster!**
+
+Perform the feature activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
+
+
+### 5. Post-activation tasks
+
+1. Message in [`#releng`] that the feature has been activated
+2. Update the [Feature Activation Schedule]
+3. Update the feature's PR for the activation epoch
 
 🙋 *TODO: Should there be an announcement in the cluster-specific Discord channel?*
 
