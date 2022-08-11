@@ -3,6 +3,7 @@
   * [Learning Rust](Learning-Rust)
 * **Features**
   * [Feature Activation Schedule](Feature-Activation-Schedule)
+  * [Feature Activation Process](Feature-Activation-Process)
 * **Technical**
   * [General Debugging](General-Debugging)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
