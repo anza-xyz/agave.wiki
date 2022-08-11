@@ -15,7 +15,7 @@ Refer to the [Feature Activation Schedule] to make sure this feature is next to 
 
 Post that you intend to activate a feature. Specify the cluster (i.e. Testnet, Devnet, Mainnet-beta), and the feature name/description.  For example:
 
-> 🚨 feature activation 🚨 any objections to activating this feature on *Testnet*?
+> 🚨 **Feature Activation** 🚨 Any objections to activating this feature on *Testnet*?
 > ```
 > Ftok4njE8b7tDffYkC5bAbCaQv5sL6jispYrprzatUwN | SPL Token Program version 3.4.0 release #24740
 > ```
