@@ -65,8 +65,8 @@ The version floor is the highest software version where an active feature was in
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | v1.10.0 |
-| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | 348 |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
-| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | 348 |     | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
+| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
+| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x  | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
 
