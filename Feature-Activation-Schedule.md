@@ -47,6 +47,8 @@ The version floor is the highest software version where an active feature was in
 
 ## Current Schedule
 
+### Pending Mainnet Activation
+
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
@@ -54,16 +56,26 @@ The version floor is the highest software version where an active feature was in
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
 | 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | 277 | 297 | fail libsec256k1_verify if count appears wrong | v1.10.30 |
 | H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | 263 | 317 | fix owner for instructions sysvar | v1.9.0 |
-| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | v1.10.0 |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) | v1.10.3 |
 | 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT  | 347 | 356 | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.10.26 |
-| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
-| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
-| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC |     |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
-| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY |     |     | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
+
+### Pending Devnet Activation
+
+| Key | Testnet | Devnet | Description | Version |
+|-----|---------|--------|-------------|---------|
+| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | blake3 syscall | v1.10.0 |
+| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | 348 |     | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
+| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | 348 |     | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x  | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
+
+### Pending Testnet Activation
+
+| Key | Testnet | Devnet | Description | Version |
+|-----|---------|--------|-------------|---------|
+| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
+| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2  |     |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV  |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
