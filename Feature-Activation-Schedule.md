@@ -43,7 +43,7 @@ The version floor is the highest software version where an active feature was in
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
-| v1.11.0 | v1.10.25 | v1.10.25     |
+| v1.11.5 | v1.10.25 | v1.10.25     |
 
 ## Current Schedule
 
