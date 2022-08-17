@@ -69,12 +69,12 @@ The version floor is the highest software version where an active feature was in
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | v1.10.0 |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x  | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
+| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 
 ### Pending Testnet Activation
 
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
-| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  |     |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A |.    |.    | fail libsec256k1_verify if count appears wrong | v1.11.2 |
