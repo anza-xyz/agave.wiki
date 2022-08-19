@@ -70,6 +70,7 @@ The version floor is the highest software version where an active feature was in
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x  | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT  | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw  | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | v1.11.0 |
+| HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | 350 |     | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) | v1.10.34 |
 
 ### Pending Testnet Activation
 
