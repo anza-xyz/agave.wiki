@@ -91,3 +91,4 @@ The version floor is the highest software version where an active feature was in
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | v1.11.5 |
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe |     |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) | v1.11.5 |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | v1.12.0 |
+| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn |     |     | [restricts rent-paying accounts lifetime extension #26606](https://github.com/solana-labs/solana/pull/26606) | v1.11.4 | 
