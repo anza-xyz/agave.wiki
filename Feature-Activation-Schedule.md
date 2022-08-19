@@ -38,8 +38,8 @@ Given the following schedule:
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | 334 |     | limit secp256k1 recovery id | v1.10.3 |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  |     |     | check physical overlapping regions | v1.10.1 |
 
-## Version Floor
-The version floor is the highest software version where an active feature was introduced on each cluster.  Any lower software version is **incompatible** with the given cluster
+## Version Ceiling
+The version ceiling is the currently recommended software version for a cluster.  A feature introduced in any higher software version is **incompatible** with the given cluster
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
