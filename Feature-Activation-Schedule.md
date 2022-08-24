@@ -93,4 +93,4 @@ The version ceiling is the currently recommended software version for a cluster.
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe |     |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) | v1.11.5 |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | v1.12.0 |
 | 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn |     |     | [restricts rent-paying accounts lifetime extension #26606](https://github.com/solana-labs/solana/pull/26606) | v1.11.4 | 
-| CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | inactive                | NA              | Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction | v1.11.0 |
+| CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv |  |  | Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction | v1.11.0 |
