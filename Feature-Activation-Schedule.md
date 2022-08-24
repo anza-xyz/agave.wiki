@@ -61,6 +61,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT | 347 | 356 | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) | v1.10.26 |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
+| 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | 326 | 324 | [ drops redundant turbine propagation path #24351](https://github.com/solana-labs/solana/pull/24351) | v1.10.10 |
 
 ### Pending Devnet Activation
 
