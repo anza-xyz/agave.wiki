@@ -47,10 +47,9 @@ The version ceiling is the currently recommended software version for a cluster.
 
 ## Current Schedule
 
-### Pending Mainnet Activation
-
 | Key | Testnet | Devnet | Description | Version |
 |-----|---------|--------|-------------|---------|
+| **Features below are pending Mainnet Beta activation** | - | - | - | - |
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | 277 | 339 | deprecate fee calculator | v1.10.0 |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | 337 | 346 | syscalls use saturated math | v1.10.1 |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | 212 | 163 | merge NonceError into SystemError | v1.10.0 |
@@ -62,11 +61,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | v1.10.13 |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | v1.10.16 |
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | 326 | 324 | [ drops redundant turbine propagation path #24351](https://github.com/solana-labs/solana/pull/24351) | v1.10.10 |
-
-### Pending Devnet Activation
-
-| Key | Testnet | Devnet | Description | Version |
-|-----|---------|--------|-------------|---------|
+| **Features below are pending Devnet activation** | - | - | - | - |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | 277 |     | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | v1.10.0 |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | v1.11.0 |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | v1.11.0 |
@@ -74,11 +69,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | 350 |     | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) | v1.10.34 |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | v1.11.0 |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | 356 |     | fail libsec256k1_verify if count appears wrong | v1.11.2 |
-
-### Pending Testnet Activation
-
-| Key | Testnet | Devnet | Description | Version |
-|-----|---------|--------|-------------|---------|
+| **Features below are pending Testnet activation** | - | - | - | - |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
