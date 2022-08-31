@@ -72,6 +72,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | 315 |     | enable direct vote state update | v1.10.0 |
 | 3gtZPqvPpsbXZVCx6hceMfWxtsmrjMzmg8C7PLKSxS2d | 315 |     | filter vote slots older than the slot hashes history | v1.10.0 |
 | **Features below are pending Testnet activation** | - | - | - | - |
+| G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY |  |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) | v1.11.8 |
+| 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE |  |  | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | v1.11.8 |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri |     |     | enable curve25519 syscalls | v1.10.18 |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg |     |     | disable the deprecated BPF loader | v1.10.4 |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | v1.11.0 |
@@ -90,5 +92,3 @@ The version ceiling is the currently recommended software version for a cluster.
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/pull/25743) | v1.11.0 |
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 |  |  | [updates rewards at epoch boundary using cached accounts #24200](https://github.com/solana-labs/solana/pull/24200) | v1.11.0 |
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To |  |  | [use default units per instruction in fee calculation #26785](https://github.com/solana-labs/solana/pull/26786) | v1.11.5 |
-| G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY |  |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) | v1.11.8 |
-| 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE |  |  | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | v1.11.8 |
