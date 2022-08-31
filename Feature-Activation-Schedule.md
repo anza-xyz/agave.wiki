@@ -92,3 +92,4 @@ The version ceiling is the currently recommended software version for a cluster.
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/pull/25743) | v1.11.0 |
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 |  |  | [updates rewards at epoch boundary using cached accounts #24200](https://github.com/solana-labs/solana/pull/24200) | v1.11.0 |
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To |  |  | [use default units per instruction in fee calculation #26785](https://github.com/solana-labs/solana/pull/26786) | v1.11.5 |
+|AXLB87anNaUQtqBSsxkm4gvNzYY985aLtNtpJC94uWLJ |  |  | [ancestor hash repair socket ping/pong support #26963](https://github.com/solana-labs/solana/pull/26963) | v1.11.6 |
