@@ -50,6 +50,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | Key | Version | Testnet | Devnet | Description |
 |-----|---------|---------|--------|-------------|
 | **Features below are pending Mainnet Beta activation** | - | - | - | - |
+| 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT | v1.10.26 | 347 | 356 | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) |
 | 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | v1.10.0 | 277 | 339 | deprecate fee calculator |
 | HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | v1.10.1 | 337 | 346 | syscalls use saturated math |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | v1.10.0 | 212 | 163 | merge NonceError into SystemError |
@@ -57,7 +58,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | v1.9.0 | 263 | 317 | fix owner for instructions sysvar |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) |
-| 6tRxEYKuy2L5nnv5bgn7iT28MxUbYxp5h7F3Ncf1exrT | v1.10.26 | 347 | 356 | [allow people with balances trapped inside vote accounts (see https://github.com/solana-labs/solana/pull/25928) to change the withdrawer authority](https://github.com/solana-labs/solana/issues/25930) |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | v1.10.16 | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) |
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [ drops redundant turbine propagation path #24351](https://github.com/solana-labs/solana/pull/24351) |
