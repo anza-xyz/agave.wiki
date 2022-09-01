@@ -60,8 +60,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | v1.10.16 | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) |
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [ drops redundant turbine propagation path #24351](https://github.com/solana-labs/solana/pull/24351) |
+| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) |
 | **Features below are pending Devnet activation** | - | - | - | - |
-| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 |     | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) |
