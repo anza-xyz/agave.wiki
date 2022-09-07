@@ -92,3 +92,4 @@ The version ceiling is the currently recommended software version for a cluster.
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.11.0 |  |  | [updates rewards at epoch boundary using cached accounts #24200](https://github.com/solana-labs/solana/pull/24200) |
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation #26785](https://github.com/solana-labs/solana/pull/26786) |
 |AXLB87anNaUQtqBSsxkm4gvNzYY985aLtNtpJC94uWLJ | v1.11.6 |  |  | [ancestor hash repair socket ping/pong support #26963](https://github.com/solana-labs/solana/pull/26963) |
+| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction #27375](https://github.com/solana-labs/solana/issues/27375) |
