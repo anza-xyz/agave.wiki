@@ -69,8 +69,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 |     | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong |
-| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.10.0 | 315 |     | enable direct vote state update |
-| 3gtZPqvPpsbXZVCx6hceMfWxtsmrjMzmg8C7PLKSxS2d | v1.10.0 | 315 |     | filter vote slots older than the slot hashes history |
 | **Features below are pending Testnet activation** | - | - | - | - |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 |  |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) |
 | 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.11.8 |  |  | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) |
