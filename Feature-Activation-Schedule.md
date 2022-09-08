@@ -69,6 +69,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 |     | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong |
+| sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.11.5 | 357 |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) |
 | **Features below are pending Testnet activation** | - | - | - | - |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls |
@@ -82,7 +83,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 |     |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) |
-| sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.11.5 |     |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) |
 | 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 |     |     | [restricts rent-paying accounts lifetime extension #26606](https://github.com/solana-labs/solana/pull/26606) | 
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/pull/25743) |
