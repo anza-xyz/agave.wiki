@@ -81,7 +81,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.11.4 |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) |
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 |     |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) |
-| 9F2Dcu8xkBPKxiiy65XKPZYdCG3VZDpjDTuSmeYLozJe | v1.11.5 |     |     | [allow slots from separate folks to replay concurrently](https://github.com/solana-labs/solana/issues/26836) |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) |
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.11.5 |     |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) |
