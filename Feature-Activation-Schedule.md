@@ -43,7 +43,7 @@ The version ceiling is the currently recommended software version for a cluster.
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
-| v1.11.5 | v1.10.34 | v1.10.34     |
+| v1.11.10 | v1.10.38 | v1.10.35     |
 
 ## Current Schedule
 
