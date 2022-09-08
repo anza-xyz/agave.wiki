@@ -71,7 +71,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong |
 | **Features below are pending Testnet activation** | - | - | - | - |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 |  |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) |
-| 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.11.8 |  |  | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 |     |     | disable the deprecated BPF loader |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) |
