@@ -66,7 +66,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) |
-| HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 |     | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong |
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.10.35 | 357 |     | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) |
