@@ -109,7 +109,7 @@ $ RUST_LOG=solana=debug solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-
 ```
 3. Run the following command on each output file to parse out the "Updated Account" statements.
 ```
-$ grep -o "Updated Account: .*" {good|bad}_output.log grep > {good|bad}_updated_accounts.txt
+$ grep -o "Updated Account: .*" {good|bad}_output.log > {good|bad}_updated_accounts.txt
 ```
 4. Diff the files from previous step that contain all updated accounts for each software version, and note any differing accounts (the pubkey is first element in tuple). Suppose that `DIFF_PUBKEY` is the / one of the accounts that has different state.
 
