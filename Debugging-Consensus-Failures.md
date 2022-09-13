@@ -1,4 +1,9 @@
-This page is meant to provide some steps to identify and narrow down the cause of consensus failures on nodes.
+This page is meant to provide some steps to identify and narrow down the cause of consensus failures on nodes. The high level steps include:
+1. Finding the slot where consensus broke
+1. Gathering the necessary artifacts to reproduce the issue locally
+1. Testing with both "good" (consensus matches cluster) and "bad" code versions
+1. Diffing good/bad output to identify accounts and/or transactions where consensus broke
+1. Inspiration for debugging why account/transaction handling might have differed between versions
 
 ## Identifying a Consensus Failure
 There are several symptoms that could be indicative of a consensus failure; these include:
@@ -12,7 +17,7 @@ Scanning the validator logs is the best route to finding the slot where consensu
 ```
 [TIMESTAMP INFO  solana_core::replay_stage] new root {}
 ```
-With the last new root known, search the surrounding "area" (both before and after) for the following log statements:
+With the last new root known, search the surrounding "area" (both before and after - often a tower distance away) for the following log statements:
 ```
 [TIMESTAMP WARN  solana_core::cluster_slot_state_verifier] Cluster duplicate confirmed slot {} with hash {}, but our version has hash {}
 [TIMESTAMP WARN  solana_vote_program::vote_state] {} dropped vote slots {:?} failed to match hash {} {}
@@ -21,7 +26,12 @@ Sometimes, a node that has experienced a consensus failure will get into a loop 
 ```
 [TIMESTAMP INFO  solana_runtime::bank] bank frozen: {} hash: {} accounts_delta: {} signature_count: {} last_blockhash: {} capitalization: {}
 ``` 
-Bank hashes are computed [here](https://github.com/solana-labs/solana/blob/0e0f3069966d3c075212e509c169bce93e59c742/runtime/src/bank.rs#L5879-L5884). As of writing this, the bank hash is a "combined" hash of the slots's parent bank hash, account delta hash, signature count and blockhash. As such, any of these items being off will cause the bank hash to be wrong.
+Bank hashes are computed [here](https://github.com/solana-labs/solana/blob/0e0f3069966d3c075212e509c169bce93e59c742/runtime/src/bank.rs#L5879-L5884). As of writing this, the bank hash is a "combined" hash of the slots's:
+1. parent bank hash
+1. account delta hash
+1. signature count
+1. blockhash
+As such, any of these items being off will cause the bank hash to be wrong.
 
 For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure was identified.
 
