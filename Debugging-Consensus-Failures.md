@@ -33,6 +33,7 @@ Once the offending slot is known, the first step is collecting a ledger to relia
 - The shreds (transaction data) for slots [`SNAPSHOT_SLOT`, `FAIL_SLOT`].
    - This is the data contained in `rocksdb` directory.
    - For good measure and if available, grab the shreds for slots `SNAPSHOT_SLOT - 1` and `FAIL_SLOT + 1` as well
+   - Shreds for a range of slots can be collected using the `solana-ledger-tool copy` command
 - The cluster specific `genesis.bin` file.
    - Running `solana-validator` will sync this so this file can be copied from the node that break was found on.
 
@@ -101,7 +102,7 @@ index 54aaa5c475..252dd44833 100644
 ```
 </details>
 
-Perform the following steps to finally narrow down on divergent trasnaction:
+Perform the following steps to finally narrow down on divergent transaction:
 1. Apply the above patch - make sure to plug in the actual value of `FAIL_SLOT`.
 1. Replay with both the good and bad software versions using the same command as above; however, make the following tweaks to get more verbose output and write to file (make sure to change the output log filename for good and bad):
 ```
