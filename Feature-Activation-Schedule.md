@@ -50,10 +50,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | Key | Version | Testnet | Devnet | Description |
 |-----|---------|---------|--------|-------------|
 | **Features below are pending Mainnet Beta activation** | - | - | - | - |
-| 2jXx2yDmGysmBKfKYNgLj2DQyAQv6mMk2BPh4eSbyB4H | v1.10.0 | 277 | 339 | deprecate fee calculator |
-| HyrbKftCdJ5CrUfEti6x26Cj7rZLNe32weugk7tLcWb8 | v1.10.1 | 337 | 346 | syscalls use saturated math |
 | 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | v1.10.0 | 212 | 163 | merge NonceError into SystemError |
-| 8aXvSuopd1PUj7UhehfXJRg6619RHp8ZvwTyyJHdUYsj | v1.10.30 | 277 | 297 | fail libsec256k1_verify if count appears wrong |
 | H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | v1.9.0 | 263 | 317 | fix owner for instructions sysvar |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) |
@@ -72,8 +69,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 | 361 |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) |
 | **Features below are pending Testnet activation** | - | - | - | - |
-| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 |     |     | disable the deprecated BPF loader |
+| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) |
