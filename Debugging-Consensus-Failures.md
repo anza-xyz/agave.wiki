@@ -52,6 +52,8 @@ With a ledger in-hand, `solana-ledger-tool verify` can be used to replay `FAIL_S
 ```
 $ solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot FAIL_SLOT
 ```
+Note that replaying a ledger requires large amount of system resources. I.e. you may have problems with your personal laptop and will have more success with a proper validator setup.
+
 Replaying will log bank hashes; the log statement to look for is:
 ```
 [TIMESTAMP INFO  solana_runtime::bank] bank frozen: SLOT hash: BANK_HASH accounts_delta: ACCOUNT_HASH signature_count: M last_blockhash: BLOCK_HASH capitalization: N
