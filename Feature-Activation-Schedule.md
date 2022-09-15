@@ -47,42 +47,42 @@ The version ceiling is the currently recommended software version for a cluster.
 
 ## Current Schedule
 
-| Key | Version | Testnet | Devnet | Description |
-|-----|---------|---------|--------|-------------|
-| **Features below are pending Mainnet Beta activation** | - | - | - | - |
-| 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | v1.10.0 | 212 | 163 | merge NonceError into SystemError |
-| H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | v1.9.0 | 263 | 317 | fix owner for instructions sysvar |
-| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) |
-| 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) |
-| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) |
-| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | v1.10.16 | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) |
-| 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [ drops redundant turbine propagation path #24351](https://github.com/solana-labs/solana/pull/24351) |
-| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) |
-| HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 | 372 | [preserves rent_epoch for rent exempt accounts #26479](https://github.com/solana-labs/solana/pull/26479) |
-| sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.10.35 | 357 | 375 | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) |
-| **Features below are pending Devnet activation** | - | - | - | - |
-| 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) |
-| St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) |
-| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) |
-| BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) |
-| 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong |
-| G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates #27361](https://github.com/solana-labs/solana/pull/27361) |
-| 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 | 361 |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) |
-| **Features below are pending Testnet activation** | - | - | - | - |
-| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 |     |     | disable the deprecated BPF loader |
-| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls |
-| FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) |
-| 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) |
-| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) |
-| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.11.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) |
-| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.11.3 |     |     | [enable the ExtendProgramData ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) |
-| 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.11.4 |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) |
-| 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) |
-| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) |
-| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) |
-| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 |     |     | [restricts rent-paying accounts lifetime extension #26606](https://github.com/solana-labs/solana/pull/26606) | 
-| CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/pull/25743) |
-| 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.11.0 |  |  | [updates rewards at epoch boundary using cached accounts #24200](https://github.com/solana-labs/solana/pull/24200) |
-| 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation #26785](https://github.com/solana-labs/solana/pull/26786) |
-|AXLB87anNaUQtqBSsxkm4gvNzYY985aLtNtpJC94uWLJ | v1.11.6 |  |  | [ancestor hash repair socket ping/pong support #26963](https://github.com/solana-labs/solana/pull/26963) |
-| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction #27375](https://github.com/solana-labs/solana/issues/27375) |
+| Key | Version | Testnet | Devnet | Description | Owner |
+|-----|---------|---------|--------|-------------|-------|
+| **Features below are pending Mainnet Beta activation** | - | - | - | - | - |
+| 21AWDosvp3pBamFW91KB35pNoaoZVTM7ess8nr2nt53B | v1.10.0 | 212 | 163 | merge NonceError into SystemError | @t-nelson |
+| H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | v1.9.0 | 263 | 317 | [fix owner for instructions sysvar](https://github.com/solana-labs/solana/issues/24050) | @jstarry |
+| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey |
+| 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) | @jstarry |
+| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | @jstarry |
+| 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | v1.10.16 | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | @jstarry |
+| 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [drops redundant turbine propagation path](https://github.com/solana-labs/solana/issues/24352) | @behzadnouri |
+| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jstarry |
+| HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 | 372 | [preserves rent_epoch for rent exempt accounts](https://github.com/solana-labs/solana/issues/26509) | @behzadnouri |
+| sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.10.35 | 357 | 375 | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) | @jbiseda |
+| **Features below are pending Devnet activation** | - | - | - | - | - |
+| 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
+| St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
+| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
+| BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
+| 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong | @jackcmay |
+| G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates](https://github.com/solana-labs/solana/issues/27361) | @carllin |
+| 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 | 361 |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @mvines |
+| **Features below are pending Testnet activation** | - | - | - | - | - |
+| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 |     |     | disable the deprecated BPF loader | @jackcmay |
+| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls | @samkim-crypto |
+| FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 |     |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
+| 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
+| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
+| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.11.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
+| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.11.3 |     |     | [enable the ExtendProgramData ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
+| 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.11.4 |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
+| 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | @jstarry |
+| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
+| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
+| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 |     |     | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
+| CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
+| 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.11.0 |  |  | [updates rewards at epoch boundary using cached accounts](https://github.com/solana-labs/solana/issues/24278) | @behzadnouri |
+| 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation](https://github.com/solana-labs/solana/issues/26785) | @taozhu-chicago |
+|AXLB87anNaUQtqBSsxkm4gvNzYY985aLtNtpJC94uWLJ | v1.11.6 |  |  | [ancestor hash repair socket ping/pong support](https://github.com/solana-labs/solana/issues/26963) | @jbiseda |
+| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
