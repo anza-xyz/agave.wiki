@@ -86,4 +86,5 @@ The version ceiling is the currently recommended software version for a cluster.
 |AXLB87anNaUQtqBSsxkm4gvNzYY985aLtNtpJC94uWLJ | v1.11.6 |  |  | [ancestor hash repair socket ping/pong support](https://github.com/solana-labs/solana/issues/26963) | @jbiseda |
 | 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
 | 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.14.1  | | | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | @AshwinSekar
+| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | TBD |     |     | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
