@@ -53,3 +53,90 @@ $ ulimit -c
 unlimited
 ```
 If the above is `0`, no core files will be created.
+
+# Memory Profiling
+At the time of writing this, the project is using [jemalloc](https://github.com/jemalloc/jemalloc) in place of the system allocator. jemalloc has some builtins to allow profiling; the following procedure outlines how to do so. The [jemalloc wiki](https://github.com/jemalloc/jemalloc/wiki) also has some good documentation, specifically in the "Use cases" pages.
+
+### Building jeprof
+1. Clone and build the [jemalloc repo](https://github.com/jemalloc/jemalloc) by following [these instructions](https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md).
+2. Install `ghostscript` and `graphviz`; these will be needed if you wish to create graph outputs.
+```
+$ sudo apt install ghostscript graphviz
+```
+3. Note that there is a `jeprof` binary in the `bin` directory.
+
+### Collecting Heap Profile Data
+The directions listed below will assume that `solana-validator` is the binary to profile.
+
+1. Apply the following patch to enable debug information in the release binaries, as well as the jemalloc profiling feature itself.
+<details>
+<summary>Patch</summary>
+
+```rust
+diff --git a/Cargo.toml b/Cargo.toml
+index 9aad90aeb4..f0492c7fce 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -92,5 +92,14 @@ exclude = [
+     "programs/bpf",
+ ]
+ 
++[profile.release]
++debug = true
++
++[profile.release.package."*"]
++debug = true
++
++[profile.release.build-override]
++debug = true
++
+ # This prevents a Travis CI error when building for Windows.
+ resolver = "2"
+diff --git a/ledger-tool/Cargo.toml b/ledger-tool/Cargo.toml
+index 7a984bf6ad..28eb7ebf4f 100644
+--- a/ledger-tool/Cargo.toml
++++ b/ledger-tool/Cargo.toml
+@@ -39,7 +39,7 @@ solana-vote-program = { path = "../programs/vote", version = "=1.14.2" }
+ tokio = { version = "1", features = ["full"] }
+ 
+ [target.'cfg(not(target_env = "msvc"))'.dependencies]
+-jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["unprefixed_malloc_on_supported_platforms"] }
++jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["profiling", "unprefixed_malloc_on_supported_platforms"] }
+ 
+ [dev-dependencies]
+ assert_cmd = "2.0"
+diff --git a/validator/Cargo.toml b/validator/Cargo.toml
+index 877ffccbc9..8db96cacf2 100644
+--- a/validator/Cargo.toml
++++ b/validator/Cargo.toml
+@@ -55,7 +55,7 @@ solana-vote-program = { path = "../programs/vote", version = "=1.14.2" }
+ symlink = "0.1.0"
+ 
+ [target.'cfg(not(target_env = "msvc"))'.dependencies]
+-jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["unprefixed_malloc_on_supported_platforms"] }
++jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["profiling", "unprefixed_malloc_on_supported_platforms"] }
+ 
+ [target."cfg(unix)".dependencies]
+ libc = "0.2.126"
+```
+</details>
+
+2. With the patch applied, recompile the the desired binary with the following flags. For example, the build command may look like:
+```
+$ RUSTFLAGS='-g -C force-frame-pointers=yes' ./cargo build --release --features jemallocator/profiling
+```
+3. Execute the `solana-validator` with the following flags; check out the documentation [here](http://jemalloc.net/jemalloc.3.html) to see what these flags do and tweak them as necessary to fit your use case.
+```
+$ MALLOC_CONF="prof:true,lg_prof_interval:32,lg_prof_sample:17,prof_prefix:jeprof" solana-validator ...
+```
+4. As your process runs, it should now create files of the format `jeprof.<...>.heap`.
+
+### Analyze Heap Profile Data
+1. Run something similar to the following command to create a PDF output; see the `jeprof` help for all the options:
+```
+$ jeprof --show_bytes /path/to/binary /path/to/heap/profile/file --pdf > heap.pdf
+```
+Note that if your process created multiple files, you can pass multiple files to `jeprof`. For exampple, if all of your profile files from one run are in the same directory, you could do:
+```
+$ jeprof --show_bytes /path/to/binary /path/to/heap/profile/directory/jeprof.* --pdf > heap.pdf
+```
