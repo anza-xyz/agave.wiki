@@ -58,7 +58,7 @@ If the above is `0`, no core files will be created.
 At the time of writing this, the project is using [jemalloc](https://github.com/jemalloc/jemalloc) in place of the system allocator. jemalloc has some builtins to allow profiling; the following procedure outlines how to do so. The [jemalloc wiki](https://github.com/jemalloc/jemalloc/wiki) also has some good documentation, specifically in the "Use cases" pages.
 
 ### Building jeprof
-1. Clone and build the [jemalloc repo](https://github.com/jemalloc/jemalloc) by following [these instructions](https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md).
+1. Clone and build the [jemalloc repo](https://github.com/jemalloc/jemalloc) by following [these instructions](https://github.com/jemalloc/jemalloc/blob/dev/INSTALL.md). Note that it may be preferable to NOT run `make install` to leave the default binaries alone as we are only building to get the profile analysis tool.
 2. Install `ghostscript` and `graphviz`; these will be needed if you wish to create graph outputs.
 ```
 sudo apt install ghostscript graphviz
