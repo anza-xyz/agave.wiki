@@ -123,7 +123,7 @@ index 877ffccbc9..8db96cacf2 100644
 
 2. With the patch applied, recompile the the desired binary with the following flags. For example, the build command may look like:
 ```
-$ RUSTFLAGS='-g -C force-frame-pointers=yes' ./cargo build --release --features jemallocator/profiling
+RUSTFLAGS='-g -C force-frame-pointers=yes' ./cargo build --release --features jemallocator/profiling
 ```
 3. Execute the `solana-validator` with the following flags; check out the documentation [here](http://jemalloc.net/jemalloc.3.html) to see what these flags do and tweak them as necessary to fit your use case.
 ```
