@@ -68,7 +68,7 @@ sudo apt install ghostscript graphviz
 ### Collecting Heap Profile Data
 The directions listed below will assume that `solana-validator` is the binary to profile.
 
-1. Apply the following patch to enable debug information in the release binaries, as well as the jemalloc profiling feature itself.
+1. Apply the following patch (or similar change should the patch become out of date) to enable debug information in the release binaries, as well as the jemalloc profiling feature itself.
 <details>
 <summary>Patch</summary>
 
