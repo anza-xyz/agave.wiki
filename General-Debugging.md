@@ -39,7 +39,7 @@ Running a failing unit test inside a debugger provides much more detail, and is 
 Inspecting core dumps can be useful for examining the state of a program at the time of a crash.
 
 ## Generating Core Dumps
-System configuration may not allow the generation of core dumps by default. Perform the following steps to allo
+System configuration may not allow the generation of core dumps by default. Perform the following steps to allow generation of core dumps:
 
 1. Check that a program is configured to handle core patterns by printing the contents of `/proc/sys/kernel/core_pattern`. For example,
 ```
