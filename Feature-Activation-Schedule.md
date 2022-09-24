@@ -50,7 +50,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | **Features below are pending Mainnet Beta activation** | - | - | - | - | - |
-| H3kBSaKdeiUsyHmeHqjJYNc27jesXZ6zWj3zWkowQbkV | v1.9.0 | 263 | 317 | [fix owner for instructions sysvar](https://github.com/solana-labs/solana/issues/24050) | @jstarry |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) | @jstarry |
 | 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | @jstarry |
