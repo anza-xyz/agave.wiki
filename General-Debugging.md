@@ -46,7 +46,10 @@ System configuration may not allow the generation of core dumps by default. Perf
 $ cat /proc/sys/kernel/core_pattern 
 |/lib/systemd/systemd-coredump %P %u %g %s %t 9223372036854775808 %h
 ```
-2. Confirm that the service in step above is enabled; it might be disabled by default.
+2. Confirm that the service in step above is enabled; it might be disabled by default (ie if you're using apport).
+```
+systemctl status apport
+```
 3. Confirm that the limit for created core files is large enough.
 ```
 $ ulimit -c
