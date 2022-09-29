@@ -86,4 +86,5 @@ The version ceiling is the currently recommended software version for a cluster.
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation](https://github.com/solana-labs/solana/issues/26785) | @taozhu-chicago |
 | 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
 | GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
-| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | TBD |     |     | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
+| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.14.3 |     |     | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
+| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [Loosen CPI restrictions and charge compute for ix data len](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
