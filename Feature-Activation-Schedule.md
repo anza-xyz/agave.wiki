@@ -65,6 +65,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong | @jackcmay |
+| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 | 353 |     | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates](https://github.com/solana-labs/solana/issues/27361) | @carllin |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 | 361 |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @mvines |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
@@ -80,7 +81,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | @jstarry |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
-| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 |     |     | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.11.0 |  |  | [updates rewards at epoch boundary using cached accounts](https://github.com/solana-labs/solana/issues/24278) | @behzadnouri |
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation](https://github.com/solana-labs/solana/issues/26785) | @taozhu-chicago |
