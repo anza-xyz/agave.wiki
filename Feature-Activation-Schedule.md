@@ -57,6 +57,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [drops redundant turbine propagation path](https://github.com/solana-labs/solana/issues/24352) | @behzadnouri |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jstarry |
 | HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 | 372 | [preserves rent_epoch for rent exempt accounts](https://github.com/solana-labs/solana/issues/26509) | @behzadnouri |
+| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.10.32 | 353 | 386 | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.10.35 | 357 | 375 | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) | @jbiseda |
 | **Features below are pending Devnet activation** | - | - | - | - | - |
 | 3gtZPqvPpsbXZVCx6hceMfWxtsmrjMzmg8C7PLKSxS2d | v1.10.0 | 315 | | [filter votes outside of slot hashes](https://github.com/solana-labs/solana/issues/24718) | @AshwinSekar
@@ -65,7 +66,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.11.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.11.2 | 356 |     | fail libsec256k1_verify if count appears wrong | @jackcmay |
-| 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.11.4 | 353 |     | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.11.8 | 360 |  | [fix root in vote state updates](https://github.com/solana-labs/solana/issues/27361) | @carllin |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.11.5 | 361 |     | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @mvines |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
