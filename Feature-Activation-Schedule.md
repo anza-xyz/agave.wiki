@@ -58,8 +58,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | HH3MUYReL2BvqqA3oEcAa7txju5GY6G4nxJ51zvsEjEZ | v1.10.34 | 350 | 372 | [preserves rent_epoch for rent exempt accounts](https://github.com/solana-labs/solana/issues/26509) | @behzadnouri |
 | 812kqX67odAp5NFwM8D2N24cku7WTm9CHUTFUXaDkWPn | v1.10.32 | 353 | 386 | [restricts rent-paying accounts lifetime extension](https://github.com/solana-labs/solana/issues/26607) | @behzadnouri |
 | sigrs6u1EWeHuoKFkY8RR7qcSsPmrAeBBPESyf5pnYe | v1.10.35 | 357 | 375 | [sign repair requests](https://github.com/solana-labs/solana/issues/26834) | @jbiseda |
+| 3gtZPqvPpsbXZVCx6hceMfWxtsmrjMzmg8C7PLKSxS2d | v1.10.0 | 315 | 387 | [filter votes outside of slot hashes](https://github.com/solana-labs/solana/issues/24718) | @AshwinSekar
 | **Features below are pending Devnet activation** | - | - | - | - | - |
-| 3gtZPqvPpsbXZVCx6hceMfWxtsmrjMzmg8C7PLKSxS2d | v1.10.0 | 315 | | [filter votes outside of slot hashes](https://github.com/solana-labs/solana/issues/24718) | @AshwinSekar
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
