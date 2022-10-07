@@ -50,9 +50,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | **Features below are pending Mainnet Beta activation** | - | - | - | - | - |
-| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey |
-| 8FdwgyHFEjhAdjWfV2vfqk7wA1g9X3fQpKH7SBpEv3kC | v1.10.13 | 348 | 358 | [require static program ids in versioned transactions](https://github.com/solana-labs/solana/issues/25034) | @jstarry |
 | 3KZZ6Ks1885aGBQ45fwRcPXVBCtzUvxhUTkwKMR41Tca | v1.10.3 | 307 | 307 | [enable versioned transaction message processing](https://github.com/solana-labs/solana/issues/26391) | @jstarry |
+| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey |
 | 2R72wpcQ7qV7aTJWUumdn8u5wmmTyXbK7qzEy7YSAgyY | v1.10.16 | 348 | 358 | [include account index in rent tx error](https://github.com/solana-labs/solana/issues/25190) | @jstarry |
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [drops redundant turbine propagation path](https://github.com/solana-labs/solana/issues/24352) | @behzadnouri |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jstarry |
