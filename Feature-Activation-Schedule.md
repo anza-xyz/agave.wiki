@@ -68,8 +68,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.14.1  | 365  | | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | @AshwinSekar |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 | 373 |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
+| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 | 379 |     | disable the deprecated BPF loader | @jackcmay |
 | **Features below are pending Testnet activation** | - | - | - | - | - |
-| GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 |     |     | disable the deprecated BPF loader | @jackcmay |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.10.18 |     |     | enable curve25519 syscalls | @samkim-crypto |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
