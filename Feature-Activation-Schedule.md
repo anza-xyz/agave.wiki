@@ -88,3 +88,4 @@ The version ceiling is the currently recommended software version for a cluster.
 | 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 |     |     | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
 | SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1. | v1.15.0  |    |    | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.15.0 | | | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
+| CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.? | | | [on bank load account, do not try to fix up rent_epoch](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
