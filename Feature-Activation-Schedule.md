@@ -70,21 +70,22 @@ The version ceiling is the currently recommended software version for a cluster.
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.11.0 | 373 |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 | 379 |     | disable the deprecated BPF loader | @jackcmay |
 | **Features below are pending Testnet activation** | - | - | - | - | - |
+| 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 |     |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @lichtso |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.11.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.11.4 |     |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.11.4 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | @jstarry |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.11.5 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
-| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 |  |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.11.0 |  |  | [updates rewards at epoch boundary using cached accounts](https://github.com/solana-labs/solana/issues/24278) | @behzadnouri |
 | 8sKQrMQoUHtQSUP83SPG4ta2JDjSAiWs7t5aJ9uEd6To | v1.11.5 |  |  | [use default units per instruction in fee calculation](https://github.com/solana-labs/solana/issues/26785) | @taozhu-chicago |
-| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
-| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.14.3 |     |     | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [Loosen CPI restrictions and charge compute for ix data len](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
 | 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 |     |     | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
+| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.12.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
+| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.12.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
+| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
 | SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1. | v1.15.0  |    |    | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.15.0 | | | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.? | | | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
