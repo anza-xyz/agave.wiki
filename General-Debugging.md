@@ -156,7 +156,11 @@ https://launchpad.net/~ryoqun/+archive/ubuntu/glibc-fp/
 
 ### `RUSTFLAGS`
 
+sadly, stable rustc can't be used due to: https://github.com/rust-lang/rust/issues/103711
+
 `RUSTFLAGS="-g -C force-frame-pointers=yes -C target-cpu=native -C opt-level=3 -C inline-threshold=0 -C symbol-mangling-version=v0" cargo +nightly run -Z build-std --release --target x86_64-unknown-linux-gnu --bin solana-validator`
+
+
 
 ### off cpu profiling
 
