@@ -144,7 +144,7 @@ Note that if your process created multiple files, you can pass multiple files to
 jeprof --show_bytes /path/to/binary /path/to/heap/profile/directory/jeprof.* --pdf > heap.pdf
 ```
 
-# `perf`-based debugging
+# `perf`-based profiling
 
 ### setup: enable frame pointers everywhere
 
