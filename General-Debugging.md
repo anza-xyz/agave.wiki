@@ -160,6 +160,8 @@ https://launchpad.net/~ryoqun/+archive/ubuntu/glibc-fp/
 
 ### off cpu profiling
 
+you need to build patched `perf`: https://github.com/ryoqun/linux/tree/perf-p-offset-hack, something like this: `apt build-dep linux` and `apt install clang` and `BUILD_BPF_SKEL=1 make`
+
 `~/work/linux/tools/perf/perf record  --call-graph fp --off-cpu -e dummy ./target/x86_64-unknown-linux-gnu/release/solana-validator`
 
 `sudo ~/work/linux/tools/perf/perf script -F +pid > ./perf-offcpu.perf`
