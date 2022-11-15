@@ -148,7 +148,7 @@ jeprof --show_bytes /path/to/binary /path/to/heap/profile/directory/jeprof.* --p
 
 ### setup: enable frame pointers everywhere
 
-some background for _frame pointers_: https://fedoraproject.org/wiki/Changes/fno-omit-frame-pointer
+some background for _frame pointers_ to convince you that this is cool: https://fedoraproject.org/wiki/Changes/fno-omit-frame-pointer
 
 use ubuntu 22.04 LTS.
 
