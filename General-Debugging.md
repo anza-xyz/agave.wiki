@@ -143,3 +143,27 @@ Note that if your process created multiple files, you can pass multiple files to
 ```
 jeprof --show_bytes /path/to/binary /path/to/heap/profile/directory/jeprof.* --pdf > heap.pdf
 ```
+
+# `perf`-based debugging
+
+### setup: enable frame pointers everywhere
+
+use ubuntu 22.04 LTS.
+
+use this ppa:
+
+https://launchpad.net/~ryoqun/+archive/ubuntu/glibc-fp/
+
+### `RUSTFLAGS`
+
+`RUSTFLAGS="-g -C force-frame-pointers=yes -C target-cpu=native -C opt-level=3 -C inline-threshold=0 -C symbol-mangling-version=v0" cargo +nightly run -Z build-std --release --target x86_64-unknown-linux-gnu --bin solana-validator`
+
+### off cpu profiling
+
+`~/work/linux/tools/perf/perf record  --call-graph fp --off-cpu -e dummy ./target/x86_64-unknown-linux-gnu/release/solana-validator`
+
+`sudo ~/work/linux/tools/perf/perf script -F +pid > ./perf-offcpu.perf`
+
+### use this firefox devtools profiler
+
+https://github.com/firefox-devtools/profiler/pull/4320
