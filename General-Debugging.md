@@ -158,17 +158,73 @@ https://launchpad.net/~ryoqun/+archive/ubuntu/glibc-fp/
 
 ### `RUSTFLAGS`
 
-sadly, stable rustc can't be used due to: https://github.com/rust-lang/rust/issues/103711
+sadly, stable rustc can't be used due to: https://github.com/rust-lang/rust/issues/103711. in short we need to enable `-Z build-std`.
 
-`RUSTFLAGS="-g -C force-frame-pointers=yes -C target-cpu=native -C opt-level=3 -C inline-threshold=0 -C symbol-mangling-version=v0" cargo +nightly run -Z build-std --release --target x86_64-unknown-linux-gnu --bin solana-validator`
+Run this `rustup component add rust-src --toolchain nightly-x86_64-unknown-linux-gnu` (requisite of `-Z build-std`).
 
+then, apply the following patch:
 
+```patch
+diff -u -r ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_condvar.rs /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_condvar.rs
+--- ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_condvar.rs    2022-11-12 23:16:29.000000000 +0000
++++ /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_condvar.rs  2022-11-16 01:41:59.370745687 +0000
+@@ -37,7 +37,8 @@
+         self.wait_optional_timeout(mutex, Some(timeout))
+     }
+ 
+-    unsafe fn wait_optional_timeout(&self, mutex: &Mutex, timeout: Option<Duration>) -> bool {
++    #[inline(never)]
++    pub unsafe fn wait_optional_timeout(&self, mutex: &Mutex, timeout: Option<Duration>) -> bool {
+         // Examine the notification counter _before_ we unlock the mutex.
+         let futex_value = self.futex.load(Relaxed);
+ 
+diff -u -r ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_mutex.rs /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_mutex.rs
+--- ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_mutex.rs      2022-11-12 23:16:29.000000000 +0000
++++ /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_mutex.rs    2022-11-16 01:31:16.190253714 +0000
+@@ -30,7 +30,8 @@
+     }
+ 
+     #[cold]
+-    fn lock_contended(&self) {
++    #[inline(never)]
++    pub fn lock_contended(&self) {
+         // Spin first to speed things up if the lock is released quickly.
+         let mut state = self.spin();
+ 
+diff -u -r ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_rwlock.rs /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_rwlock.rs
+--- ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_rwlock.rs     2022-11-12 23:16:29.000000000 +0000
++++ /home/sol/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/unix/locks/futex_rwlock.rs   2022-11-16 01:43:42.173874145 +0000
+@@ -102,7 +102,8 @@
+     }
+ 
+     #[cold]
+-    fn read_contended(&self) {
++    #[inline(never)]
++    pub fn read_contended(&self) {
+         let mut state = self.spin_read();
+ 
+         loop {
+@@ -167,7 +168,8 @@
+     }
+ 
+     #[cold]
+-    fn write_contended(&self) {
++    #[inline(never)]
++    pub fn write_contended(&self) {
+         let mut state = self.spin_write();
+ 
+         let mut other_writers_waiting = 0;
+```
+
+`RUSTFLAGS="-g -C force-frame-pointers=yes -C target-cpu=native -C opt-level=3 -C lto=no -C symbol-mangling-version=v0" cargo +nightly run -Z build-std --release --target x86_64-unknown-linux-gnu --bin solana-validator`
+
+(lto is disabled for now. maybe there's some workaround yet to be found by me...)
 
 ### off cpu profiling
 
 you need to build patched `perf`: https://github.com/ryoqun/linux/tree/perf-p-offset-hack, something like this: `apt build-dep linux` and `apt install clang` and `BUILD_BPF_SKEL=1 make`
 
-`~/work/linux/tools/perf/perf record  --call-graph fp --off-cpu -e dummy ./target/x86_64-unknown-linux-gnu/release/solana-validator`
+`~/work/linux/tools/perf/perf record  --call-graph fp --off-cpu -e dummy -p $PID_OF_RUNNING_SOLANA_VALIDATOR`
 
 `sudo ~/work/linux/tools/perf/perf script -F +pid > ./perf-offcpu.perf`
 
