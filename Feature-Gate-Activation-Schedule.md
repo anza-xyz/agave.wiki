@@ -1,27 +1,27 @@
-# Feature Activation Schedule
+# Feature Gate Activation Schedule
 
-The scheduling of feature activations is be based on the following principles:
+The scheduling of feature gate activations is be based on the following principles:
 
 - Relative priority
 - The same order on each network
 
 Those two principles will not always agree, exceptions will occur.
 
-Feature activation so far has been ad-hoc, to help organize and communicate the upcoming feature activations the following table will indicate which features will be activated next and on which networks.
+Feature gate activation so far has been ad-hoc, to help organize and communicate the upcoming feature gate activations the following table will indicate which features will be activated next and on which networks.
 
-- Features are ordered by priority, highest at the top, priority might change and circumvent activation.
-- When a feature is activated on a network, the epoch will be added to the table by the person who activated the feature.
-- The feature in the first row is implicitly next to be activated on mainnet beta
-- Once a feature is activated on mainnet beta the person who activated the feature must remove it from the table.
-- Feature owners are responsible for inserting their features into this list following the above principles, exceptions will occur, get consensus from others before re-ordering priority.
-- Some features will need to be soaked before being activated on the next network, soaking will delay all lower-priority features, exceptions will occur.
-- Features should be activated one at a time per network, exceptions will occur.
+- Feature gates are ordered by priority, highest at the top, priority might change and circumvent activation.
+- When a feature gate is activated on a network, the epoch will be added to the table by the person who activated the feature gate.
+- The feature gate in the first row is implicitly next to be activated on mainnet beta
+- Once a feature gate is activated on mainnet beta the person who activated the feature gate must remove it from the table.
+- Feature gate owners are responsible for inserting their feature gates into this list following the above principles, exceptions will occur, get consensus from others before re-ordering priority.
+- Some feature gates will need to be soaked before being activated on the next network, soaking will delay all lower-priority feature gates, exceptions will occur.
+- Feature gates should be activated one at a time per network, exceptions will occur.
 
 
-To determine which feature will be activated next:
+To determine which feature gate will be activated next:
 
-- Features must be activated on Testnet, then Devnet, then mainnet beta
-- For each network, the next feature that has not been enabled will be enabled next
+- Feature gates must be activated on Testnet, then Devnet, then mainnet beta
+- For each network, the next feature gate that has not been enabled will be enabled next
 
 
 ### Example
@@ -39,7 +39,7 @@ Given the following schedule:
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | v1.10.1 |     |     | check physical overlapping regions |
 
 ## Version Ceiling
-The version ceiling is the currently recommended software version for a cluster.  A feature introduced in any higher software version is **incompatible** with the given cluster
+The version ceiling is the currently recommended software version for a cluster.  A feature gate introduced in any higher software version is **incompatible** with the given cluster
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
@@ -49,12 +49,12 @@ The version ceiling is the currently recommended software version for a cluster.
 
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| **Features below are pending Mainnet Beta activation** | - | - | - | - | - |
+| **Feature gates below are pending Mainnet Beta activation** | - | - | - | - | - |
 | ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey blocked pending testing on testnet|
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [drops redundant turbine propagation path](https://github.com/solana-labs/solana/issues/24352) | @behzadnouri blocked on "that one (#24352) I would rather activate once the turbine improvements are shipped to mainnet. (i.e mainnet is upgraded to v1.14)" |
-| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand for this feature|
+| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand for this feature gate |
 | GTUMCZ8LTNxVfxdrw7ZsDFTxXb7TutYkzJnFwinpE6dg | v1.10.4 | 379 | 404 | disable the deprecated BPF loader | @jackcmay |
-| **Features below are pending Devnet activation** | - | - | - | - | - |
+| **Feature gates below are pending Devnet activation** | - | - | - | - | - |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.11.0 | 348 |     | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.11.0 | 349 |     | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.11.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
@@ -68,7 +68,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.9 | 385 | | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
 | DTVTkmw3JSofd8CJVJte8PXEbxNQ2yZijvVr3pe2APPj| v1.14.9 | 394 | | [on accounts hash calculation, do not try to rehash accounts (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28934) | @jeffwashington |
 | 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 | 397 |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @Lichtso |
-| **Features below are pending Testnet activation** | - | - | - | - | - |
+| **Feature gates below are pending Testnet activation** | - | - | - | - | - |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.11.0 |     |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.11.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.11.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
