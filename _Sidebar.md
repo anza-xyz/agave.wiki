@@ -1,8 +1,8 @@
 * **General**
   * [Learning Blockchain, Crypto, and Solana](Learning-Blockchain,-Crypto,-and-Solana)
   * [Learning Rust](Learning-Rust)
-* **Features**
-  * [Feature Activation Schedule](Feature-Activation-Schedule)
+* **Feature Gates**
+  * [Feature Gate Activation Schedule](Feature-Gate-Activation-Schedule)
   * [Feature Activation Process](Feature-Activation-Process)
 * **Technical**
   * [General Debugging](General-Debugging)
