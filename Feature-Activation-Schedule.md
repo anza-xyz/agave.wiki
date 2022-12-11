@@ -1,0 +1,1 @@
+Renamed to the less ambiguous [Feature _Gate_ Activation Schedule](https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule)
