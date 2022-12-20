@@ -37,7 +37,7 @@ Perform the feature activation. Plan to be available and around at the next epoc
 ### 5. Post-activation tasks
 
 1. Message in [`#releng`] that the feature has been activated
-2. Update the [Feature Activation Schedule]
+2. Update the [Feature Gate Activation Schedule]
 3. Update the feature's PR for the activation epoch
 
 🙋 *TODO: Should there be an announcement in the cluster-specific Discord channel?*
