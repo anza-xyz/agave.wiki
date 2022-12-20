@@ -10,7 +10,7 @@ Run `solana feature status -u[tdm]` to see if feature activation is allowed for 
 
 ### 2. Ensure the feature is scheduled to be activated
 
-Refer to the [Feature Activation Schedule] to make sure this feature is next to be activated. If not, do not proceed without further coordination in [`#releng`] on the [Solana Discord].
+Refer to the [Feature Gate Activation Schedule] to make sure this feature is next to be activated. If not, do not proceed without further coordination in [`#releng`] on the [Solana Discord].
 
 
 ### 3. Message intent-to-activate in [`#releng`]
@@ -43,6 +43,6 @@ Perform the feature activation. Plan to be available and around at the next epoc
 🙋 *TODO: Should there be an announcement in the cluster-specific Discord channel?*
 
 
-[Feature Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Activation-Schedule
+[Feature Gate Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule
 [Solana Discord]: https://discordapp.com/invite/pquxPsq
 [`#releng`]: https://discord.com/channels/428295358100013066/910937142182682656
