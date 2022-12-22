@@ -55,8 +55,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand for this feature gate |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.14.0 | 348 | 423 | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.14.0 | 349 | 425 | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
+| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.14.0 | 351 | 426 | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
 | **Feature gates below are pending Devnet activation** | - | - | - | - | - |
-| sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.14.0 | 351 |     | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.14.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.14.0 | 356 |     | fail libsec256k1_verify if count appears wrong | @jackcmay |
 | G74BkWBzmsByZ1kxHy44H3wjwp5hp7JbrGRuDpco22tY | v1.14.0 | 360 |  | [fix root in vote state updates](https://github.com/solana-labs/solana/issues/27361) | @carllin |
