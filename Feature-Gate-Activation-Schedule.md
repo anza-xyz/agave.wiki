@@ -56,6 +56,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.14.0 | 348 | 423 | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.14.0 | 349 | 425 | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.14.0 | 351 | 426 | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
+| Vo5siZ442SaZBKPXNocthiXysNviW4UYPwRFggmbgAp | v1.8.15 | 403 | 428 | [fixes Bank::transaction_count to include all committed transactions](https://github.com/solana-labs/solana/issues/29349) | @carllin |
 | **Feature gates below are pending Devnet activation** | - | - | - | - | - |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.14.0 | 355 |     | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
 | 54KAoNiUERNoWWUhTWWwXgym94gzoXFVnHyQwPA18V9A | v1.14.0 | 356 |     | fail libsec256k1_verify if count appears wrong | @jackcmay |
@@ -69,7 +70,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 | 397 |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @Lichtso |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.14.0 | 399 |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
-| Vo5siZ442SaZBKPXNocthiXysNviW4UYPwRFggmbgAp | v1.8.15 | 403 |     | [fixes Bank::transaction_count to include all committed transactions](https://github.com/solana-labs/solana/issues/29349) | @carllin |
 | **Feature gates below are pending Testnet activation** | - | - | - | - | - |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.14.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.14.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
