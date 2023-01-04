@@ -50,7 +50,6 @@ The version ceiling is the currently recommended software version for a cluster.
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | **Feature gates below are pending Mainnet Beta activation** | - | - | - | - | - |
-| ALBk3EWdeAg2WAGf6GPDUf1nynyNqCdEVmgouG7rpuCj | v1.10.29 | 339 | 342 | [prevent closing active vote accounts](https://github.com/solana-labs/solana/issues/24488) | @willhickey blocked pending testing on testnet|
 | 4Di3y24QFLt5QEUPZtbnjyfQKfm6ZMTfa6Dw1psfoMKU | v1.10.10 | 326 | 324 | [drops redundant turbine propagation path](https://github.com/solana-labs/solana/issues/24352) | @behzadnouri blocked on "that one (#24352) I would rather activate once the turbine improvements are shipped to mainnet. (i.e mainnet is upgraded to v1.14)" |
 | HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.10.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand for this feature gate |
 | 437r62HoAdUb63amq3D7ENnBLDhHT2xY8eFkLJYVKK4x | v1.14.0 | 348 | 423 | [add DeactivateDelinquent instruction to stake program](https://github.com/solana-labs/solana/issues/24302) | @mvines |
