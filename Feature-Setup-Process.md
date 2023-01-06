@@ -5,7 +5,7 @@ This page seeks to explain why features are used, how they work, and some of the
 Features are useful for ensuring the entire cluster is in sync when enabling some capability. Without features, each validator would asynchronously enable the capability whenever they decide to update or pass some config parameter.
 
 # How do Features Work?
-Features work by creating a keypair so that features can be identified by a pubkey (and activated via private key). The set of active/inactive features are stored in the Bank, and the set of active features gets updated on epoch boundaries. Conditional logic can then be used in the code to query whether a feature has been activated.
+Features work by creating a keypair so that features can be identified by a pubkey (and activated via private key). The set of active/inactive features are stored in the Bank, and the set of active features gets updated on epoch boundaries (which is roughly the same time across the cluster). Conditional logic can then be used in the code to query whether a feature has been activated.
 
 # How do I add a feature?
 Note: These instructions provide mechanics on January '23. It is possible specific commands will have changed since then.
