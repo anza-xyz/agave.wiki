@@ -1,4 +1,4 @@
-*Follow these steps to activate a feature. This process is to ensure communication and coordination happens, so node operators/developer/engineers are not blindsided. The specific CLI commands and args are mostly left out on purpose, as learning how to use the CLI is not the goal of this doc; **if you are unsure of the commands, seek help before proceeding**.*
+*Follow these steps to activate a feature. This process is to ensure communication and coordination happens, so node operators/developer/engineers are not blindsided. The specific CLI commands and args are mostly left out on purpose, as learning how to use the CLI is not the goal of this doc; **if you are unsure of the commands, seek help before proceeding**. Note the precursor to these steps can be found at [Feature Setup Process](Feature-Setup-Process)*
 
 *Please check back here before each activation, as this checklist will be updated.*
 
