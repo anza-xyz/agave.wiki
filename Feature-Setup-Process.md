@@ -9,7 +9,7 @@ Features work by creating a keypair so that features can be identified by a pubk
 
 # How do I add a feature?
 Note: These instructions provide mechanics on January '23. It is possible specific commands will have changed since then.
-1. Create keypair (make sure to save this so it can be used for activation later!)
+1. Create keypair using `solana-keygen` tool (make sure to save this so it can be used for activation later!)
 1. Link the pubkey to a feature module in `feature_set.rs`
 1. Add the feature module id and short description to the `FEATURE_NAMES` HashMap in `feature_set.rs`
 1. Add whatever conditional logic is necessary (specific to your feature - e.g. `if bank.feature_set.is_active(&feature_set::my_feature::id())`)
