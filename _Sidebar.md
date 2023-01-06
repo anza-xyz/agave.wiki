@@ -3,7 +3,7 @@
   * [Learning Rust](Learning-Rust)
 * **Feature Gates**
   * [Feature Gate Activation Schedule](Feature-Gate-Activation-Schedule)
-  * [Feature Setup Process](Feature-Setup-Process)
+  * [Feature Gate Setup Process](Feature-Gate-Setup-Process)
   * [Feature Activation Process](Feature-Activation-Process)
 * **Technical**
   * [General Debugging](General-Debugging)
