@@ -69,8 +69,8 @@ The version ceiling is the currently recommended software version for a cluster.
 | 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 | 397 |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @Lichtso |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.14.0 | 399 |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
+| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.14.0 | 413 |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | **Feature gates below are pending Testnet activation** | - | - | - | - | - |
-| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.14.0 |     |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.14.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.14.0 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | @jstarry |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
