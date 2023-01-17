@@ -61,18 +61,18 @@ The version ceiling is the currently recommended software version for a cluster.
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.14.0 | 361 | 435 | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @mvines |
 | 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.14.1  | 365  | 437 | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | @AshwinSekar |
 | **Feature gates below are pending Devnet activation** | - | - | - | - | - |
-| 74CoWuBmt3rUVUrCb2JiSTvh6nXyBWUsK4SaMj3CtE3T | v1.14.12 | 415 |     | [Move serialized_len_ptr in CPI](https://github.com/solana-labs/solana/issues/29592) | @Lichtso |
+| 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 | 397 |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @Lichtso |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.14.9 | 373 |     | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.9 | 385 | | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
 | DTVTkmw3JSofd8CJVJte8PXEbxNQ2yZijvVr3pe2APPj| v1.14.9 | 394 | | [on accounts hash calculation, do not try to rehash accounts (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28934) | @jeffwashington |
-| 3uRVPBpyEJRo1emLCrq38eLRFGcu6uKSpUXqGvU8T7SZ | v1.13.5 | 397 |     | [check syscall outputs do not overlap](https://github.com/solana-labs/solana/issues/28600) | @Lichtso |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.14.0 | 399 |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 |     | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.14.0 | 413 |     | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.14.0 | 414 |  | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
+| 74CoWuBmt3rUVUrCb2JiSTvh6nXyBWUsK4SaMj3CtE3T | v1.14.12 | 415 |     | [Move serialized_len_ptr in CPI](https://github.com/solana-labs/solana/issues/29592) | @Lichtso |
+| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.14.0 | 416 |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
 | **Feature gates below are pending Testnet activation** | - | - | - | - | - |
-| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.14.0 |     |     | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay |
 | 9k5ijzTbYPtjzu8wj2ErH9v45xecHzQ1x4PMYMMxFgdM | v1.14.0 |     |     | [cap number of accounts passed to bpf program instructions](https://github.com/solana-labs/solana/issues/26628) | @jstarry |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
 | 28s7i3htzhahXQKqmS2ExzbEoUypg9krwvtK2M9UWXh9 | v1.14.0 |  |  | [updates rewards at epoch boundary using cached accounts](https://github.com/solana-labs/solana/issues/24278) | @behzadnouri |
