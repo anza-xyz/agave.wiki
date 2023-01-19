@@ -222,7 +222,7 @@ diff -u -r ./rust-src-nightly/rust-src/lib/rustlib/src/rust/library/std/src/sys/
 
 ### off cpu profiling
 
-you need to build patched `perf`: https://github.com/ryoqun/linux/tree/perf-p-offset-hack, something like this: `apt build-dep linux` and `apt install clang` and `BUILD_BPF_SKEL=1 make`
+you need to build patched `perf`: https://github.com/ryoqun/linux/tree/perf-p-offset-hack, something like this: `apt build-dep linux` and `apt install clang` and `cd tools/perf` and then `BUILD_BPF_SKEL=1 make`
 
 `~/work/linux/tools/perf/perf record  --call-graph fp --off-cpu -e dummy --proc-map-timeout 30000 -p $PID_OF_RUNNING_SOLANA_VALIDATOR`
 
