@@ -63,7 +63,7 @@ The version ceiling is the currently recommended software version for a cluster.
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.14.9 | 373 | 441 | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.14.0 | 414 | 443 | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | **Feature gates below are pending Devnet activation** | - | - | - | - | - |
-| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar (waiting for CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv to bake on testnet and be activated on devnet first) |
+| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.9 | 385 | | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
 | DTVTkmw3JSofd8CJVJte8PXEbxNQ2yZijvVr3pe2APPj| v1.14.9 | 394 | | [on accounts hash calculation, do not try to rehash accounts (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28934) | @jeffwashington |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.14.0 | 399 |     | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
