@@ -1,8 +1,8 @@
 # Logging
-Although it isn't the most advanced procedure, sometimes logging state to the screen is sufficient to figure out a problem. The following outlines how to add logging statements to a desired test.
+Although it isn't the most advanced procedure, sometimes logging state to the screen is sufficient to figure out a problem. The following outlines how to enable logging for a specific test or binary.
 
 ### Procedure
-1. Make sure the following line of code is at the top of your test to “route” log statements to terminal:
+1. Make sure the following line of code is at the top of your test or executable to “route” log statements to terminal:
 `solana_logger::setup()`
 
 1. Add any of the following statements to display whatever information you'd like:
@@ -11,20 +11,34 @@ Although it isn't the most advanced procedure, sometimes logging state to the sc
 
 1. Set the `RUST_LOG` environment variable, making sure to choose a level equal to or lower than the statement in previous step.
    - For example: `export RUST_LOG=solana=error`
-   - The level can also be specified for a single command: `RUST_LOG=solana=error cargo test your_test`
-   - The level can also be specified on a per-crate basis, such as: `RUST_LOG=solana_ledger=trace,solana_core=info cargo test your_test`
+   - The level can also be specified for a single command: `RUST_LOG=solana=warn solana-ledger-tool
+   - The level can also be specified on a per-crate basis, such as: `RUST_LOG=solana=info,solana_ledger=debug cargo test some_test`
 
-Adding log statements to executables, such as `solana-validator`, is similar. Same as before, make sure your executable is run with the proper log level, and consider adding any prints at a high level to avoid excessive output.
+For more info, check out the official documentation:
 
-For more info, check out the official documentation: https://docs.rs/log/latest/log/index.html
+https://docs.rs/log/latest/log/index.html
 
-# Debugger
-Running a failing unit test inside a debugger provides much more detail, and is a useful tool to have in your tool belt. The following outlines the process for setting up and running unit tests with `rust-lldb`.
+# Debug Builds
+Several of the following techniques require the inclusion of debug information in the binary under scrutiny in order for analysis to be useful. The easiest way to configure these options is by passing command line flags to the compiler. The following is a good, general starting point:
+```
+RUSTFLAGS='-g -C force-frame-pointers=yes'
+```
+So, a complete invocation might look like:
+```
+RUSTFLAGS='-g -C force-frame-pointers=yes' cargo build --release --bin solana-validator
+```
+Some relevant documentation:
+- https://doc.rust-lang.org/rustc/codegen-options/index.html
+- https://doc.rust-lang.org/cargo/reference/profiles.html (persistently configure options in Cargo.toml profile)
+  - Not all of the compiler options can be specified in Cargo.toml profile at the time of writing, see [here](https://doc.rust-lang.org/nightly/cargo/reference/unstable.html#profile-rustflags-option)
+
+Additionally, profiles in the Cargo.toml file also configuration in a more persistent manner. But, not all of the options that can be passed as flags can be configured in Cargo.toml at the time of writing this. See:
+
+# Attach a Debugger
+With a debug build setup, attaching a debugger will allow for very detailed inspection of an executable while it is running.
 
 ### Procedure
-
-1. Build the code in debug mode (debug mode is the default mode for `cargo build`)
-    - This is obvious, but worthwhile to mention.  It's likely that the code has already built and the tests have been run, which prompted the reason to run the test(s) in a debugger.
+1. Get a debug build by following instructions above.
 1. Locate the binary to debug
     - The unit test binaries are in `target/debug/deps`.
     - Binaries have a hash appended as a string to the end of the binary's filename.
