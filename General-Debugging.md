@@ -35,19 +35,7 @@ Some relevant documentation:
 Additionally, profiles in the Cargo.toml file also configuration in a more persistent manner. But, not all of the options that can be passed as flags can be configured in Cargo.toml at the time of writing this. See:
 
 # Attach a Debugger
-With a debug build setup, attaching a debugger will allow for very detailed inspection of an executable while it is running.
-
-### Procedure
-1. Get a debug build by following instructions above.
-1. Locate the binary to debug
-    - The unit test binaries are in `target/debug/deps`.
-    - Binaries have a hash appended as a string to the end of the binary's filename.
-1. Launch `rust-lldb`
-    - `$ rust-lldb target/debug/deps/solana_binary_to_debug-SOMEHASH`
-1. Set a breakpoint
-    - `(lldb) breakpoint set -r test_name_here`
-1. Run
-    - `(lldb) run -- test_name_here`
+With a debug build (see instructions above), a debugger will allow for very detailed inspection of an executable while it is running. Recall that a binary can be launched with the debugger attached, or the debugger can attach to an already running process. `gdb` seems to work well, but `rust-lldb` seems to be another option as well.
 
 # Core Dumps
 Inspecting core dumps can be useful for examining the state of a program at the time of a crash.
