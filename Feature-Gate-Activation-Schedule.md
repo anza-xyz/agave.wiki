@@ -94,6 +94,7 @@ The version ceiling is the currently recommended software version for a cluster.
 A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.15.0 |     |     | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso |
 | J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.15.0 |     |     | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.15.0 |     |     | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto |
-| EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | 1.15.0 |     |     | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
-| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | 1.15.0 |     |     | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @brennanwatt |
-| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | 1.15.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto |
+| EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.15.0 |     |     | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
+| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.15.0 |     |     | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @brennanwatt |
+| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.15.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto |
+| 4UDcAfQ6EcA6bdcadkeHpkarkhZGJ7Bpq7wTAiRMjkoi | v1.15.0 |     |     | [disable builtin loader ownership chains](https://github.com/solana-labs/solana/issues/29956) | @Lichtso |
