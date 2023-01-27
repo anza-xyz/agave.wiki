@@ -3,7 +3,7 @@ This page is meant to provide some steps to identify and narrow down the cause o
 1. Gathering the necessary artifacts to reproduce the issue locally
 1. Testing with both "good" (consensus matches cluster) and "bad" code versions
 1. Diffing good/bad output to identify accounts and/or transactions where consensus broke
-1. Inspiration for debugging why account/transaction handling might have differed between versions
+1. Inspiration for root causing beyond above step
 
 ## Identifying a Consensus Failure
 There are several symptoms that could be indicative of a consensus failure; these include:
