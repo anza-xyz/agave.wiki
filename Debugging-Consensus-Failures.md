@@ -40,6 +40,7 @@ For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure
 Once the offending slot is known, the first step is collecting a ledger to reliably and quickly reproduce the issue. This process can be a little complicated in itself, and more details on this can be found TODO. Namely, a ledger with the following is needed to replay:
 - A snapshot at slot `SNAPSHOT_SLOT` where `SNAPSHOT_SLOT` < `FAIL_SLOT`.
    - This is the file of form `snapshot-SNAPSHOT_SLOT-HASH.tar.zst` 
+   - Creating a snapshot at `FAIL_SLOT - 1` will minimize time spent replaying additional times. You only need to create a new snapshot once, but you might replay from that snapshot numerous times.
 - The shreds (transaction data) for slots [`SNAPSHOT_SLOT`, `FAIL_SLOT`].
    - This is the data contained in `rocksdb` directory.
    - For good measure and if available, grab the shreds for slots `SNAPSHOT_SLOT - 1` and `FAIL_SLOT + 1` as well
@@ -181,7 +182,7 @@ If a transaction had different result between versions, it is very possible that
 ```
 $ < output.log grep TX_SIGNATURE
 ```
-Depending on the situation, adding the flags to include lines before and after match might be helpful. But, there will be a line of log output that includes the signature, and also includes the error right at the start.
+Depending on the situation, adding the flags to include lines before and after match might be helpful. For example, if the transaction errored, the following line will give details:
 ```
 [TIMESTAMP DEBUG solana_runtime::bank] tx error: Err(...
 ```
