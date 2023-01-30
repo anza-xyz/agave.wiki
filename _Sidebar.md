@@ -4,7 +4,7 @@
 * **Feature Gates**
   * [Feature Gate Activation Schedule](Feature-Gate-Activation-Schedule)
   * [Feature Gate Setup Process](Feature-Gate-Setup-Process)
-  * [Feature Activation Process](Feature-Activation-Process)
+  * [Feature Gate Activation Process](Feature-Gate-Activation-Process)
 * **Technical**
   * [General Debugging](General-Debugging)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
