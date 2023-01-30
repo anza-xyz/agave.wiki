@@ -17,10 +17,16 @@ Refer to the [Feature Gate Activation Schedule] to make sure this feature gate i
 
 Message that you intend to activate a feature gate. Specify the cluster (i.e. Testnet, Devnet, Mainnet-beta), and the feature gate name/description.  For example:
 
-> 🚨 **Feature Gate Activation** 🚨 Any objections to activating this feature gate on *Testnet*?
+> 🚨 **Feature Gate Activation** 🚨 Any objections to activating this feature gate on *Testnet* for epoch 400, beginning approximately 1 day 2 hours from now?
 > ```
 > Ftok4njE8b7tDffYkC5bAbCaQv5sL6jispYrprzatUwN | SPL Token Program version 3.4.0 release #24740
 > ```
+Template:
+> ```🚨 **Feature Gate Activation** 🚨 Any objections to activating this feature gate on *<cluster>* for epoch <next epoch>, beginning approximately <days> day <hours> hours from now?
+> <feature pubkey> | <feature description>
+> ```
+
+
 
 🙋 *TODO: How much time before the next epoch should this message happen?*
 
