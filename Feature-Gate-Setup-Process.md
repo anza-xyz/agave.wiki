@@ -12,4 +12,4 @@ Note: These instructions provide mechanics on January '23. It is possible specif
 1. Follow the steps described at the top of [feature_set.rs](https://github.com/solana-labs/solana/blob/master/sdk/src/feature_set.rs) to generate keypair, create public module, and add desired feature switch logic
 1. Create a new Feature Gate issue on GitHub. For example, [#24352](https://github.com/solana-labs/solana/issues/24352)
 1. Update the [Feature Gate Activation Schedule](Feature-Gate-Activation-Schedule) page
-1. After code has been pushed in, refer to [Feature Activation Process](Feature-Activation-Process) for next steps
+1. After code has been pushed in, refer to [Feature Activation Process](Feature-Gate-Activation-Process) for next steps
