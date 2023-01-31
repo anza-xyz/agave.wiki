@@ -28,6 +28,12 @@ Template:
 <feature pubkey> | <feature description>
 ```
 
+### 4. Message intent to activate in appropriate cluster channel: [`#mb-announcements`] [`#testnet-announcements`] [`#devnet-announcements`]
+Template:
+```
+🚨 **Feature Gate Activation** 🚨 I am planning to activate this feature gate on *<cluster>* for epoch <next epoch>, beginning in approximately <days> day(s) <hours> hour(s). This will fork nodes not running at least <minimum version(s)>. Please see #releng for discussion.
+<feature pubkey> | <feature description>
+```
 
 
 🙋 *TODO: How much time before the next epoch should this message happen?*
@@ -35,16 +41,16 @@ Template:
 🙋 *TODO: How much time should you wait before activating?*
 
 
-### 4. Activate the feature gate
+### 5. Activate the feature gate
 
 **Double check you are specifying the correct cluster!**
 
 Perform the feature gate activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
 
 
-### 5. Post-activation tasks
+### 6. Post-activation tasks
 
-1. Message in [`#releng`] that the feature gate has been activated
+1. Message in [`#releng`] and the appropriate #<cluster>-announcements that the feature gate has been activated
 2. Update the [Feature Gate Activation Schedule]
 3. Update the feature Gate's PR for the activation epoch
 
@@ -54,3 +60,6 @@ Perform the feature gate activation. Plan to be available and around at the next
 [Feature Gate Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule
 [Solana Discord]: https://discordapp.com/invite/pquxPsq
 [`#releng`]: https://discord.com/channels/428295358100013066/910937142182682656
+[`#mb-announcements`]: https://discord.com/channels/428295358100013066/669406841830244375
+[`#testnet-announcements`]: https://discord.com/channels/428295358100013066/594138785558691840
+[`#devnet-announcements`]: https://discord.com/channels/428295358100013066/749059399875690557
