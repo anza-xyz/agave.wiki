@@ -54,11 +54,9 @@ Perform the feature gate activation. Plan to be available and around at the next
 
 ### 6. Post-activation tasks
 
-1. Message in [`#releng`] and the appropriate #<cluster>-announcements that the feature gate has been activated
+1. Message in [`#releng`] and the appropriate `#<cluster>-announcements` that the feature gate has been activated
 2. Update the [Feature Gate Activation Schedule]
 3. Update the feature Gate's PR for the activation epoch
-
-🙋 *TODO: Should there be an announcement in the cluster-specific Discord channel?*
 
 
 [Feature Gate Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule
