@@ -28,7 +28,11 @@ Template:
 <feature pubkey> | <feature description>
 ```
 
-### 4. Message intent to activate in appropriate cluster channel: [`#mb-announcements`] [`#testnet-announcements`] [`#devnet-announcements`]
+### 4. Message intent to activate in appropriate cluster channel
+
+Channels:
+[`#mb-announcements`] [`#testnet-announcements`] [`#devnet-announcements`]
+
 Template:
 ```
 🚨 **Feature Gate Activation** 🚨 I am planning to activate this feature gate on *<cluster>* for epoch <next epoch>, beginning in approximately <days> day(s) <hours> hour(s). This will fork nodes not running at least <minimum version(s)>. Please see #releng for discussion.
