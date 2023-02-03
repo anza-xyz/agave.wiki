@@ -43,7 +43,7 @@ The version ceiling is the current minimum supported software version for a clus
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
-| v1.14.12  | v1.14.12  | v1.13.5      |
+| v1.14.12  | v1.14.10  | v1.13.5      |
 
 ## Current Schedule
 
