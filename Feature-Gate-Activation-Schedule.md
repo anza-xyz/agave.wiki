@@ -39,7 +39,7 @@ Given the following schedule:
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | v1.10.1 |     |     | check physical overlapping regions |
 
 ## Version Ceiling
-The version ceiling is the currently recommended software version for a cluster.  A feature gate introduced in any higher software version is **incompatible** with the given cluster
+The version ceiling is the current minimum supported software version for a cluster.  A feature gate introduced in any higher software version is **incompatible** with the given cluster
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
