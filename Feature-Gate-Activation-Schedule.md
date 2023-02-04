@@ -20,7 +20,7 @@ Feature gate activation so far has been ad-hoc, to help organize and communicate
 
 To determine which feature gate will be activated next:
 
-- Feature gates must be activated on Testnet, then Devnet, then mainnet beta
+- Feature gates must be activated on testnet, then devnet, then finally mainnet beta
 - For each network, the next feature gate that has not been enabled will be enabled next
 
 
@@ -39,7 +39,7 @@ Given the following schedule:
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | v1.10.1 |     |     | check physical overlapping regions |
 
 ## Version Floor
-The version floor is the current minimum supported software version for a cluster.
+The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in.
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
