@@ -38,8 +38,8 @@ Given the following schedule:
 | 7g9EUwj4j7CS21Yx1wvgWLjSZeh5aPq8x9kpoPwXM8n8 | v1.10.3 | 334 |     | limit secp256k1 recovery id |
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | v1.10.1 |     |     | check physical overlapping regions |
 
-## Version Ceiling
-The version ceiling is the current minimum supported software version for a cluster.  A feature gate introduced in any higher software version is **incompatible** with the given cluster
+## Version Floor
+The version floor is the current minimum supported software version for a cluster.
 
 | Testnet  | Devnet   | Mainnet Beta |
 | :------: | :------: | :----------: |
