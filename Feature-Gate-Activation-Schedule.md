@@ -100,3 +100,4 @@ A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.15.0 |     |     | [enable alt
 | 4UDcAfQ6EcA6bdcadkeHpkarkhZGJ7Bpq7wTAiRMjkoi | v1.15.0 |     |     | [disable builtin loader ownership chains](https://github.com/solana-labs/solana/issues/29956) | @Lichtso |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 |     |     | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago |
 | A8xyMHZovGXFkorFqEmVH2PKGLiBip5JD7jt4zsUWo4H | v1.16.0 |     |     | [remove congestion multiplier](https://github.com/solana-labs/solana/issues/29881) | @taozhu-chicago |
+| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.15.1 |     |     | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots |
