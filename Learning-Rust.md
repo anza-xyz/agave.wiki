@@ -13,5 +13,6 @@ Since the Solana codebase is in [Rust](https://www.rust-lang.org), it's importan
 - [The Little Book of Rust Macros](https://danielkeep.github.io/tlborm/)
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
 - [Idiomatic Rust](http://idiomatic.rs)
+- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/checklist.html)
 
 For even more, including podcasts/videos/etc, check out: [Where to go to learn Rust in 2021](https://loige.co/where-to-go-to-learn-rust-in-2021/).
