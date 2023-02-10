@@ -3,15 +3,15 @@
 *Please check back here before each activation, as this checklist will be updated.*
 
 ### Timing
-The timeline for an activation varies and requires weighing the urgency of the gated feature against the inconvenience of forking validators and RPC nodes. When possible avoid forking validators and RPC nodes and avoid activating feature gates on the weekend. If you're unsure ask for guidance in [`#releng`]. 
+Once your feature is next on the schedule it should be activated within 1 or 2 epochs. When possible avoid forking validators and RPC nodes and avoid activating feature gates on the weekend. If you're unsure ask for guidance in [`#releng`]. 
 
-Here's a sample schedule. Adjust it based on the urgency of the feature, feedback from operators
-|Time until epoch boundary | Action | 
-|--------------------------|--------|
-|24 hrs| Post intent in releng|
-|23 hrs| Post intent in cluster channel|
-|12 hrs| Schedule feature gate for activation and post Discord reminders that the activation is scheduled.|
-| 0 hrs| The cluster will automatically enable your feature gate. Do [Post activation tasks](#6-post-activation-tasks). |
+The process of activating a feature gate takes a day or two. Here's a sample schedule. Adjust it based on feedback from operators, timezones, and weekends.
+|Time until epoch boundary |Time since prior step| Action | 
+|--------------------------|---------------------|--------|
+|24 hours| Post intent in releng|
+||1 hour| Post intent in cluster channel|
+||12 hours| Schedule feature gate for activation and post Discord reminders that the activation is scheduled.|
+| 0 hrs|| The cluster will automatically enable your feature gate. Do [Post activation tasks](#6-post-activation-tasks). |
 
 ### 1. Ensure the feature gate can be activated
 
@@ -54,9 +54,7 @@ Template:
 **Double check you are specifying the correct cluster!**
 
 Perform the feature gate activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
-```
-solana feature activate my-feature-key.json -ut
-```
+
 Message in [`#releng`] and the appropriate `#<cluster>-announcements` that the feature gate has been activated
 
 
