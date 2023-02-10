@@ -2,6 +2,16 @@
 
 *Please check back here before each activation, as this checklist will be updated.*
 
+### Timing
+The timeline for an activation varies and requires weighing the urgency of the gated feature against the inconvenience of forking validators and RPC nodes. When possible avoid forking validators and RPC nodes and avoid activating feature gates on the weekend. If you're unsure ask for guidance in [`#releng`]. 
+
+Here's a sample schedule. Adjust it based on the urgency of the feature, feedback from operators
+|Time until epoch boundary | Action | 
+|--------------------------|--------|
+|24 hrs| Post intent in releng|
+|23 hrs| Post intent in cluster channel|
+|12 hrs| Schedule feature gate for activation and post Discord reminders that the activation is scheduled.|
+| 0 hrs| The cluster will automatically enable your feature gate. Do [Post activation tasks](#6.-post-activation-tasks). |
 
 ### 1. Ensure the feature gate can be activated
 
@@ -39,24 +49,20 @@ Template:
 <feature pubkey> | <feature description>
 ```
 
-
-🙋 *TODO: How much time before the next epoch should this message happen?*
-
-🙋 *TODO: How much time should you wait before activating?*
-
-
-### 5. Activate the feature gate
+### 5. Schedule the feature gate for activation
 
 **Double check you are specifying the correct cluster!**
 
 Perform the feature gate activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
+```
+solana feature activate my-feature-key.json -ut
+```
+Message in [`#releng`] and the appropriate `#<cluster>-announcements` that the feature gate has been activated
 
 
 ### 6. Post-activation tasks
-
-1. Message in [`#releng`] and the appropriate `#<cluster>-announcements` that the feature gate has been activated
-2. Update the [Feature Gate Activation Schedule]
-3. Update the feature Gate's PR for the activation epoch
+1. Update the [Feature Gate Activation Schedule]
+2. Update the feature Gate's PR for the activation epoch
 
 
 [Feature Gate Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule
