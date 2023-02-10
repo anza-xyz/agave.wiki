@@ -8,7 +8,7 @@ Once your feature is next on the schedule it should be activated within 1 or 2 e
 The process of activating a feature gate takes a day or two. Here's a sample schedule. Adjust it based on feedback from operators, timezones, and weekends.
 |Time until epoch boundary |Time since prior step| Action | 
 |--------------------------|---------------------|--------|
-|24 hours| Post intent in releng|
+|24 hours|| Post intent in releng|
 ||1 hour| Post intent in cluster channel|
 ||12 hours| Schedule feature gate for activation and post Discord reminders that the activation is scheduled.|
 | 0 hrs|| The cluster will automatically enable your feature gate. Do [Post activation tasks](#6-post-activation-tasks). |
