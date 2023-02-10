@@ -5,14 +5,7 @@
 ### Timing
 Once your feature is next on the schedule it should be activated within 1 or 2 epochs. When possible avoid forking validators and RPC nodes and avoid activating feature gates on the weekend. If you're unsure ask for guidance in [`#releng`]. 
 
-The process of activating a feature gate takes a day or two. Adjust the times mentioned in steps below to avoid weekend activations and improve Discord engagement while people are awake.
-
-|Time until epoch boundary |Time since prior step| Action | 
-|--------------------------|---------------------|--------|
-|24 hours|| Post intent in releng|
-||1 hour| Post intent in cluster channel|
-||12 hours| Schedule feature gate for activation and post Discord reminders that the activation is scheduled.|
-| 0 hrs|| The cluster will automatically enable your feature gate. Do [Post activation tasks](#6-post-activation-tasks). |
+The process of activating a feature gate takes a day or two. Adjust the times mentioned in steps below to avoid weekend activations and improve Discord engagement by posting while people are awake.
 
 ### 1. Ensure the feature gate can be activated
 
@@ -40,8 +33,10 @@ Template:
 <feature pubkey> | <feature description>
 ```
 
+
 ### 4. Message intent to activate in appropriate cluster channel
 Suggested timing: 1 hour after posting in #releng
+
 Channels:
 [`#mb-announcements`] [`#testnet-announcements`] [`#devnet-announcements`]
 
@@ -51,8 +46,10 @@ Template:
 <feature pubkey> | <feature description>
 ```
 
+
 ### 5. Schedule the feature gate for activation
 Suggested timing: 12 hours before epoch boundary
+
 **Double check you are specifying the correct cluster!**
 
 Perform the feature gate activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
