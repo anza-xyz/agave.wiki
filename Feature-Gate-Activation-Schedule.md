@@ -78,7 +78,7 @@ The version floor is the current minimum supported software version for a cluste
 | GmC19j9qLn2RFk5NduX6QXaDhVpGncVVBzyM8e9WMz2F | v1.14.0 | 426 |     | [check size when translating slices](https://github.com/solana-labs/solana/issues/29687) | @jackcmay |
 | **Feature gates below are pending Testnet activation** | - | - | - | - | - |
 | 79HWsX9rpnnJBPcdNURVqygpMAfxdrAirzAGAVmf92im | v1.14.0 |     |     | [disable new deployments of deprecated sol_alloc_free_ syscall](https://github.com/solana-labs/solana/issues/24985) | @jackcmay |
-| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [Loosen CPI restrictions and charge compute for ix data len](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
+| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [Loosen CPI restrictions and charge compute for ix data len](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
 | 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 |     |     | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
