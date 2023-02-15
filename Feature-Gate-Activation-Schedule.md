@@ -63,6 +63,7 @@ The version floor is the current minimum supported software version for a cluste
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.14.9 | 373 | 441 | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.14.0 | 414 | 443 | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | 74CoWuBmt3rUVUrCb2JiSTvh6nXyBWUsK4SaMj3CtE3T | v1.14.12 | 415 | 445 | [Move serialized_len_ptr in CPI](https://github.com/solana-labs/solana/issues/29592) | @Lichtso |
+| 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 | 430 | 386 | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
 | **Feature gates below are pending Devnet activation** | - | - | - | - | - |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.9 | 385 | | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
@@ -78,8 +79,6 @@ The version floor is the current minimum supported software version for a cluste
 | GmC19j9qLn2RFk5NduX6QXaDhVpGncVVBzyM8e9WMz2F | v1.14.0 | 426 |     | [check size when translating slices](https://github.com/solana-labs/solana/issues/29687) | @jackcmay |
 | **Feature gates below are pending Testnet activation** | - | - | - | - | - |
 | 79HWsX9rpnnJBPcdNURVqygpMAfxdrAirzAGAVmf92im | v1.14.0 |     |     | [disable new deployments of deprecated sol_alloc_free_ syscall](https://github.com/solana-labs/solana/issues/24985) | @jackcmay |
-| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 |     |     | [Loosen CPI restrictions and charge compute for ix data len](https://github.com/solana-labs/solana/issues/26641) | @jstarry |
-| 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 |     |     | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry |
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
