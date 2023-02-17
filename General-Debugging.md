@@ -158,6 +158,19 @@ use this ppa:
 
 https://launchpad.net/~ryoqun/+archive/ubuntu/glibc-fp/
 
+### (optional) Enable linux kernel's addtional accounting
+
+Add `schedstats=enable delayacct` like below:
+
+```
+$ cat /etc/default/grub
+export GRUB_CMDLINE_LINUX='console=tty0 console=ttyS1,115200n8 modprobe.blacklist=igb modprobe.blacklist=rndis_host schedstats=enable delayacct'
+...
+```
+
+And run `sudo update-grub` and `reboot`.
+
+
 ### `RUSTFLAGS`
 
 sadly, stable rustc can't be used due to: https://github.com/rust-lang/rust/issues/103711. in short we need to enable `-Z build-std`.
