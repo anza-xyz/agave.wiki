@@ -127,11 +127,11 @@ $ grep -o "Updated Account: .*" {good|bad}_output.log > {good|bad}_updated_accou
 ```
 4. Diff the files from previous step that contain all updated accounts for each software version, and note any differing accounts (the pubkey is first element in tuple). Suppose that `DIFF_PUBKEY` is the / one of the accounts that has different state.
 
-### Log Differing Account(s) Details
-With known differing accounts, additional logging can be done to print out specifics of these accounts. The following patch shows where to plug into to print state for specific accounts.
+### Printing the Details
+With known differing accounts, detailed information can be printed to stdout (separate from all rust logs which go to stderr). The following patches shows where to plug into to print out specific accounts or transactions.
 
 <details>
-<summary>Patch to Print Specific Account Details</summary>
+<summary>Patch to print specific account details</summary>
 
 ```rust
 diff --git a/runtime/src/bank.rs b/runtime/src/bank.rs
@@ -151,12 +151,43 @@ index 50e8aed5fa..a451ba6ed6 100644
      ///  of the delta of the ledger since the last vote and up to now
      fn hash_internal_state(&self) -> Hash {
 +        if self.slot() == FAIL_SLOT {
-+            warn!("Account details: {:?}", self.get_account_with_fixed_root(&Pubkey::from_str("DIFF_PUBKEY").unwrap()));
++            print!("Account details: {:?}", self.get_account_with_fixed_root(&Pubkey::from_str("DIFF_PUBKEY").unwrap()));
 +        }
 +
          // If there are no accounts, return the hash of the previous state and the latest blockhash
          let accounts_delta_hash = self
              .rc
+```
+</details>
+
+<details>
+<summary>Patch to print specific transaction details</summary>
+
+```rust
+diff --git a/runtime/src/bank.rs b/runtime/src/bank.rs
+index e46faafaae..8cf4427529 100644
+--- a/runtime/src/bank.rs
++++ b/runtime/src/bank.rs
+@@ -4231,7 +4231,7 @@ impl Bank {
+         let pre_account_state_info =
+             self.get_transaction_account_state_info(&transaction_context, tx.message());
+ 
+-        let log_collector = if enable_log_recording {
++        let log_collector = if true {
+             match log_messages_bytes_limit {
+                 None => Some(LogCollector::new_ref()),
+                 Some(log_messages_bytes_limit) => Some(LogCollector::new_ref_with_limit(Some(
+@@ -4318,6 +4317,10 @@ impl Bank {
+                     .ok()
+             });
+ 
++        if format!("{:?}", tx.signature()).contains("[Signature as it appears in the Explorer]") {
++            println!("{}", log_messages.as_ref().unwrap().join("\n"));
++        }
++
+         let inner_instructions = if enable_cpi_recording {
+             Some(inner_instructions_list_from_instruction_trace(
+                 &transaction_context,
 ```
 </details>
 
