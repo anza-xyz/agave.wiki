@@ -89,7 +89,6 @@ The version floor is the current minimum supported software version for a cluste
 | GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
 | SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1. | v1.15.0  |    |    | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.15.0 | | | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
-A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.15.0 |     |     | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso |
 | J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.15.0 |     |     | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.15.0 |     |     | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto |
 | EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.15.0 |     |     | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
@@ -105,3 +104,4 @@ A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.15.0 |     |     | [enable alt
 | Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.16.0 |     |     | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso |
 | CE2et8pqgyQMP2mQRg3CgvX8nJBKUArMu3wfiQiQKY1y | v1.16.0 |     |     | [round up heap size when calculating heap cost](https://github.com/solana-labs/solana/issues/30679) | @taozhu-chicago |
 | 2HmTkCj9tXuPE4ueHzdD7jPeMf9JGCoZh5AsyoATiWEe | v1.16.0 |     |     | [stop incorrectly throwing IncorrectProgramId in bpf_loader](https://github.com/solana-labs/solana/issues/30747) | @Lichtso |
+A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.0 |     |     | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso |
