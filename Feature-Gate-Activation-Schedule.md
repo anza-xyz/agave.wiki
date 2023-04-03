@@ -108,3 +108,4 @@ A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.0 |     |     | [enable alt
 | EaQpmC6GtRssaZ3PCUM5YksGqUdMLeZ46BQXYtHYakDS | v1.16.0 |     |      | [include transaction loaded accounts data size in base fee calculation](https://github.com/solana-labs/solana/issues/30657) | @taozhu-chicago |
 | 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 |     |      | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago |
 | 5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj | v1.16.0 |     |      | [Simplify checks performed for writable upgradeable program accounts](https://github.com/solana-labs/solana/issues/30559) | @pgarg66 |
+| 16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg | v1.16.0 |     |     | [stop truncating strings in syscalls](https://github.com/solana-labs/solana/issues/31029) | @Lichtso |
