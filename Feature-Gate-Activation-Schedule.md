@@ -84,22 +84,22 @@ The version floor is the current minimum supported software version for a cluste
 | 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri, can be skipped for now |
 | HyNQzc7TMNmRhpVHXqDGjpsHzeQie82mDQXSF9hj7nAH | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri, can be skipped for now |
 | Bj2jmUsM2iRhfdLLDSTkhM5UQRQvQHm57HSmPibPtEyu | v1.14.18 |     |     | [clean up delegation errors](https://github.com/solana-labs/solana/issues/31206) | @2501babe |
-| EYVpEP7uzH1CoXzbD6PubGhYmnxRXPeq3PPsm1ba3gpo | v1.15.0 |     |     | [stop sibling instruction search at parent](https://github.com/solana-labs/solana/issues/27289) | @Lichtso |
-| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.15.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
-| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.15.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
-| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.15.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
-| SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1. | v1.15.0  |    |    | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington |
-| 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.15.0 | | | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
-| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.15.0 |     |     | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
-| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.15.0 |     |     | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto |
-| EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.15.0 |     |     | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
-| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.15.0 |     |     | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @brennanwatt |
-| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.15.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto |
-| 4UDcAfQ6EcA6bdcadkeHpkarkhZGJ7Bpq7wTAiRMjkoi | v1.15.0 |     |     | [disable builtin loader ownership chains](https://github.com/solana-labs/solana/issues/29956) | @Lichtso |
+| EYVpEP7uzH1CoXzbD6PubGhYmnxRXPeq3PPsm1ba3gpo | v1.16.0 |     |     | [stop sibling instruction search at parent](https://github.com/solana-labs/solana/issues/27289) | @Lichtso |
+| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.0 |     |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
+| 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.16.0 |  |  | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo |
+| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 |     |     | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso |
+| SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1. | v1.16.0  |    |    | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington |
+| 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | | | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
+| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 |     |     | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
+| 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.16.0 |     |     | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto |
+| EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.16.0 |     |     | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
+| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.16.0 |     |     | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @brennanwatt |
+| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.16.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto |
+| 4UDcAfQ6EcA6bdcadkeHpkarkhZGJ7Bpq7wTAiRMjkoi | v1.16.0 |     |     | [disable builtin loader ownership chains](https://github.com/solana-labs/solana/issues/29956) | @Lichtso |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 |     |     | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago |
 | A8xyMHZovGXFkorFqEmVH2PKGLiBip5JD7jt4zsUWo4H | v1.16.0 |     |     | [remove congestion multiplier](https://github.com/solana-labs/solana/issues/29881) | @taozhu-chicago |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.0 |     |     | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
-| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.15.1 |     |     | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots |
+| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.16.0 |     |     | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj | v1.16.0 |     |     | [Validator applies cost tracker to blocks during replay](https://github.com/solana-labs/solana/issues/29595) | @taozhu-chicago |
 | G6vbf1UBok8MWb8m25ex86aoQHeKTzDKzuZADHkShqm6 | v1.16.0 |     |     | [add compute budget instruction for setting account data size per transaction](https://github.com/solana-labs/solana/issues/30366)  | @taozhu-chicago |
 | Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.16.0 |     |     | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso |
