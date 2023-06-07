@@ -61,7 +61,6 @@ The version floor is the current minimum supported software version for a cluste
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.14.0 | 414 | 443 | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | 74CoWuBmt3rUVUrCb2JiSTvh6nXyBWUsK4SaMj3CtE3T | v1.14.12 | 415 | 445 | [Move serialized_len_ptr in CPI](https://github.com/solana-labs/solana/issues/29592) | @Lichtso |
 | FQnc7U4koHqWgRvFaBJjZnV8VPg6L6wWK33yJeDp4yvV | v1.14.9 | 373 | 441 | [stake split instruction uses rent sysvar](https://github.com/solana-labs/solana/issues/24045) | @jstarry |
-| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 | 454 | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | CpkdQmspsaZZ8FVAouQTtTWZkc8eeQ7V3uj7dWz543rZ | v1.14.9 | 385 | 497 | [on bank load account, do not try to fix up rent_epoch (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28541) | @jeffwashington |
 | DTVTkmw3JSofd8CJVJte8PXEbxNQ2yZijvVr3pe2APPj| v1.14.9 | 394 | 497 | [on accounts hash calculation, do not try to rehash accounts (this will be a no-op on mnb)](https://github.com/solana-labs/solana/issues/28934) | @jeffwashington |
 | 6iyggb5MTcsvdcugX7bEKbHV8c6jdLbpHwkncrgLMhfo | v1.14.0 | 399 | 497 | [stop adding hashes for skipped slots to recent blockhashes](https://github.com/solana-labs/solana/issues/24388) | @jstarry |
@@ -113,6 +112,7 @@ A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.0 |     |     | [enable alt
 DO NOT ACTIVATE!
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
+| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.1 | 315 / | 454 | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar - Needs to be re-activated on testnet to test updated behavior. Blocked until de-activated on testnet during next downgrade restart |
 | 3EPmAX94PvVJCjMeFfRFvj4avqCPL8vv3TGsZQg7ydMx | v1.14.0 |  | 435 | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @mvines - blocked on GHSA |
 | 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 | 430 | 386 | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry - Blocked for mainnet activation pending benchmarking |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.14.0 | 413 | 502 | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay blocked on RBPF feature transition fix |
