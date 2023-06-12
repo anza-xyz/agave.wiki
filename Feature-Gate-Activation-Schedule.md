@@ -120,7 +120,7 @@ DO NOT ACTIVATE!
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri, blocked on merkle shreds rollout |
 | EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.16.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto, blocked on https://github.com/solana-labs/solana/pull/31859 |
 
-### Feature are HELD
+### Features are HELD
 DO NOT ACTIVATE!
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
