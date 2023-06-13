@@ -49,7 +49,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 | 498 | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso |
 | St8k9dVXP97xT6faW24YmRSYConLbhsMJA4TJTBLmMT | v1.14.0 | 349 | 425 | [add GetMinimumDelegation instruction to stake program](https://github.com/solana-labs/solana/issues/24057) | @brooksprumo |
 | sTKz343FM8mqtyGvYWvbLpTThw3ixRM4Xk8QvZ985mw | v1.14.0 | 351 | 426 | [allow undelegated stakes to be below the minimum delegation](https://github.com/solana-labs/solana/issues/24669) | @joncinque |
 | BUS12ciZ5gCoFafUHWW8qaFMMtwFQGVxjsDheWLdqBE2 | v1.14.0 | 355 | 432 | [automatically rewind stake credits when zero vote-account credits](https://github.com/solana-labs/solana/issues/24674) | @CriesofCarrots |
@@ -123,6 +122,7 @@ DO NOT ACTIVATE!
 DO NOT ACTIVATE!
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri, can be skipped for now |
-| 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri, can be skipped for now |
-| HyNQzc7TMNmRhpVHXqDGjpsHzeQie82mDQXSF9hj7nAH | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri, can be skipped for now |
+| 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 | 498 | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso, to be reinserted at the top of MNB schedule |
+| Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
+| 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
+| HyNQzc7TMNmRhpVHXqDGjpsHzeQie82mDQXSF9hj7nAH | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
