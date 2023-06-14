@@ -60,7 +60,7 @@ Message in [`#releng`] and the appropriate `#<cluster>-announcements` that the f
 ### 6. Post-activation tasks
 1. Update the [Feature Gate Activation Schedule]
 2. Update the feature Gate's PR for the activation epoch
-
+3. In case it was the last activation of the feature, open a PR to remove its feature gating logic on master. But leave its key and description in [feature_set.rs](https://github.com/solana-labs/solana/blob/master/sdk/src/feature_set.rs).
 
 [Feature Gate Activation Schedule]: https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Schedule
 [Solana Discord]: https://discordapp.com/invite/pquxPsq
