@@ -20,22 +20,28 @@ Refer to the [Feature Gate Activation Schedule] to make sure this feature gate i
 ### 3. Message intent-to-activate in `#<cluster>-feature-gates`
 Suggested timing: 1 - 2 days before the epoch boundary
 
-Message that you intend to activate a feature gate. Specify the cluster (i.e. Testnet, Devnet, Mainnet-beta), and the feature gate name/description.  For example:
-
-> 🚨 **Feature Gate Activation** 🚨 Any objections to activating this feature gate on *Testnet* for epoch 400, beginning approximately 1 day 2 hours from now?
-> ```
-> Ftok4njE8b7tDffYkC5bAbCaQv5sL6jispYrprzatUwN | SPL Token Program version 3.4.0 release #24740
-> ```
+Create a thread to discuss activating the feature. 
 
 Template:
 ```
-🚨 **Feature Gate Activation** 🚨 Any objections to activating this feature gate on *<cluster>* for epoch <next epoch>, beginning approximately <days> day(s) <hours> hour(s) from now?
-<feature pubkey> | <feature description>
+Thread Name: 
+    <Key> - <description>
+First Message:
+    <key> is next up for activation on <cluster>
+    <feature gate issue link>
+
+    Epoch <#> starts in <time delta>
+
+    Any objection to this feature gate being activated?
+
+    cc: @feature gate owner (if not self)
 ```
 
 
-### 4. Message intent to activate in appropriate cluster channel
+### 4. Message intent to activate in appropriate cluster channel if you expect significant forking
 Suggested timing: 1 hour after posting in `#<cluster>-feature-gates`
+
+This step is only necessary if activating this feature gate will cause a significant number of nodes to fork.
 
 Channels:
 [`#mb-announcements`] [`#testnet-announcements`] [`#devnet-announcements`]
