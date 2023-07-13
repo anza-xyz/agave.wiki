@@ -9,3 +9,5 @@
   * [General Debugging](General-Debugging)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
+* **Schedule**
+  * [v1.16 Release Schedule](v1.16-Release-Schedule)
