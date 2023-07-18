@@ -41,9 +41,10 @@ Given the following schedule:
 ## Version Floor
 The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in.
 
-| Testnet  | Devnet   | Mainnet Beta |
-| :------: | :------: | :----------: |
-| v1.16.1  | v1.14.18 | v1.14.0      |
+|| Testnet  | Devnet   | Mainnet Beta |
+| :-----: | :------: | :------: | :----------: |
+| Current floor | v1.16.1  | v1.14.18 | v1.14.0      |
+| Next expected floor |  --  | v1.16.1 on 2023-07-24 | v1.14.18 on 2023-07-24 |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
