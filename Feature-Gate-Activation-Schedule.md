@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| 4UDcAfQ6EcA6bdcadkeHpkarkhZGJ7Bpq7wTAiRMjkoi | v1.14.18 | 474 | 515 | [disable builtin loader ownership chains](https://github.com/solana-labs/solana/issues/29956) | @Lichtso |
 | GmC19j9qLn2RFk5NduX6QXaDhVpGncVVBzyM8e9WMz2F | v1.14.0 | 426 | 516 | [check size when translating slices](https://github.com/solana-labs/solana/issues/29687) | @jackcmay |
 | 79HWsX9rpnnJBPcdNURVqygpMAfxdrAirzAGAVmf92im | v1.14.0 | 428 | 519 | [disable new deployments of deprecated sol_alloc_free_ syscall](https://github.com/solana-labs/solana/issues/24985) | @jackcmay |
 | noRuG2kzACwgaY7TVmLRnUNPLKNVQE1fb7X55YWBehp | v1.14.12 | 471 | 520 | [vote: Prevent commission update in the second half of epochs](https://github.com/solana-labs/solana/pull/29362) | @joncinque |
@@ -91,7 +90,7 @@ The version floor is the current minimum supported software version for a cluste
 | 5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj | v1.16.0 |     |      | [Simplify checks performed for writable upgradeable program accounts](https://github.com/solana-labs/solana/issues/30559) | @pgarg66 |
 | 16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg | v1.16.0 |     |     | [stop truncating strings in syscalls](https://github.com/solana-labs/solana/issues/31029) | @Lichtso |
 | 25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF | v1.16.0 | | | [Incremental Accounts Hash](https://github.com/solana-labs/solana/issues/30819) | @apfitzge |
-| 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.16.2 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso |
+| 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.17.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines |
 
 
