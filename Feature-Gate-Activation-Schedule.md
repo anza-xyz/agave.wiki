@@ -116,7 +116,4 @@ DO NOT ACTIVATE!
 | Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
 | HyNQzc7TMNmRhpVHXqDGjpsHzeQie82mDQXSF9hj7nAH | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
-| 86HpNqzutEZwLcPxS6EHDcMNYWk6ikhteg9un7Y2PBKE | v1.14.1  | 365 | 437 | [Compact vote state updates to lower block size](https://github.com/solana-labs/solana/pull/26616) | @AshwinSekar activate in same epoch as Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq |
-| CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.14.0 | 414 | 443 | [Calculate vote credits for VoteStateUpdate per vote dequeue to match credit awards for Vote instruction](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar activate in same epoch as Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq|
-| Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.14.19 | 315  | 454 | [new vote state update instructions](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar  |
 | zk1snxsc6Fh3wsGNbbHAJNHiJoYgF29mMnTSusGx5EJ | v1.16.0 |      |     | [enable zk token proof program](https://github.com/solana-labs/solana/issues/32613) | @samkimcrypto  |
