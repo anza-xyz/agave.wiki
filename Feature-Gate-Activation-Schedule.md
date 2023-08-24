@@ -88,6 +88,7 @@ The version floor is the current minimum supported software version for a cluste
 | 25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF | v1.16.0 | | | [Incremental Accounts Hash](https://github.com/solana-labs/solana/issues/30819) | @apfitzge |
 | EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.16.5 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto |
 | 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | | | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeff.washington|
+| GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | | | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.17.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines |
 | HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi |
@@ -116,4 +117,4 @@ DO NOT ACTIVATE!
 | Gz1aLrbeQ4Q6PTSafCZcGWZXz91yVRi7ASFzFEr1U4sa | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | 84zy5N23Q9vTZuLc9h1HWUtyM9yCFV2SCmyP9W9C3yHZ | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
 | HyNQzc7TMNmRhpVHXqDGjpsHzeQie82mDQXSF9hj7nAH | v1.14.13 |     |     | [adds feature to (temporarily) drop merkle shreds from testnet #29711](https://github.com/solana-labs/solana/pull/29711) | @behzadnouri |
-| zk1snxsc6Fh3wsGNbbHAJNHiJoYgF29mMnTSusGx5EJ | v1.16.0 |      |     | [enable zk token proof program](https://github.com/solana-labs/solana/issues/32613) | @samkimcrypto  |
+| zk1snxsc6Fh3wsGNbbHAJNHiJoYgF29mMnTSusGx5EJ | v1.16.0 |      |     | [enable zk token proof program](https://github.com/solana-labs/solana/issues/32613) | @samkimcrypto  |reduce stake warmup cooldown from 25% to 9%
