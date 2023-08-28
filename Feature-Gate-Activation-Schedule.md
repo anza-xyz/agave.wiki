@@ -92,7 +92,7 @@ The version floor is the current minimum supported software version for a cluste
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.17.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines |
 | HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi |
-
+| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v1.17.0 | | | [Enable account data direct mapping](https://github.com/solana-labs/solana/issues/29708) | @alessandrod |
 
 
 
