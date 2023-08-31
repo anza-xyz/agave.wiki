@@ -90,7 +90,7 @@ The version floor is the current minimum supported software version for a cluste
 | 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | | | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeff.washington|
 | GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | | | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar
 | BTWmtJC8U5ZLMbBUUA1k6As62sYjPEjAiNAT55xYGdJU | v1.14.26 v1.16.11 | | | [ revises turbine epoch stakes for shreds propagation #32743](https://github.com/solana-labs/solana/pull/32743) | @behzadnouri |
-| D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri, blocked on merkle shreds rollout |
+| D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri |
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.17.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines |
 | HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi |
