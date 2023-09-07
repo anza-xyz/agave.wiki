@@ -57,7 +57,11 @@ systemctl status apport
 $ ulimit -c
 unlimited
 ```
-If the above is `0`, no core files will be created. Note that you can configure the value with ulmit; however, that value won't extend to other processes or persist. To persistently allow unlimited dumps for all processes, add a line to `/etc/security/limits.conf`.
+If the above is `0`, no core files will be created. Note that you can configure the value with ulmit; however, that value won't extend to other processes or persist. To persistently allow unlimited dumps for all processes, add something like this to `/etc/security/limits.conf`.
+```
+* soft core unlimited
+* hard core unlimited
+```
 
 # Memory Profiling
 At the time of writing this, the project is using [jemalloc](https://github.com/jemalloc/jemalloc) in place of the system allocator. jemalloc has some builtins to allow profiling; the following procedure outlines how to do so. The [jemalloc wiki](https://github.com/jemalloc/jemalloc/wiki) also has some good documentation, specifically in the "Use cases" pages.
