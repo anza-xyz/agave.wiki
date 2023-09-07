@@ -19,20 +19,19 @@ For more info, check out the official documentation:
 https://docs.rs/log/latest/log/index.html
 
 # Debug Builds
+Debug symbols are necessary in order for things like backtraces to be useful. However, using an unoptimized debug build would result in the binaries running too slow to be useful (ie the validator being unable to keep up with cluster). So, we need to build an optimized build with debug symbols. This can be done with:
 Several of the following techniques require the inclusion of debug information in the binary under scrutiny in order for analysis to be useful. The easiest way to configure these options is by passing command line flags to the compiler. The following is a good, general starting point:
 ```
-RUSTFLAGS='-g -C force-frame-pointers=yes'
+RUSTFLAGS='-g' cargo build --release --bin solana-validator
 ```
-So, a complete invocation might look like:
+As of v1.17, a custom profile has been added that does this as well:
 ```
-RUSTFLAGS='-g -C force-frame-pointers=yes' cargo build --release --bin solana-validator
+cargo build --profile release-with-debug --bin solana-validator
 ```
 Some relevant documentation:
 - https://doc.rust-lang.org/rustc/codegen-options/index.html
 - https://doc.rust-lang.org/cargo/reference/profiles.html (persistently configure options in Cargo.toml profile)
   - Not all of the compiler options can be specified in Cargo.toml profile at the time of writing, see [here](https://doc.rust-lang.org/nightly/cargo/reference/unstable.html#profile-rustflags-option)
-
-Additionally, profiles in the Cargo.toml file also configuration in a more persistent manner. But, not all of the options that can be passed as flags can be configured in Cargo.toml at the time of writing this. See:
 
 # Attach a Debugger
 With a debug build (see instructions above), a debugger will allow for very detailed inspection of an executable while it is running. Recall that a binary can be launched with the debugger attached, or the debugger can attach to an already running process. `gdb` seems to work well, but `rust-lldb` seems to be another option as well.
