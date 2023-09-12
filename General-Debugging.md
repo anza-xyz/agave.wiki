@@ -38,7 +38,7 @@ With a debug build (see instructions above), a debugger will allow for very deta
 # Core Dumps
 Inspecting core dumps can be useful for examining the state of a program at the time of a crash.
 
-## Generating Core Dumps
+## Enabling Core Dumps
 System configuration may not allow the generation of core dumps by default. Perform the following steps to allow generation of core dumps:
 
 1. Check that a program is configured to handle core patterns by printing the contents of `/proc/sys/kernel/core_pattern`. For example,
@@ -59,6 +59,13 @@ If the above is `0`, no core files will be created. Note that you can configure 
 ```
 * soft core unlimited
 * hard core unlimited
+```
+
+## Finding Core Dumps
+Core dumps may be found in the following locations (depending on the utility that handles the dumps):
+```
+/var/crash/
+/var/lib/apport/coredump/
 ```
 
 # Memory Profiling
