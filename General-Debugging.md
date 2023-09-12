@@ -55,10 +55,10 @@ systemctl status apport
 $ ulimit -c
 unlimited
 ```
-If the above is `0`, no core files will be created. Note that you can configure the value with ulmit; however, that value won't extend to other processes or persist. To persistently allow unlimited dumps for all processes from a user `sol`, add something like this to `/etc/security/limits.conf`.
+If the above is `0`, no core files will be created. Note that you can configure the value with ulmit; however, that value won't extend to other processes or persist. To persistently allow unlimited dumps for all processes from any user, add something like this to `/etc/security/limits.conf`.
 ```
-sol soft core unlimited
-sol hard core unlimited
+* soft core unlimited
+* hard core unlimited
 ```
 
 ## Finding Core Dumps
