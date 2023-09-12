@@ -20,7 +20,6 @@ https://docs.rs/log/latest/log/index.html
 
 # Debug Builds
 Debug symbols are necessary in order for things like backtraces to be useful. However, using an unoptimized debug build would result in the binaries running too slow to be useful (ie the validator being unable to keep up with cluster). So, we need to build an optimized build with debug symbols. This can be done with:
-Several of the following techniques require the inclusion of debug information in the binary under scrutiny in order for analysis to be useful. The easiest way to configure these options is by passing command line flags to the compiler. The following is a good, general starting point:
 ```
 RUSTFLAGS='-g' cargo build --release --bin solana-validator
 ```
