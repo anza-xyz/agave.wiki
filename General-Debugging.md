@@ -48,8 +48,13 @@ $ cat /proc/sys/kernel/core_pattern
 ```
 2. Confirm that the service in step above is enabled; it might be disabled by default (ie if you're using apport).
 ```
-systemctl status apport
+# Check service status
+$ systemctl status apport
+
+# Enable service (must be run as root)
+$ sudo systemctl start apport
 ```
+
 3. Confirm that the limit for created core files is large enough.
 ```
 $ ulimit -c
