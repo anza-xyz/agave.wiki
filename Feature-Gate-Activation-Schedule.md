@@ -52,14 +52,14 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 | 485 | 541 | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso | |
+| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 | 485 | 541 | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso | Yes |
 | Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.16.1 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
 | 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.16.0 | 489 | 545 | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo | |
 | A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.1 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry | |
 | SVn36yVApPLYsa8koK3qUcy14zXDnqkNYWyUh1f4oK1  | v1.16.0 | 493 | 549 | [ignore slot when calculating an account hash](https://github.com/solana-labs/solana/issues/28420) | @jeffwashington | |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo | |
-| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso | |
+| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso | Yes |
 | GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso | |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.16.0 | 496 | 556 | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto | |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 | 497 | 557 | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago | |
