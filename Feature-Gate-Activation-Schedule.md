@@ -39,12 +39,12 @@ Given the following schedule:
 | nWBqjr3gpETbiaVj3CBJ3HFC5TMdnJDGt21hnvSTvVZ  | v1.10.1 |     |     | check physical overlapping regions | |
 
 ## Version Floor
-The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in.
+The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in. For minor version updates on mainnet-beta the version floor will be raised (and activations will begin) two full epochs after 95% of stake adopts the new minor version.
 
 || Testnet  | Devnet   | Mainnet Beta |
 | :-----: | :------: | :------: | :----------: |
-| Current floor | v1.16.1  | v1.16.1 | v1.14.19 |
-| Next expected floor * | -- | -- |  --  |
+| Current floor | v1.16.7  | v1.16.1 | v1.14.19 |
+| Next expected floor * | v1.16.9 on 2023-10-05 | v1.16.7 on 2023-10-09 |  --  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
