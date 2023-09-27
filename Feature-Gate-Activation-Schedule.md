@@ -84,6 +84,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx | v1.16.14 | | | [better error codes for tx lamport check](https://github.com/solana-labs/solana/issues/33353) | @Lichtso | |
 | 25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF | v1.16.0 | | | [Incremental Accounts Hash](https://github.com/solana-labs/solana/issues/30819) | @apfitzge (please also include @brooksprumo) | |
 | GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | | | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar |
 | BTWmtJC8U5ZLMbBUUA1k6As62sYjPEjAiNAT55xYGdJU | v1.14.26 v1.16.11 | | | [ revises turbine epoch stakes for shreds propagation #32743](https://github.com/solana-labs/solana/pull/32743) | @behzadnouri | |
