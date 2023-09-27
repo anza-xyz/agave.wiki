@@ -52,8 +52,8 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 | 485 | 541 | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso | Yes |
 | Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.16.1 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
+| GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 | 485 | 541 | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso | Yes |
 | 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.16.0 | 489 | 545 | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo | |
 | A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.1 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry | |
