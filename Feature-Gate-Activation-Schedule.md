@@ -76,7 +76,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx | v1.16.14 | 533 | | [better error codes for tx lamport check](https://github.com/solana-labs/solana/issues/33353) | @Lichtso | |
+| Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx | v1.14.28 | 533 | | [better error codes for tx lamport check](https://github.com/solana-labs/solana/issues/33353) | @Lichtso | |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.14 | 520 |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
 | 16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg | v1.16.0 | 522 |     | [stop truncating strings in syscalls](https://github.com/solana-labs/solana/issues/31029) | @Lichtso | |
 | 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 | 523 |      | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago | |
