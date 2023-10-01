@@ -98,17 +98,17 @@ The version floor is the current minimum supported software version for a cluste
 DO NOT ACTIVATE!
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.16.1 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
-| A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.16.1 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
-| 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.14.3 | 430 | 386 | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry - Blocked for mainnet activation pending benchmarking | |
-| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.16.1 | 413 | 502 | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay | |
-| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.16.1 | 416 | 502 | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay | |
-| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.16.1 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand | |
-| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14.0 | 419 |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry -- blocked by direct mapping and perf/cost modelling | |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj | v1.16.0 |     |     | [Validator applies cost tracker to blocks during replay](https://github.com/solana-labs/solana/issues/29595) | @taozhu-chicago, blocked on https://github.com/solana-labs/solana/issues/31379 | |
-| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.16.5 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto | |
 | EaQpmC6GtRssaZ3PCUM5YksGqUdMLeZ46BQXYtHYakDS | v1.16.0 |     |      | [include transaction loaded accounts data size in base fee calculation](https://github.com/solana-labs/solana/issues/30657) | @taozhu-chicago - block on #27839 and #30366 | Yes |
+| Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.17.0 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
+| A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.17.0 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
+| 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.17.0 | 413 | 502 | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay | |
+| 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.17.0 | 416 | 502 | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay | |
+| HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3 | v1.17.0 | 277 | 368 | [blake3 syscall](https://github.com/solana-labs/solana/issues/27099) | @jackcmay blocked on user demand | |
+| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.17.0 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto | |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v1.17.0 | | | [Enable account data direct mapping](https://github.com/solana-labs/solana/issues/29708) | @alessandrod | |
+| 9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK | v1.17.0 | 430 | 386 | [Increase transaction account lock limit](https://github.com/solana-labs/solana/issues/27241) | @jstarry - Blocked for mainnet activation pending benchmarking | |
+| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.17.0 | 419 |     | [loosen cpi restrictions](https://github.com/solana-labs/solana/issues/26641) | @jstarry -- blocked by direct mapping and perf/cost modelling | |
 | EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn | v1.17.0 | | | [Enable altbn128 compression](https://github.com/solana-labs/solana/issues/33398) | @samkim-crypto | |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.0 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
