@@ -52,6 +52,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx | v1.14.28 / v1.16.14 | 533 | 574 | [better error codes for tx lamport check](https://github.com/solana-labs/solana/issues/33353) | @Lichtso | |
 | 7Vced912WrRnfjaiKRiNBcbuFw7RrnLv3E3z95Y4GTNc | v1.14.0 | 402 | 498 | [enable early verification of account modifications](https://github.com/solana-labs/solana/issues/26589) | @Lichtso | |
 | GQALDaC48fEhZGWRj9iL5Q889emJKcj3aCvHF7VCbbF4 | v1.16.0 | 485 | 541 | [limit max instruction trace length](https://github.com/solana-labs/solana/issues/27939) | @Lichtso | Yes |
 | 9gxu85LYRAcZL38We8MYJ4A9AwgBBPtVBAqebMcT1241 | v1.16.0 | 489 | 545 | [cap accounts data allocations per transaction](https://github.com/solana-labs/solana/issues/27375) | @brooksprumo | |
@@ -74,7 +75,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx | v1.14.28 / v1.16.14 | 533 | | [better error codes for tx lamport check](https://github.com/solana-labs/solana/issues/33353) | @Lichtso | |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.14 | 520 |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
 | 16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg | v1.16.0 | 522 |     | [stop truncating strings in syscalls](https://github.com/solana-labs/solana/issues/31029) | @Lichtso | |
 | 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 | 523 |      | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago | |
