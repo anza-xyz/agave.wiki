@@ -89,9 +89,10 @@ The version floor is the current minimum supported software version for a cluste
 | 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | | | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington| |
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | | | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots, hold after devnet to sync with Redelegate | |
+| GUrp5BKMyDazsAp9mBoVD6orE5ihXNRPC3jkBRfx6Lq7 | v1.17.0 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
 | 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | | | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 | 2oXpeh141pPZCTCFHBsvCwG2BtaHZZAtrVhwaxSy6brS | v1.18.0 | | | [Timely vote credits](https://github.com/solana-labs/solana/issues/32857) | @AshwinSekar | Requires community vote, strongly prefer to wait until new feature-gate program doesn't require trusted setup for this vote |
-| GUrp5BKMyDazsAp9mBoVD6orE5ihXNRPC3jkBRfx6Lq7 | v1.17.0 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
+
 
 ### Features are BLOCKED
 DO NOT ACTIVATE!
