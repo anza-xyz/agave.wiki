@@ -65,7 +65,12 @@ If the above is `0`, no core files will be created. Note that you can configure 
 * soft core unlimited
 * hard core unlimited
 ```
-
+The above raises the limit for every process and every user. If the process is being run from `systemd`, the following `LimitCORE` line can be added to the service file to only raise the limit for that service.
+```
+[Service]
+...
+LimitCORE=infinity
+```
 ## Finding Core Dumps
 Core dumps may be found in the following locations (depending on the utility that handles the dumps):
 ```
