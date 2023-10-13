@@ -74,6 +74,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | | | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington| |
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.17 | 520 |     | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
 | 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 | 523 |      | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago | |
 | 5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj | v1.16.0 | 530 |      | [Simplify checks performed for writable upgradeable program accounts](https://github.com/solana-labs/solana/issues/30559) | @pgarg66 | |
@@ -84,7 +85,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | | | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington| |
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 |     |     | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | | | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots, hold after devnet to sync with Redelegate | |
 | GUrp5BKMyDazsAp9mBoVD6orE5ihXNRPC3jkBRfx6Lq7 | v1.17.0 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
