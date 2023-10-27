@@ -77,8 +77,7 @@ The version floor is the current minimum supported software version for a cluste
 | 25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF | v1.16.0 | 535 | 583 | [Incremental Accounts Hash](https://github.com/solana-labs/solana/issues/30819) | @apfitzge (please also include @brooksprumo) |  |
 | GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | 537 | 584 | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar |
 | BTWmtJC8U5ZLMbBUUA1k6As62sYjPEjAiNAT55xYGdJU | v1.14.26 v1.16.11 | 539 | 587 | [ revises turbine epoch stakes for shreds propagation #32743](https://github.com/solana-labs/solana/pull/32743) | @behzadnouri |
-| 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | 540 | 588 | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington | |
-|
+| 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | 540 | 588 | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington | | |
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
