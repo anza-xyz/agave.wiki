@@ -90,7 +90,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| GUrp5BKMyDazsAp9mBoVD6orE5ihXNRPC3jkBRfx6Lq7 | v1.17.0 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
 | 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | | | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 | EWme9uFqfy1ikK1jhJs8fM5hxWnK336QJpbscNtizkTU | v1.17.2 | | | [Update hashes per tick 2.8M](https://github.com/solana-labs/solana/issues/33601) | @bw-solana | |
 | 8C8MCtsab5SsfammbzvYz65HHauuUYdbY2DZ4sznH6h5 | v1.17.2 | | | [Update hashes per tick 4.4M](https://github.com/solana-labs/solana/issues/33602) | @bw-solana | |
@@ -98,6 +97,7 @@ The version floor is the current minimum supported software version for a cluste
 | BsKLKAn1WM4HVhPRDsjosmqSg2J8Tq5xP2s2daDS6Ni4 | v1.17.2 | | | [Update hashes per tick 9.2M](https://github.com/solana-labs/solana/issues/33604) | @bw-solana | |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.2 | | | [Update hashes per tick 10M](https://github.com/solana-labs/solana/issues/33605) | @bw-solana | |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.5 | | | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
+| 2KKG3C6RBnxQo9jVVrbzsoSh41TDXLK7gBc9gduyxSzW | v1.17.5 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
 | 2oXpeh141pPZCTCFHBsvCwG2BtaHZZAtrVhwaxSy6brS | v1.18.0 | | | [Timely vote credits](https://github.com/solana-labs/solana/issues/32857) | @AshwinSekar | Requires community vote, strongly prefer to wait until new feature-gate program doesn't require trusted setup for this vote |
 
 
