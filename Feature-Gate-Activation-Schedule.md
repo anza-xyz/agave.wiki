@@ -80,11 +80,11 @@ The version floor is the current minimum supported software version for a cluste
 | 5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv | v.1.16.0 | 540 | 588 | [set rent epoch to Epoch::MAX for rent-exempt accounts](https://github.com/solana-labs/solana/issues/28683) | @jeffwashington | | |
 | D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY | v1.14.12 | 542 | 590 | [experiments different turbine fanouts for propagating shreds](https://github.com/solana-labs/solana/pull/29393) | @behzadnouri | |
 | FKAcEvNgSY79RpqsPNUV5gDyumopH4cEHqUxyfm8b8Ap | v1.16.0 | 543 | 591 | [Relax authority signer check in lookup table creation](https://github.com/solana-labs/solana/issues/27205) | @jstarry | |
+| 5x3825XS7M2A3Ekbn5VGGkvFoAg5qrRWkTrY4bARP1GL | v1.16.0 | 546 |     | [Add SetAuthorityChecked instruction to bpf upgradeable loader](https://github.com/solana-labs/solana/issues/28627) | @jstarry | |
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 5x3825XS7M2A3Ekbn5VGGkvFoAg5qrRWkTrY4bARP1GL | v1.16.0 | 546 |     | [Add SetAuthorityChecked instruction to bpf upgradeable loader](https://github.com/solana-labs/solana/issues/28627) | @jstarry | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | 549 | | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots, hold after devnet to sync with Redelegate | |
 
 ### Pending Testnet Activation
