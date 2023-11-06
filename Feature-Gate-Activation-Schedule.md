@@ -120,7 +120,7 @@ DO NOT ACTIVATE!
 | EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn | v1.17.0 | | | [Enable altbn128 compression](https://github.com/solana-labs/solana/issues/33398) | @samkim-crypto | |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.0 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.0 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
-| HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi | |
+| HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards - blocked on #33888](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi | |
 | FL9RsQA6TVUoh5xJQ9d936RHSebA1NLQqe3Zv9sXZRpr | v1.17.0 | | | [Enable Poseidon hash syscall](https://github.com/solana-labs/solana/issues/33073) | @samkim-crypto | |
 | 8GdovDzVwWU5edz2G697bbB7GZjrUc6aQZLWyNNAtHdg | v1.17.1 | | | [Programify feature gate program](https://github.com/solana-labs/solana/issues/33547) | @buffalojoec | |
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.18.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso | |
