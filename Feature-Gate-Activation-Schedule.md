@@ -85,11 +85,11 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | 553 | | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | | | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 | EWme9uFqfy1ikK1jhJs8fM5hxWnK336QJpbscNtizkTU | v1.17.2 | | | [Update hashes per tick 2.8M](https://github.com/solana-labs/solana/issues/33601) | @bw-solana | |
 | 8C8MCtsab5SsfammbzvYz65HHauuUYdbY2DZ4sznH6h5 | v1.17.2 | | | [Update hashes per tick 4.4M](https://github.com/solana-labs/solana/issues/33602) | @bw-solana | |
 | 8We4E7DPwF2WfAN8tRTtWQNhi98B99Qpuj7JoZ3Aikgg | v1.17.2 | | | [Update hashes per tick 7.6M](https://github.com/solana-labs/solana/issues/33603) | @bw-solana | |
