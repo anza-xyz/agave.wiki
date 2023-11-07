@@ -49,15 +49,15 @@ The version floor is the current minimum supported software version for a cluste
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
 ### Activated Awaiting Cleanup
-| Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
-|-----|---------|---------|--------|-------------|-------| -------------- |
-| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.17 | 520 | 584 | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
+| Key | Version | Testnet | Devnet | Mainnet-Beta | Description | Owner | Comms Required |
+|-----|---------|---------|--------|--------------|-------------|-------|----------------|
+| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.17 | 520 | 584 |  | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
+| 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | 529 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo | |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo | |
 | J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso | Yes |
 | GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso | |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry | |
