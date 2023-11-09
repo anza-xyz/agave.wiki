@@ -53,13 +53,13 @@ The version floor is the current minimum supported software version for a cluste
 |-----|---------|---------|--------|--------------|-------------|-------|----------------|
 | B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.17 | 520 | 584 | 523 | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso | |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | 529 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo | |
+| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso | Yes |
+| GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso | |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso | Yes |
-| GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso | |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry | |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 | 497 | 557 | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago | |
 | G6vbf1UBok8MWb8m25ex86aoQHeKTzDKzuZADHkShqm6 | v1.16.0 | 499 | 558 | [add compute budget instruction for setting account data size per transaction](https://github.com/solana-labs/solana/issues/30366)  | @taozhu-chicago | |
