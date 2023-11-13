@@ -86,11 +86,12 @@ The version floor is the current minimum supported software version for a cluste
 | 8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b | v1.17.5 | 416 | 502 | [error on syscall / bpf function hash collisions](https://github.com/solana-labs/solana/issues/24261) | @jackcmay | |
 | A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.17.5 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.17.5 | 496 | 556 | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto | |
+| 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | 553 | 598 | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | 553 | | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
+
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
