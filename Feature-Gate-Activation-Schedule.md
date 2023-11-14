@@ -43,8 +43,8 @@ The version floor is the current minimum supported software version for a cluste
 
 || Testnet  | Devnet   | Mainnet Beta |
 | :-----: | :------: | :------: | :----------: |
-| Current floor | v1.16.14  | v1.16.17 | v1.16.14 |
-| Next expected floor * | -- | -- | v1.16.17 epoch 523 (~2023-10-25) |
+| Current floor | v1.17.5  | v1.17.5 | v1.16.17 |
+| Next expected floor * | v1.17.2 epoch 557 (~2023-11-17) | v1.17.2 epoch ~601 | -- |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
