@@ -32,6 +32,12 @@ Some relevant documentation:
 - https://doc.rust-lang.org/cargo/reference/profiles.html (persistently configure options in Cargo.toml profile)
   - Not all of the compiler options can be specified in Cargo.toml profile at the time of writing, see [here](https://doc.rust-lang.org/nightly/cargo/reference/unstable.html#profile-rustflags-option)
 
+Lastly, jemalloc itself has some debug functionality built-in. This functionality can be enabled for further debugging / testing by adding `debug` to the features list in `Cargo.toml`:
+```
+-jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["unprefixed_malloc_on_supported_platforms"] }
++jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["debug", "unprefixed_malloc_on_supported_platforms"] }
+```
+
 # Attach a Debugger
 With a debug build (see instructions above), a debugger will allow for very detailed inspection of an executable while it is running. Recall that a binary can be launched with the debugger attached, or the debugger can attach to an already running process. `gdb` seems to work well, but `rust-lldb` seems to be another option as well.
 
@@ -92,62 +98,15 @@ sudo apt install ghostscript graphviz
 ### Collecting Heap Profile Data
 The directions listed below will assume that `solana-validator` is the binary to profile.
 
-1. Apply the following patch (or similar change should the patch become out of date) to enable debug information in the release binaries, as well as the jemalloc profiling feature itself.
-<details>
-<summary>Patch</summary>
-
-```rust
-diff --git a/Cargo.toml b/Cargo.toml
-index 9aad90aeb4..f0492c7fce 100644
---- a/Cargo.toml
-+++ b/Cargo.toml
-@@ -92,5 +92,14 @@ exclude = [
-     "programs/bpf",
- ]
- 
-+[profile.release]
-+debug = true
-+
-+[profile.release.package."*"]
-+debug = true
-+
-+[profile.release.build-override]
-+debug = true
-+
- # This prevents a Travis CI error when building for Windows.
- resolver = "2"
-diff --git a/ledger-tool/Cargo.toml b/ledger-tool/Cargo.toml
-index 7a984bf6ad..28eb7ebf4f 100644
---- a/ledger-tool/Cargo.toml
-+++ b/ledger-tool/Cargo.toml
-@@ -39,7 +39,7 @@ solana-vote-program = { path = "../programs/vote", version = "=1.14.2" }
- tokio = { version = "1", features = ["full"] }
- 
- [target.'cfg(not(target_env = "msvc"))'.dependencies]
+1. Add `profiling` to the jemalloc features list in Cargo.toml to enable jemalloc profiling:
+```
 -jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["unprefixed_malloc_on_supported_platforms"] }
 +jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["profiling", "unprefixed_malloc_on_supported_platforms"] }
- 
- [dev-dependencies]
- assert_cmd = "2.0"
-diff --git a/validator/Cargo.toml b/validator/Cargo.toml
-index 877ffccbc9..8db96cacf2 100644
---- a/validator/Cargo.toml
-+++ b/validator/Cargo.toml
-@@ -55,7 +55,7 @@ solana-vote-program = { path = "../programs/vote", version = "=1.14.2" }
- symlink = "0.1.0"
- 
- [target.'cfg(not(target_env = "msvc"))'.dependencies]
--jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["unprefixed_malloc_on_supported_platforms"] }
-+jemallocator = { package = "tikv-jemallocator", version = "0.4.1", features = ["profiling", "unprefixed_malloc_on_supported_platforms"] }
- 
- [target."cfg(unix)".dependencies]
- libc = "0.2.126"
 ```
-</details>
 
-2. With the patch applied, recompile the the desired binary with the following flags. For example, the build command may look like:
+2. Recompile the binary with the `release-with-debug` profile AND jemalloc profiling feature included:
 ```
-RUSTFLAGS='-g -C force-frame-pointers=yes' cargo build --release --bin solana-validator --features jemallocator/profiling
+cargo build --profile release-with-debug --bin solana-validator --features jemallocator/profiling
 ```
 3. Execute the `solana-validator` with the following flags; check out the documentation [here](http://jemalloc.net/jemalloc.3.html) to see what these flags do and tweak them as necessary to fit your use case.
 ```
