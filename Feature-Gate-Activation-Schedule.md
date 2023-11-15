@@ -55,7 +55,8 @@ The version floor is the current minimum supported software version for a cluste
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | 529 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
 | J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | 530 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
 | GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | 530 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso |
-| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry | |
+| 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
+| 79HWsX9rpnnJBPcdNURVqygpMAfxdrAirzAGAVmf92im | v1.14.0 | 428 | 519 | 484 | [disable new deployments of deprecated sol_alloc_free_ syscall](https://github.com/solana-labs/solana/issues/24985) | @jackcmay |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
