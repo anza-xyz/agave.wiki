@@ -55,10 +55,7 @@ The version floor is the current minimum supported software version for a cluste
 | noRuG2kzACwgaY7TVmLRnUNPLKNVQE1fb7X55YWBehp | v1.14.12 | 471 | 520 | 487 | [Prohibit commission update in the second half of epochs](https://github.com/solana-labs/solana/issues/29361) | @joncinque |
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 | 414 | 443 | 491 | [Match vote credit awards for new voting schema with old schema](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.11.0 | 315 | 454 | 491 | [New Vote instruction migration](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
-| B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9 | v1.16.17 | 520 | 584 | 523 | [disable CPI setting `is_executable` and `rent_epoch`](https://github.com/solana-labs/solana/issues/26988) | @Lichtso |
 | 5GpmAKxaGsWWbPp4bNXFLJxZVvG92ctxf7jQnzTQjF3n | v1.16.0 | 494 | 550 | 529 | [Epoch Accounts Hash](https://github.com/solana-labs/solana/issues/27539) | @brooksprumo |
-| J4HFT8usBxpcF63y46t1upYobJgChmKyZPm5uTBRg25Z | v1.16.0 | 495 | 552 | 530 | [enable program redeployment cooldown](https://github.com/solana-labs/solana/issues/29135) | @Lichtso |
-| GmuBvtFb2aHfSfMXpuFeWZGHyDeCLPS79s48fmCWCfM5 | v1.16.0 | 495 | 552 | 530 | [delay visibility of program deployment](https://github.com/solana-labs/solana/issues/30085) | @Lichtso |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 | 497 | 557 | 533 | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago |
 
