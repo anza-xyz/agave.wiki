@@ -109,6 +109,7 @@ The version floor is the current minimum supported software version for a cluste
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.5 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.5 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
 | FL9RsQA6TVUoh5xJQ9d936RHSebA1NLQqe3Zv9sXZRpr | v1.17.5 | | | [Enable Poseidon hash syscall](https://github.com/solana-labs/solana/issues/33073) | @samkim-crypto | |
+| CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946https://github.com/solana-labs/solana/issues/32314) | @Haoran Yi| |
 
 
 ### Features are BLOCKED
@@ -124,7 +125,6 @@ DO NOT ACTIVATE!
 | HCnE3xQoZtDz9dSVm3jKwJXioTb6zMRbgwCmGg3PHHk8 | v1.17.0 | | | [Partitioned epoch rewards - blocked on #33888](https://github.com/solana-labs/solana/issues/32166) | @HaoranYi | |
 | 8GdovDzVwWU5edz2G697bbB7GZjrUc6aQZLWyNNAtHdg | v1.17.1 | | | [Programify feature gate program](https://github.com/solana-labs/solana/issues/33547) | @buffalojoec | |
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.18.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso | |
-| CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946https://github.com/solana-labs/solana/issues/32314) | @Haoran Yi| |
 
 
 ### Features are HELD
