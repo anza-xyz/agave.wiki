@@ -111,7 +111,7 @@ The version floor is the current minimum supported software version for a cluste
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.5 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.5 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
 | FL9RsQA6TVUoh5xJQ9d936RHSebA1NLQqe3Zv9sXZRpr | v1.17.5 | | | [Enable Poseidon hash syscall](https://github.com/solana-labs/solana/issues/33073) | @samkim-crypto | |
-| CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946https://github.com/solana-labs/solana/issues/32314) | @Haoran Yi| |
+| CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946) | @Haoran Yi| |
 
 
 ### Features are BLOCKED
