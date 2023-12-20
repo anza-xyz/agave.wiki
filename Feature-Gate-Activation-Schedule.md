@@ -58,20 +58,19 @@ The version floor is the current minimum supported software version for a cluste
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
 | DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 | 497 | 557 | 533 | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago |
 | G6vbf1UBok8MWb8m25ex86aoQHeKTzDKzuZADHkShqm6 | v1.16.0 | 499 | 558 | 537 | [add compute budget instruction for setting account data size per transaction](https://github.com/solana-labs/solana/issues/30366)  | @taozhu-chicago |
-| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.16.0 | 500 |559| 539 | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @bw-solana | |
+| 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.16.0 | 500 |559| 539 | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @bw-solana |
 | EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.16.0 | 501 | 561 | 540 | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
-| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.16.0 | 502 | 563 | 542 | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots | |
+| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.16.0 | 502 | 563 | 542 | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots |
 | 5Pecy6ie6XGm22pc9d4P9W5c31BugcFBuy6hsP2zkETv | v1.16.0 | 503 | 564 | 543 | [checked arithmetic in fee validation](https://github.com/solana-labs/solana/issues/31273) | @taozhu-chicago |
 | CE2et8pqgyQMP2mQRg3CgvX8nJBKUArMu3wfiQiQKY1y | v1.16.0 | 504 | 568 | 545 | [round up heap size when calculating heap cost](https://github.com/solana-labs/solana/issues/30679) | @taozhu-chicago |
-| EYVpEP7uzH1CoXzbD6PubGhYmnxRXPeq3PPsm1ba3gpo | v1.16.0 | 506 | 569 | 547 | [stop sibling instruction search at parent](https://github.com/solana-labs/solana/issues/27289) | @Lichtso | |
+| EYVpEP7uzH1CoXzbD6PubGhYmnxRXPeq3PPsm1ba3gpo | v1.16.0 | 506 | 569 | 547 | [stop sibling instruction search at parent](https://github.com/solana-labs/solana/issues/27289) | @Lichtso |
 | A8xyMHZovGXFkorFqEmVH2PKGLiBip5JD7jt4zsUWo4H | v1.16.0 | 519 | 571 | 548 | [remove congestion multiplier](https://github.com/solana-labs/solana/issues/29881) | @taozhu-chicago |
-
+| 2HmTkCj9tXuPE4ueHzdD7jPeMf9JGCoZh5AsyoATiWEe | v1.16.7 | 532 | 572 | 549 | [stop incorrectly throwing IncorrectProgramId in bpf_loader](https://github.com/solana-labs/solana/issues/30747) | @Lichtso |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 2HmTkCj9tXuPE4ueHzdD7jPeMf9JGCoZh5AsyoATiWEe | v1.16.7 | 532 | 572 | [stop incorrectly throwing IncorrectProgramId in bpf_loader](https://github.com/solana-labs/solana/issues/30747) | @Lichtso | |
 | 16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg | v1.16.0 | 522 | 576 | [stop truncating strings in syscalls](https://github.com/solana-labs/solana/issues/31029) | @Lichtso | |
 | 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 | 523 | 581 | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago | |
 | 5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj | v1.16.0 | 530 | 582 | [Simplify checks performed for writable upgradeable program accounts](https://github.com/solana-labs/solana/issues/30559) | @pgarg66 | |
