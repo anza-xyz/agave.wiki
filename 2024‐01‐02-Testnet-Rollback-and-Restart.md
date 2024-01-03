@@ -1,5 +1,4 @@
 
-## Note:
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don’t skip sleep or disrupt other plans for this.
 
 ## Summary
