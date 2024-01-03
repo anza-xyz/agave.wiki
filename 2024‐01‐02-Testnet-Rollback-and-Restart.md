@@ -73,6 +73,13 @@ Add these arguments to your validator startup script:
     --expected-shred-version 14676 \
     --expected-bank-hash 2ZHZpzSpBhkbfqsENGybfLbXSZ2hZiTq79qHCM4TWBpi \
 
+If you get an error like this:
+    solana_ledger::blockstore] Opening database at <ledger rocksdb path>
+    thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value: RocksDb(Error { message: "Invalid argument: Column families not 
+    opened: merkle_root_meta" })', core/src/validator.rs:1978:92
+
+Then delete your `ledger/rocksdb` directory and restart again.
+
 As it starts, the validator will load the snapshot for slot `244604256` and wait for 80% of the stake to come online before producing/validating new blocks. 
 
 To confirm your restarted validator is correctly waiting for 80% stake, look for this periodic log message to confirm it is waiting:
