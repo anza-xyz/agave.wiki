@@ -74,6 +74,7 @@ Add these arguments to your validator startup script:
     --expected-bank-hash 2ZHZpzSpBhkbfqsENGybfLbXSZ2hZiTq79qHCM4TWBpi \
 
 If you get an error like this:
+
     solana_ledger::blockstore] Opening database at <ledger rocksdb path>
     thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value: RocksDb(Error { message: "Invalid argument: Column families not 
     opened: merkle_root_meta" })', core/src/validator.rs:1978:92
