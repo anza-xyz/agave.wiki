@@ -1,7 +1,8 @@
 
 ## Note:
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don’t skip sleep or disrupt other plans for this.
-Summary
+
+## Summary
 In order to test upgrading from v1.16 to v1.17 we would like to roll testnet back to the same version and feature gates as mainnet-beta. In order to roll back feature gates we need to shut testnet down and restart it from snapshots.
 
 |Attribute|Value|
