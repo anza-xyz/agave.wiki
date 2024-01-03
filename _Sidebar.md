@@ -13,4 +13,4 @@
   * [v1.16 Release Schedule](v1.16-Release-Schedule)
   * [v1.17 Release Schedule](v1.17-Release-Schedule)
 * **Testnet**
-  * [2024-01-02 Restart](2024‐01‐02-Testnet-Rollback-and-Restart.md)
+  * [2024-01-02 Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
