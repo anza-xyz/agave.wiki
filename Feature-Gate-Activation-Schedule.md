@@ -56,16 +56,7 @@ The version floor is the current minimum supported software version for a cluste
 | CveezY6FDLVBToHDcvJRmtMouqzsmj4UXYh5ths5G5Uv | v1.11.0 | 414 | 443 | 491 | [Match vote credit awards for new voting schema with old schema](https://github.com/solana-labs/solana/issues/27091) | @AshwinSekar |
 | Ff8b1fBeB86q8cjq47ZhsQLgv5EkHu3G1C99zjUfAzrq | v1.11.0 | 315 | 454 | 491 | [New Vote instruction migration](https://github.com/solana-labs/solana/issues/24717) | @AshwinSekar |
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
-| DdLwVYuvDz26JohmgSbA7mjpJFgX5zP2dkp8qsF2C33V | v1.16.0 | 497 | 557 | 533 | [Limit loaded data per transaction to a fixed cap](https://github.com/solana-labs/solana/issues/27839) | @taozhu-chicago |
-| G6vbf1UBok8MWb8m25ex86aoQHeKTzDKzuZADHkShqm6 | v1.16.0 | 499 | 558 | 537 | [add compute budget instruction for setting account data size per transaction](https://github.com/solana-labs/solana/issues/30366)  | @taozhu-chicago |
 | 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.16.0 | 500 |559| 539 | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @bw-solana |
-| EfhYd3SafzGT472tYQDUc4dPd2xdEfKs5fwkowUgVt4W | v1.16.0 | 501 | 561 | 540 | [Remove support for RequestUnitsDeprecated instruction](https://github.com/solana-labs/solana/issues/27500) | @taozhu-chicago |
-| Fab5oP3DmsLYCiQZXdjyqT3ukFFPrsmqhXU4WU1AWVVF | v1.16.0 | 502 | 563 | 542 | [prevent rent-paying rent recipients](https://github.com/solana-labs/solana/issues/30151) | @CriesofCarrots |
-| 5Pecy6ie6XGm22pc9d4P9W5c31BugcFBuy6hsP2zkETv | v1.16.0 | 503 | 564 | 543 | [checked arithmetic in fee validation](https://github.com/solana-labs/solana/issues/31273) | @taozhu-chicago |
-| CE2et8pqgyQMP2mQRg3CgvX8nJBKUArMu3wfiQiQKY1y | v1.16.0 | 504 | 568 | 545 | [round up heap size when calculating heap cost](https://github.com/solana-labs/solana/issues/30679) | @taozhu-chicago |
-| A8xyMHZovGXFkorFqEmVH2PKGLiBip5JD7jt4zsUWo4H | v1.16.0 | 519 | 571 | 548 | [remove congestion multiplier](https://github.com/solana-labs/solana/issues/29881) | @taozhu-chicago |
-| 8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL | v1.16.0 | 523 | 581 | 557 | [Native program should consume compute units](https://github.com/solana-labs/solana/issues/30620) | @taozhu-chicago |
-| 5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj | v1.16.0 | 530 | 582 | 558 | [Simplify checks performed for writable upgradeable program accounts](https://github.com/solana-labs/solana/issues/30559) | @pgarg66 |
 
 ## Current Schedule
 ### Pending Mainnet Beta activation
