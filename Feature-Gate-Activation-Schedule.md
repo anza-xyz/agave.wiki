@@ -58,7 +58,7 @@ The version floor is the current minimum supported software version for a cluste
 | 8Zs9W7D9MpSEtUWSQdGniZk2cNmV22y6FLJwCx53asme | v1.16.1 | 492 | 547 | 532 | [enable the ExtendProgram ix for the bpf upgradeable loader](https://github.com/solana-labs/solana/issues/26385) | @jstarry |
 | 3uFHb9oKdGfgZGJK9EHaAXN4USvnQtAFC13Fh5gGFS5B | v1.16.0 | 500 | 559| 539 | [Update hashes per tick](https://github.com/solana-labs/solana/issues/29662) | @bw-solana |
 | 25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF | v1.16.0 | 535 | 583 | 564 | [Incremental Accounts Hash](https://github.com/solana-labs/solana/issues/30819) | @apfitzge (please also include @brooksprumo) |  |
-| GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | 537 | 584 | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar |
+| GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj | v.1.16.9 | 537 | 584 | 565 | [reduce stake warmup cooldown from 25% to 9%](https://github.com/solana-labs/solana/issues/32724) | @AshwinSekar |
 
 
 ## Current Schedule
