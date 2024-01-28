@@ -6,14 +6,14 @@ This page is meant to provide some steps to identify and narrow down the cause o
 1. Inspiration for root causing beyond above step
 
 ## Identifying a Consensus Failure
-There are several symptoms that could be indicative of a consensus failure; these include:
-- No new roots being made
-- Sharp increase in memory usage
+As of [this](https://github.com/solana-labs/solana/pull/30200) change, nodes explicitly panic when they realize they have diverged from consensus. 
+- Prior to the change, nodes would repeatedly purge/repair/retry a slot that it computed the incorrect hash for
+- With the change, the number of retries is limited to 10 before the node panics
 
-That being said, logs provide the ultimate source of truth. The below section includes some log statements that would confirm if a node had a consensus failure.
+## Finding the Diverging Slot
+The panic message from the change mentioned above makes finding the divergent slot pretty easy as the message contains a slot number. One important thing to note is that if a node has a process restart mechanism, it may continue to hit this panic, but on different (subsequent slots). This is because the node doesn't check for consensus against the cluster when it replays slots from the local blockstore at startup. Thus, it is important to find the **first instance of the panic message in logs**.
 
-## Finding the Offending Slot
-Scanning the validator logs is the best route to finding the slot where consensus broke. Finding the latest new root is a good starting point:
+Supposing that panic didn't exist, finding the latest root is probably a good starting point:
 ```
 [TIMESTAMP INFO  solana_core::replay_stage] new root {}
 ```
@@ -22,7 +22,7 @@ With the last new root known, search the surrounding "area" (both before and aft
 [TIMESTAMP WARN  solana_core::cluster_slot_state_verifier] Cluster duplicate confirmed slot {} with hash {}, but our version has hash {}
 [TIMESTAMP WARN  solana_vote_program::vote_state] {} dropped vote slots {:?} failed to match hash {} {}
 ```
-Sometimes, a node that has experienced a consensus failure will get into a loop of checking / failing / purging / repairing a slot. Seeing the bank frozen log line for the same slot repeatedly is a quick way to identify this (and further inspection should show the repeated purges/repairs as well):
+As mentioned, a node that has experienced a consensus divergence can get into a loop of checking / failing / purging / repairing a slot. Seeing the bank frozen log line for the same slot repeatedly is a quick way to identify this (and further inspection should show the repeated purges/repairs as well):
 ```
 [TIMESTAMP INFO  solana_runtime::bank] bank frozen: {} hash: {} accounts_delta: {} signature_count: {} last_blockhash: {} capitalization: {}
 ``` 
