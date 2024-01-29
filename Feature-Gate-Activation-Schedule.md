@@ -106,6 +106,7 @@ The version floor is the current minimum supported software version for a cluste
 | eca6zf6JJRjQsYYPkBHF3N32MTzur4n2WL4QiiacPCL | v1.17.17 |      |     | [Restrict curve25519 multiscalar multiplication vector lengths](https://github.com/solana-labs/solana/issues/34850) | @samkimcrypto  |  |
 | wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | v1.18.0 |      |     | [cost model uses number of requested write locks](https://github.com/solana-labs/solana/issues/34819) | @apfitzge |  |
 
+
 ### Features are BLOCKED
 DO NOT ACTIVATE!
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
@@ -120,6 +121,7 @@ DO NOT ACTIVATE!
 | 8GdovDzVwWU5edz2G697bbB7GZjrUc6aQZLWyNNAtHdg | v1.17.1 | | | [Programify feature gate program](https://github.com/solana-labs/solana/issues/33547) | @buffalojoec | |
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.18.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso | |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.17.17 | 496 | 556 | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto | |
+| FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 |     |     | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
 
 ### Features are HELD
 DO NOT ACTIVATE!
