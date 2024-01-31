@@ -11,7 +11,24 @@ As of [this](https://github.com/solana-labs/solana/pull/30200) change, nodes exp
 - With the change, the number of retries is limited to 10 before the node panics
 
 ## Finding the Diverging Slot
-The panic message from the change mentioned above makes finding the divergent slot pretty easy as the message contains a slot number. One important thing to note is that if a node has a process restart mechanism, it may continue to hit this panic, but on different (subsequent slots). This is because the node doesn't check for consensus against the cluster when it replays slots from the local blockstore at startup. Thus, it is important to find the **first instance of the panic message in logs**.
+This section outlines how to find `FAIL_SLOT`; the rest of this wiki will reference this slot as such.
+
+#### The Easy Way (>= v1.17)
+The panic message mentioned above includes a slot number and thus makes finding the divergent slot trivial; just grep for `panic`.
+
+One important caveat to note though:
+- Suppose a node is running with a restart mechanism, such as auto-restart in systed
+- On process restarts, the node will replay the block that it previously diverged during local ledger replay at startup
+    - Local replay mode means that `ReplayStage` is NOT yet running, and replay results are NOT compared against the cluster
+- The node will not be aware that it replayed a block in "local mode" incorrectly
+- The node replaying the previous block incorrectly will mean a parent bank hash is incorrect, which will manifest as some subsequent slot producing the incorrect hash
+
+Thus, it is important to find the **first instance of the panic message in logs**.
+
+#### The Harder Way (< v1.17)
+Even though the newer releases identify the divergent slot for us, the details noted below are still valuable for general understanding / debugging.
+<details>
+<summary>Details</summary>
 
 Supposing that panic didn't exist, finding the latest root is probably a good starting point:
 ```
@@ -33,7 +50,7 @@ Bank hashes are computed [here](https://github.com/solana-labs/solana/blob/0e0f3
 1. blockhash
 As such, any of these items being off will cause the bank hash to be wrong.
 
-For the rest of this guide, `FAIL_SLOT` will refer to the slot where the failure was identified.
+</details>
 
 ## Finding the Offending Account and/or Transaction
 ### Collect a Ledger
@@ -66,11 +83,20 @@ Perform the following steps to confirm that the correct & incorrect behavior can
 1. Using the command above, replay with the version that broke and confirm the incorrect bank hash is calculated for `FAIL_SLOT`.
 
 ### Find Differing Accounts
+Looking at the updated accounts for correct vs. incorrect version and noting any differences is a valuable step in debugging. With the differing account(s) known, the divergent behavior can typically be narrowed down to a single transaction.
 
-Looking at list of updated accounts will shed some light on which transaction had a different result between the two software versions. Note that looking at accounts could reveal a difference in a Sysvar, which may not necessarily be tied to a specific transaction. The following patch is a simple change that will log all updated accounts.
+#### The Easy Way (>= v1.17)
+With [#32632](https://github.com/solana-labs/solana/pull/32632), a node creates a "debug" file at `LEDGER_DIR/bank_hash_details/` when it hits the aforementioned panic. The file contains details about every account that was updated in the slot. `solana-ledger-tool` can also be used to create this file by passing `--halt-at-slot FAIL_SLOT --write-bank-file` flags. The created file is pretty-printed json, so it is human readable and can be easily diffed.
+
+#### The Harder Way (< v1.17)
+Again, software modifications have minimized the manual steps, but these details retained for the sake of general understanding.
+
 <details>
-<summary>Patch to Print Updated Accounts</summary>
+<summary>Details</summary>
 
+The following patch and instructions can be applied to print the account hash of every account that was updated for a given account. If we print all of the correct and incorrect hashes, diffing these two lists (which are sorted by pubkey) will allow us to determine which account(s) contributed to the divergent bank hash.
+
+Here is the patch:
 ```rust
 diff --git a/runtime/src/accounts_db.rs b/runtime/src/accounts_db.rs
 index 4893f3104c..34a9f02d33 100644
@@ -113,7 +139,6 @@ index 54aaa5c475..252dd44833 100644
          Self::compute_merkle_root_loop(hashes, MERKLE_FANOUT, |i| i.1)
      }
 ```
-</details>
 
 Perform the following steps to finally narrow down on divergent transaction:
 1. Apply the above patch - make sure to plug in the actual value of `FAIL_SLOT`.
@@ -126,6 +151,8 @@ $ RUST_LOG=solana=debug solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-
 $ grep -o "Updated Account: .*" {good|bad}_output.log > {good|bad}_updated_accounts.txt
 ```
 4. Diff the files from previous step that contain all updated accounts for each software version, and note any differing accounts (the pubkey is first element in tuple). Suppose that `DIFF_PUBKEY` is the / one of the accounts that has different state.
+
+</details>
 
 ### Printing the Details
 With known differing accounts, detailed information can be printed to stdout (separate from all rust logs which go to stderr). The following patches shows where to plug into to print out specific accounts or transactions.
