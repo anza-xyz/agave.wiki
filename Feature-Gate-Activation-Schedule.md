@@ -76,7 +76,6 @@ The version floor is the current minimum supported software version for a cluste
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
 | prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | | | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
-| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.17.5 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto | |
 | EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn | v1.17.5 | | | [Enable altbn128 compression](https://github.com/solana-labs/solana/issues/33398) | @samkim-crypto | |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.5 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.5 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
@@ -84,7 +83,6 @@ The version floor is the current minimum supported software version for a cluste
 | GV49KKQdBNaiv2pgqhS2Dy3GWYJGXMTVYbYkdk91orRy | v1.17.8 | | | adds feature gated code to drop legacy shreds [#34328](https://github.com/solana-labs/solana/pull/34328) | @behzadnouri | | 
 | 7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn | v1.17.19 | | | [Disable bpf loader management instructions](https://github.com/solana-labs/solana/issues/34424) | @HaoranYi | |
 | CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946) | @Haoran Yi| |
-| zk1snxsc6Fh3wsGNbbHAJNHiJoYgF29mMnTSusGx5EJ | v1.17.12 |      |     | [enable zk token proof program](https://github.com/solana-labs/solana/issues/32613) | @samkimcrypto  |  |
 | 6YsBCejwK96GZCkJ6mkZ4b68oP63z2PLoQmWjC7ggTqZ | v1.17.23 |      |     | [read duplicate proofs from blockstore](https://github.com/solana-labs/solana/issues/34532) | @AshwinSekar  |  |
 | dupPajaLy2SSn8ko42aZz4mHANDNrLe8Nw8VQgFecLa | v1.17.23 |      |     | [LastIndex and Erasure duplicate proofs](https://github.com/solana-labs/solana/issues/34543) | @AshwinSekar  |  |
 | mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS | v1.18.0 |      |     | [generate duplicate proofs for merkle root conflicts](https://github.com/solana-labs/solana/issues/34641) | @AshwinSekar  |  |
@@ -107,7 +105,8 @@ DO NOT ACTIVATE!
 | 2URMmUo78tana2quSMcWBvc6tBMZP83zM9gUMjA6tJiv | v1.18.0 |     |     | [Switch program deployment to SBPFv2](https://github.com/solana-labs/solana/issues/32314) | @Lichtso | |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.17.17 | 496 | 556 | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto | |
 | 2KKG3C6RBnxQo9jVVrbzsoSh41TDXLK7gBc9gduyxSzW | v1.17.5 |  | | [add Redelegate instruction to stake program](https://github.com/solana-labs/solana/issues/26765) | @HaoranYi | |
-
+| EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw | v1.17.5 |     |     | [enable big modular exponentiation](https://github.com/solana-labs/solana/issues/29882) | @samkim-crypto | |
+| zk1snxsc6Fh3wsGNbbHAJNHiJoYgF29mMnTSusGx5EJ | v1.17.12 |      |     | [enable zk token proof program](https://github.com/solana-labs/solana/issues/32613) | @samkimcrypto  |  |
 
 ### Features are HELD
 DO NOT ACTIVATE!
