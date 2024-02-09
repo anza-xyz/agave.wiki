@@ -71,11 +71,12 @@ The version floor is the current minimum supported software version for a cluste
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.2 | 594 | | [Update hashes per tick 10M](https://github.com/solana-labs/solana/issues/33605) | @bw-solana | |
+| prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | 596 | | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
+
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | | | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
 | EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn | v1.17.5 | | | [Enable altbn128 compression](https://github.com/solana-labs/solana/issues/33398) | @samkim-crypto | |
 | HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.17.5 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP | v1.17.5 | | | [sol_remaining_compute_units syscall](https://github.com/solana-labs/solana/issues/33325) | @mvines | |
