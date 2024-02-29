@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| FKAcEvNgSY79RpqsPNUV5gDyumopH4cEHqUxyfm8b8Ap | v1.16.0 | 543 | 591 | [Relax authority signer check in lookup table creation](https://github.com/solana-labs/solana/issues/27205) | @jstarry | |
 | 5x3825XS7M2A3Ekbn5VGGkvFoAg5qrRWkTrY4bARP1GL | v1.16.0 | 546 | 592 | [Add SetAuthorityChecked instruction to bpf upgradeable loader](https://github.com/solana-labs/solana/issues/28627) | @jstarry | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | 549 | 594 | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots | yes |
 | 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | 553 | 598 | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
@@ -61,12 +60,12 @@ The version floor is the current minimum supported software version for a cluste
 | 8We4E7DPwF2WfAN8tRTtWQNhi98B99Qpuj7JoZ3Aikgg | v1.17.2 | 591 | 640 | [Update hashes per tick 7.6M](https://github.com/solana-labs/solana/issues/33603) | @bw-solana | |
 | BsKLKAn1WM4HVhPRDsjosmqSg2J8Tq5xP2s2daDS6Ni4 | v1.17.2 | 592 | 642 | [Update hashes per tick 9.2M](https://github.com/solana-labs/solana/issues/33604) | @bw-solana | |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.2 | 594 | 647 | [Update hashes per tick 10M](https://github.com/solana-labs/solana/issues/33605) | @bw-solana | |
+| prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | 596 | 647 | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
 
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | 596 | | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
 
 
 ### Pending Testnet Activation
