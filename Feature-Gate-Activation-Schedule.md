@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 5x3825XS7M2A3Ekbn5VGGkvFoAg5qrRWkTrY4bARP1GL | v1.16.0 | 546 | 592 | [Add SetAuthorityChecked instruction to bpf upgradeable loader](https://github.com/solana-labs/solana/issues/28627) | @jstarry | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | 549 | 594 | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots | yes |
 | 7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy | v1.17.0 | 553 | 598 | [New vote state to track vote latency](https://github.com/solana-labs/solana/issues/31264) | @AshwinSekar | |
 | EWme9uFqfy1ikK1jhJs8fM5hxWnK336QJpbscNtizkTU | v1.17.2 | 588 | 636 | [Update hashes per tick 2.8M](https://github.com/solana-labs/solana/issues/33601) | @bw-solana | |
