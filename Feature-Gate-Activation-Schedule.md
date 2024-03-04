@@ -65,12 +65,12 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| GV49KKQdBNaiv2pgqhS2Dy3GWYJGXMTVYbYkdk91orRy | v1.17.8 | | | adds feature gated code to drop legacy shreds [#34328](https://github.com/solana-labs/solana/pull/34328) | @behzadnouri | | 
 
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| GV49KKQdBNaiv2pgqhS2Dy3GWYJGXMTVYbYkdk91orRy | v1.17.8 | | | adds feature gated code to drop legacy shreds [#34328](https://github.com/solana-labs/solana/pull/34328) | @behzadnouri | | 
 | 7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn | v1.17.19 | | | [Disable bpf loader management instructions](https://github.com/solana-labs/solana/issues/34424) | @HaoranYi | |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v1.18.0 | | | [Enable account data direct mapping](https://github.com/solana-labs/solana/issues/29708) | @alessandrod | |
 | CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v1.18.0 |     |     | [Disable rent fees collection](https://github.com/solana-labs/solana/issues/33946) | @Haoran Yi| |
