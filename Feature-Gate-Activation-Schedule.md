@@ -64,7 +64,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn | v1.17.19 | 608 | | [Disable bpf loader management instructions](https://github.com/solana-labs/solana/issues/34424) | @HaoranYi | |
+| 7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn | v1.17.19 | 608 | 659 | [Disable bpf loader management instructions](https://github.com/solana-labs/solana/issues/34424) | @HaoranYi | |
 
 
 
