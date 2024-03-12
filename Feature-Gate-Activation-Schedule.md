@@ -52,8 +52,8 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 8C8MCtsab5SsfammbzvYz65HHauuUYdbY2DZ4sznH6h5 | v1.17.2 | 589 | 639 | [Update hashes per tick 4.4M](https://github.com/solana-labs/solana/issues/33602) | @bw-solana | |
 | D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV | v1.16.14 | 549 | 594 | [Rent-exempt split recipients](https://github.com/solana-labs/solana/issues/33300) | @CriesofCarrots | yes |
+| 8C8MCtsab5SsfammbzvYz65HHauuUYdbY2DZ4sznH6h5 | v1.17.2 | 589 | 639 | [Update hashes per tick 4.4M](https://github.com/solana-labs/solana/issues/33602) | @bw-solana | |
 | 8We4E7DPwF2WfAN8tRTtWQNhi98B99Qpuj7JoZ3Aikgg | v1.17.2 | 591 | 640 | [Update hashes per tick 7.6M](https://github.com/solana-labs/solana/issues/33603) | @bw-solana | |
 | BsKLKAn1WM4HVhPRDsjosmqSg2J8Tq5xP2s2daDS6Ni4 | v1.17.2 | 592 | 642 | [Update hashes per tick 9.2M](https://github.com/solana-labs/solana/issues/33604) | @bw-solana | |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.2 | 594 | 647 | [Update hashes per tick 10M](https://github.com/solana-labs/solana/issues/33605) | @bw-solana | |
