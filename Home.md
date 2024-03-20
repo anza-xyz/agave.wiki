@@ -1,1 +1,1 @@
-Welcome to the solana wiki!
+Welcome to the Agave wiki!

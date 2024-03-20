@@ -1,1 +1,0 @@
-moved to https://github.com/solana-labs/solana/wiki/Feature-Gate-Activation-Process
