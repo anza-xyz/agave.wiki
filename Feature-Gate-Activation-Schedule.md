@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| BsKLKAn1WM4HVhPRDsjosmqSg2J8Tq5xP2s2daDS6Ni4 | v1.17.2 | 592 | 642 | [Update hashes per tick 9.2M](https://github.com/solana-labs/solana/issues/33604) | @bw-solana | |
 | FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv | v1.17.2 | 594 | 647 | [Update hashes per tick 10M](https://github.com/solana-labs/solana/issues/33605) | @bw-solana | |
 | prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm | v1.17.5 | 596 | 647 | [Validate fee collector account](https://github.com/solana-labs/solana/issues/33888) | @jstarry | |
 | GV49KKQdBNaiv2pgqhS2Dy3GWYJGXMTVYbYkdk91orRy | v1.17.8 | | 656 | adds feature gated code to drop legacy shreds [#34328](https://github.com/solana-labs/solana/pull/34328) | @behzadnouri | | 
