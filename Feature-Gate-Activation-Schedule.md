@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn | v1.17.20 | 608 | 659 | [Disable bpf loader management instructions](https://github.com/solana-labs/solana/issues/34424) | @HaoranYi | |
 | 6YsBCejwK96GZCkJ6mkZ4b68oP63z2PLoQmWjC7ggTqZ | v1.17.23 | 614  | 667 | [read duplicate proofs from blockstore](https://github.com/solana-labs/solana/issues/34532) | @AshwinSekar  |  |
 | dupPajaLy2SSn8ko42aZz4mHANDNrLe8Nw8VQgFecLa | v1.17.23 | 617  | 670 | [LastIndex and Erasure duplicate proofs](https://github.com/solana-labs/solana/issues/34543) | @AshwinSekar  |  |
 | Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.18.4 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
