@@ -69,6 +69,7 @@ The version floor is the current minimum supported software version for a cluste
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | v2.0.0 | | | [Reward full priority fee to validators](https://github.com/solana-labs/solana/issues/34731) | @tao-stones | Requires community vote |
 | JDn5q3GBeqzvUa7z67BbmVHVdE3EbUAjvFep3weR3jxX | v1.18.11 | | | [Simplify alt_bn128 syscall error codes](https://github.com/anza-xyz/agave/issues/320) | @Lichtso | |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 | | | [error on invalid curve/op id](https://github.com/anza-xyz/agave/issues/1132) | @samkim-crypto | |
+| chaie9S2zVfuxJKNRGkyTDokLwWxx6kD2ZLsqQHaDD8 | v1.18.12 | | | [Generate duplicate proofs for chained merkle root conflicts](https://github.com/anza-xyz/agave/issues/1010) | @AshwinSekar | |
 
 ### Features are BLOCKED
 DO NOT ACTIVATE!
