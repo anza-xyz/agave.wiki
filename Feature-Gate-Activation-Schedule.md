@@ -63,7 +63,7 @@ The version floor is the current minimum supported software version for a cluste
 | mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS | v1.18.0 |      |     | [generate duplicate proofs for merkle root conflicts](https://github.com/solana-labs/solana/issues/34641) | @AshwinSekar  |  |
 | wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | v1.18.0 |      |     | [cost model uses number of requested write locks](https://github.com/solana-labs/solana/issues/34819) | @apfitzge |  |
 | FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 |     |     | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
-| tvcF6b1TRz353zKuhBjinZkKzjmihXmBAHJdjNYw1sQ | v1.18.8 | | | [Timely vote credits](https://github.com/solana-labs/solana/issues/32857) | @AshwinSekar | Requires community vote |
+| tvcF6b1TRz353zKuhBjinZkKzjmihXmBAHJdjNYw1sQ | v1.18.8 | | | [Timely vote credits](https://github.com/solana-labs/solana/issues/32857) | @AshwinSekar | Passed governance vote |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF  | v2.0.0 | | | [Removing unwanted rounding in fee calculation #34982](https://github.com/solana-labs/solana/issues/34982) | @tao-stones | |
 | decoMktMcnmiq6t3u7g5BfgcQu91nKZr6RvMYf9z1Jb | v1.18.0 | | | [Allow commission decreases at any time](https://github.com/solana-labs/solana/issues/33994) | @joncinque | |
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | v2.0.0 | | | [Reward full priority fee to validators](https://github.com/solana-labs/solana/issues/34731) | @tao-stones | Requires community vote |
