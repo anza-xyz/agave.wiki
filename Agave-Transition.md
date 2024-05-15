@@ -26,7 +26,7 @@ Releases will continue in parallel until the end of v1.18 at which point the `so
 Operators can switch to Agave any time between now and upgrading to v2.0 (when `solana-validator` will be discontinued). The exact steps will vary depending on the configuration, but most operators will need these changes:
 * If you build from source, switch to the new repo: [anza-xyz/agave](https://github.com/anza-xyz/agave).
 * If you use `solana-install` then switch to `agave-install`. Use this command for your next upgrade (replace X and Y with the version numbers). After using this once you can use `agave-install` for subsequent upgrades.
-  * sh -c "$(curl -sSfL https://release.anza.xyz/v1.X.Y/install)"
+  * `sh -c "$(curl -sSfL https://release.anza.xyz/v1.X.Y/install)"`
 * Update scripts that reference `solana-validator` or any of the other renamed binaries.
 * Update systemd configs if they reference the binary names (eg `solana-validator exit`).
 * If you specify `RUST_LOG` in your configs update it to include `agave`. The default is now `solana=info,agave=info`.
