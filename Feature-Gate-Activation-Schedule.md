@@ -70,6 +70,7 @@ The version floor is the current minimum supported software version for a cluste
 | JDn5q3GBeqzvUa7z67BbmVHVdE3EbUAjvFep3weR3jxX | v1.18.11 | | | [Simplify alt_bn128 syscall error codes](https://github.com/anza-xyz/agave/issues/320) | @Lichtso | |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 | | | [error on invalid curve/op id](https://github.com/anza-xyz/agave/issues/1132) | @samkim-crypto | |
 | chaie9S2zVfuxJKNRGkyTDokLwWxx6kD2ZLsqQHaDD8 | v1.18.12 | | | [Generate duplicate proofs for chained merkle root conflicts](https://github.com/anza-xyz/agave/issues/1010) | @AshwinSekar | |
+| CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 | | | [SIMD0127: sol_get_sysvar](https://github.com/anza-xyz/agave/issues/615) | @2501babe | |
 
 ### Features are BLOCKED
 DO NOT ACTIVATE!
