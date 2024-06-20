@@ -59,11 +59,11 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| JDn5q3GBeqzvUa7z67BbmVHVdE3EbUAjvFep3weR3jxX | v1.18.11 | | | [Simplify alt_bn128 syscall error codes](https://github.com/anza-xyz/agave/issues/320) | @Lichtso | |
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| JDn5q3GBeqzvUa7z67BbmVHVdE3EbUAjvFep3weR3jxX | v1.18.11 | | | [Simplify alt_bn128 syscall error codes](https://github.com/anza-xyz/agave/issues/320) | @Lichtso | |
 | EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn | v1.18.13 | | | [Enable altbn128 compression](https://github.com/solana-labs/solana/issues/33398) | @samkim-crypto | |
 | FL9RsQA6TVUoh5xJQ9d936RHSebA1NLQqe3Zv9sXZRpr | v1.18.13 | | | [Enable Poseidon hash syscall](https://github.com/solana-labs/solana/issues/33073) | @samkim-crypto | |
 | 3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX | v1.18.13 | | 502 | [reject callx r10 bpf instructions](https://github.com/solana-labs/solana/issues/24310) | @jackcmay | |
