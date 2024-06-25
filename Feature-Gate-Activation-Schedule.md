@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD | v1.18.13 | 486 | 542 | [switch to new ELF parser](https://github.com/solana-labs/solana/issues/30497) | @Lichtso | |
 | 7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri | v1.18.13 | 496 | 556 | [enable curve25519 syscalls](https://github.com/solana-labs/solana/issues/29612) | @samkim-crypto | |
 | A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ | v1.18.13 | 490 | 546 | [enable alt_bn128 syscall](https://github.com/solana-labs/solana/issues/28909) | @Lichtso | |
 
