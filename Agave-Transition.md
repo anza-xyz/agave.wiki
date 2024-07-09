@@ -1,5 +1,5 @@
 ## Overview
-Core development of the [solana-labs/solana monorepo](https://github.com/solana-labs/solana) has transitioned to the [anza-xyz/agave fork](https://github.com/anza-xyz/agave). For the next few months new commits to the `v1.17` and `v1.18` branches will be synced from `anza-xyz/agave` to `solana-labs/solana` and all releases will be duplicated between the two repos. The release commit hashes don't match between the repos because of crate renames and CI changes, but binaries with matching version numbers are functionally equivalent.
+Core development of the [solana-labs/solana monorepo](https://github.com/solana-labs/solana) has transitioned to the [anza-xyz/agave fork](https://github.com/anza-xyz/agave). New commits to the `v1.18` branch will be synced from `anza-xyz/agave` to `solana-labs/solana` and all `v1.18.x` releases will be duplicated between the two repos. The release commit hashes don't match between the repos because of crate renames and CI changes, but binaries with matching version numbers are functionally equivalent.
 
 ## Crates Renamed
 Six of the crates have been renamed:
@@ -18,9 +18,9 @@ Releases will continue in parallel until the end of v1.18 at which point the `so
 |Approximate mainnet-beta rollout date|Labs Client|Agave|
 |----------|-----|-----|
 |2024-01-15|v1.17|v1.17|
-|2024-04-15|v1.18|v1.18|
-|2024-07-01|-|v2.0|
-|2024-10-01|-|v2.1|
+|2024-06-15|v1.18|v1.18|
+|2024-10-01|-|v2.0|
+|2025-01-01|-|v2.1|
 
 ## Migration Steps
 Operators can switch to Agave any time between now and upgrading to v2.0 (when `solana-validator` will be discontinued). The exact steps will vary depending on the configuration, but most operators will need these changes:
