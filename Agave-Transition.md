@@ -13,7 +13,7 @@ Six of the crates have been renamed:
 |solana-cargo-registry | agave-cargo-registry|
 
 ## Migration 
-Releases will continue in parallel until the end of v1.18 at which point the `solana-validator` releases will be discontinued. Operators should switch to `agave-validator` before then.
+Releases will continue in parallel until the end of v1.18 at which point the `solana-validator` releases will be discontinued. Operators should switch to `agave-validator` before upgrading to v2.0.
 
 |Approximate mainnet-beta rollout date|Labs Client|Agave|
 |----------|-----|-----|
@@ -23,7 +23,7 @@ Releases will continue in parallel until the end of v1.18 at which point the `so
 |2025-01-01|-|v2.1|
 
 ## Migration Steps
-Operators can switch to Agave any time between now and upgrading to v2.0 (when `solana-validator` will be discontinued). The exact steps will vary depending on the configuration, but most operators will need these changes:
+Operators can switch to Agave any time before upgrading to v2.0 (when `solana-validator` will be discontinued). The exact steps will vary depending on the configuration, but most operators will need these changes:
 * If you build from source, switch to the new repo: [anza-xyz/agave](https://github.com/anza-xyz/agave).
 * If you use `solana-install` then switch to `agave-install`. Use this command for your next upgrade (replace X, Y, and Z with the version numbers). After using this once you can use `agave-install` for subsequent upgrades.
   * `sh -c "$(curl -sSfL https://release.anza.xyz/vX.Y.Z/install)"`
