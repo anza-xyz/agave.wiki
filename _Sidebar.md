@@ -13,6 +13,7 @@
   * [v1.16 Release Schedule](v1.16-Release-Schedule)
   * [v1.17 Release Schedule](v1.17-Release-Schedule)
   * [v1.18 Release Schedule](v1.18-Release-Schedule)
+  * [v2.0 Release Schedule](v2.0-Release-Schedule)
   * [Agave Transition](Agave-Transition)
 * **Testnet**
   * [2024-01-02 Testnet Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
