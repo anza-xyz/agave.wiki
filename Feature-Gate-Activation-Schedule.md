@@ -58,11 +58,11 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
+| HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.18.13 | 670 | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines / @willhickey | |
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.18.13 | | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines | |
 | 6Uf8S75PVh91MYgPQSHnjRAPQq6an5BDv9vomrCwDqLe | v1.18.7 | | | [deprecate unused legacy vote tx plumbing](https://github.com/anza-xyz/agave/issues/1863) | @AshwinSekar | |
 | mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS | v1.18.0 |      |     | [generate duplicate proofs for merkle root conflicts](https://github.com/solana-labs/solana/issues/34641) | @AshwinSekar  |  |
 | FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 |     |     | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
