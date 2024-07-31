@@ -52,19 +52,19 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.18.13 | 670 | | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines / @willhickey | |
-| 6Uf8S75PVh91MYgPQSHnjRAPQq6an5BDv9vomrCwDqLe | v1.18.7 | 671 | | [deprecate unused legacy vote tx plumbing](https://github.com/anza-xyz/agave/issues/1863) | @AshwinSekar | |
+| HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR | v1.18.13 | 670 | 726 | [last restart slot sysvar/syscall](https://github.com/solana-labs/solana/issues/32177) | @mvines / @willhickey | |
+| 6Uf8S75PVh91MYgPQSHnjRAPQq6an5BDv9vomrCwDqLe | v1.18.7 | 671 | 730 | [deprecate unused legacy vote tx plumbing](https://github.com/anza-xyz/agave/issues/1863) | @AshwinSekar | |
 
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
 | mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS | v1.18.0 | 672 |     | [generate duplicate proofs for merkle root conflicts](https://github.com/solana-labs/solana/issues/34641) | @AshwinSekar  |  |
+| FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 | 673 |     | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 |     |     | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
 | 7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier | v1.18.2 | | | [Enable chained Merkle shreds #34916](https://github.com/solana-labs/solana/pull/34916) | @behzadnouri |
 | tvcF6b1TRz353zKuhBjinZkKzjmihXmBAHJdjNYw1sQ | v1.18.8 | | | [Timely vote credits](https://github.com/solana-labs/solana/issues/32857) | @AshwinSekar | Passed governance vote |
 | decoMktMcnmiq6t3u7g5BfgcQu91nKZr6RvMYf9z1Jb | v1.18.0 | | | [Allow commission decreases at any time](https://github.com/solana-labs/solana/issues/33994) | @joncinque | |
