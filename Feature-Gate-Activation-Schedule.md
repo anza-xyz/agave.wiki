@@ -43,7 +43,7 @@ The version floor is the current minimum supported software version for a cluste
 
 || Testnet  | Devnet   | Mainnet Beta |
 | :-----: | :------: | :------: | :----------: |
-| Current floor | v1.18.13  | v1.18.13 | v1.18.13 |
+| Current floor | v2.0.0  | v1.18.22 | v1.18.22 |
 | Next expected floor * | -- | -- | -- |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
@@ -52,7 +52,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner | Comms Required |
 |-----|---------|---------|--------|-------------|-------| -------------- |
-| 6Uf8S75PVh91MYgPQSHnjRAPQq6an5BDv9vomrCwDqLe | v1.18.7 | 671 | 730 | [deprecate unused legacy vote tx plumbing](https://github.com/anza-xyz/agave/issues/1863) | @AshwinSekar | |
 | mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS | v1.18.0 | 672 | 731 | [generate duplicate proofs for merkle root conflicts](https://github.com/solana-labs/solana/issues/34641) | @AshwinSekar  |  |
 | FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG | v1.18.1 | 673 | 733 | [notify state machine of duplicate proofs](https://github.com/solana-labs/solana/issues/35005) | @wen-coding | |
 | 7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier | v1.18.2 | 674 | 734 | [Enable chained Merkle shreds #34916](https://github.com/solana-labs/solana/pull/34916) | @behzadnouri |
