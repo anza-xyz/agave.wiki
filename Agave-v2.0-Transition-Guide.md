@@ -19,21 +19,44 @@ The reason these crates are being renamed is that, in the future, there will be 
 
 A number of deprecated v1 Agave endpoints are set to be removed. Carefully check any scripts and automations to ensure these endpoints are not being called. These endpoints and recommended replacements are as follows: 
 
-| Deprecated v1 API Call                      | v2 Replacement Call                      |
-|---------------------------------------------|------------------------------------------|
-| confirmTransaction                          | getSignatureStatuses (link)             |
-| getSignatureStatus                          | getSignatureStatuses (link)             |
-| getSignatureConfirmation                    | getSignatureStatuses (link)             |
-| getConfirmedSignaturesForAddress (link)     | getSignaturesForAddress (link)          |
-| getConfirmedBlock (link)                    | getBlock (link)                         |
-| getConfirmedBlocks (link)                   | getBlocks (link)                        |
-| getConfirmedBlocksWithLimit (link)          | getBlocksWithLimit (link)               |
-| getConfirmedTransaction (link)              | getTransaction (link)                   |
-| getConfirmedSignaturesForAddress2 (link)    | getSignaturesForAddress (link)          |
-| getRecentBlockhash (link)                   | getLatestBlockhash (link)               |
-| getFees (link)                              | getFeeForMessage (link)                 |
-| getFeeCalculatorForBlockhash (link)         | isBlockhashValid (link) or getFeeForMessage (link) |
-| getFeeRateGovernor (link)                   | getFeeForMessage                        |
-| getSnapshotSlot (link)                      | getHighestSnapshotSlot (link)           |
-| getStakeActivation (link)                   | NONE (link)                             |
+| Deprecated v1 API Call                | v2 Replacement Call            |
+|---------------------------------------|--------------------------------|
+| `confirmTransaction`                  | `getSignatureStatuses`         |
+| `getSignatureStatus`                  | `getSignatureStatuses`         |
+| `getSignatureConfirmation`            | `getSignatureStatuses`         |
+| `getConfirmedSignaturesForAddress`    | `getSignaturesForAddress`      |
+| `getConfirmedBlock`                   | `getBlock`                     |
+| `getConfirmedBlocks`                  | `getBlocks`                    |
+| `getConfirmedBlocksWithLimit`         | `getBlocksWithLimit`           |
+| `getConfirmedTransaction`             | `getTransaction`               |
+| `getConfirmedSignaturesForAddress2`   | `getSignaturesForAddress`      |
+| `getRecentBlockhash`                  | `getLatestBlockhash`           |
+| `getFees`                             | `getFeeForMessage`             |
+| `getFeeCalculatorForBlockhash`        | `isBlockhashValid` or `getFeeForMessage` |
+| `getFeeRateGovernor`                  | `getFeeForMessage`             |
+| `getSnapshotSlot`                     | `getHighestSnapshotSlot`       |
+| `getStakeActivation`                  | `NONE`                         |
+
+Further deprecations are listed in the “breaking” section linked here related to the SDK and Solana client: https://github.com/anza-xyz/agave/blob/v2.0/CHANGELOG.md#200 
+
+# Step 3: Understand the deprecation of the Solana Labs GitHub Repo vs Anza Agave repo
+
+Over the last several months, Anza core engineers, along with ecosystem developers, have been working to steadily migrate the Agave validator client software away from the Solana Labs repository. You can read our prior blog post on this topic [here](https://medium.com/anza-xyz/learn-more-about-the-solana-labs-to-agave-fork-f8507453e639). 
+
+Since the founding of Anza at the start of 2024, the Agave validator software has been under active development as a fork of the original Solana Labs validator client. Changes to the Agave validator were mirrored back to the Solana Labs GitHub repository while the Solana Labs repo does not accept any new commits, issues or PRs. Once Agave v2 is released on mainnet-beta, the Solana Labs GitHub repository will be archived and no longer used.
+
+# Step 4: Review removed validator arguments
+
+The following deprecated validator arguments will be removed upon the release of Agave v2.0. Carefully review any automations and scripts to ensure these are not used:
+
+`--enable-rpc-obsolete_v1_7 (#1886)`
+`--accounts-db-caching-enabled (#2063)`
+`--accounts-db-index-hashing (#2063)`
+`--no-accounts-db-index-hashing (#2063)`
+`--incremental-snapshots (#2148)`
+`--halt-on-known-validators-accounts-hash-mismatch (#2157)`
+
+# Summary
+
+Agave v2.0 is an important milestone in the evolution of the Solana ecosystem. Further announcements and information will follow in October of 2024, please monitor Anza communication handles and review the changelog for Agave v2.0 to ensure compatibility. Agave v2.0 is currently live on Solana testnet and devnet.
 
