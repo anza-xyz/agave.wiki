@@ -21,21 +21,22 @@ A number of deprecated v1 Agave endpoints are set to be removed. Carefully check
 
 | Deprecated v1 API Call                | v2 Replacement Call            |
 |---------------------------------------|--------------------------------|
-| `confirmTransaction`                  | `getSignatureStatuses`         |
-| `getSignatureStatus`                  | `getSignatureStatuses`         |
-| `getSignatureConfirmation`            | `getSignatureStatuses`         |
-| `getConfirmedSignaturesForAddress`    | `getSignaturesForAddress`      |
-| `getConfirmedBlock`                   | `getBlock`                     |
-| `getConfirmedBlocks`                  | `getBlocks`                    |
-| `getConfirmedBlocksWithLimit`         | `getBlocksWithLimit`           |
-| `getConfirmedTransaction`             | `getTransaction`               |
-| `getConfirmedSignaturesForAddress2`   | `getSignaturesForAddress`      |
-| `getRecentBlockhash`                  | `getLatestBlockhash`           |
-| `getFees`                             | `getFeeForMessage`             |
-| `getFeeCalculatorForBlockhash`        | `isBlockhashValid` or `getFeeForMessage` |
-| `getFeeRateGovernor`                  | `getFeeForMessage`             |
-| `getSnapshotSlot`                     | `getHighestSnapshotSlot`       |
-| `getStakeActivation`                  | `NONE`                         |
+| confirmTransaction                    | getSignatureStatuses           |
+| getSignatureStatus                    | getSignatureStatuses           |
+| getSignatureConfirmation              | getSignatureStatuses           |
+| getConfirmedSignaturesForAddress       | getSignaturesForAddress         |
+| getConfirmedBlock                     | getBlock                       |
+| getConfirmedBlocks                    | getBlocks                      |
+| getConfirmedBlocksWithLimit           | getBlocksWithLimit             |
+| getConfirmedTransaction               | getTransaction                 |
+| getConfirmedSignaturesForAddress2     | getSignaturesForAddress         |
+| getRecentBlockhash                    | getLatestBlockhash             |
+| getFees                               | getFeeForMessage               |
+| getFeeCalculatorForBlockhash          | isBlockhashValid or getFeeForMessage |
+| getFeeRateGovernor                    | getFeeForMessage               |
+| getSnapshotSlot                       | getHighestSnapshotSlot         |
+| getStakeActivation                    | NONE                           |
+
 
 Further deprecations are listed in the “breaking” section linked here related to the SDK and Solana client: https://github.com/anza-xyz/agave/blob/v2.0/CHANGELOG.md#200 
 
@@ -51,12 +52,13 @@ The following deprecated validator arguments will be removed upon the release of
 
 | Commands                                              |
 |-------------------------------------------------------|
-| `--enable-rpc-obsolete_v1_7 (#1886)`                  |
-| `--accounts-db-caching-enabled (#2063)`               |
-| `--accounts-db-index-hashing (#2063)`                 |
-| `--no-accounts-db-index-hashing (#2063)`              |
-| `--incremental-snapshots (#2148)`                     |
-| `--halt-on-known-validators-accounts-hash-mismatch (#2157)` |
+| --enable-rpc-obsolete_v1_7 (#1886)                    |
+| --accounts-db-caching-enabled (#2063)                 |
+| --accounts-db-index-hashing (#2063)                   |
+| --no-accounts-db-index-hashing (#2063)                |
+| --incremental-snapshots (#2148)                       |
+| --halt-on-known-validators-accounts-hash-mismatch (#2157) |
+
 
 # Summary
 
