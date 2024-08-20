@@ -49,12 +49,14 @@ Since the founding of Anza at the start of 2024, the Agave validator software ha
 
 The following deprecated validator arguments will be removed upon the release of Agave v2.0. Carefully review any automations and scripts to ensure these are not used:
 
-`--enable-rpc-obsolete_v1_7 (#1886)`
-`--accounts-db-caching-enabled (#2063)`
-`--accounts-db-index-hashing (#2063)`
-`--no-accounts-db-index-hashing (#2063)`
-`--incremental-snapshots (#2148)`
-`--halt-on-known-validators-accounts-hash-mismatch (#2157)`
+| Commands                                              |
+|-------------------------------------------------------|
+| `--enable-rpc-obsolete_v1_7 (#1886)`                  |
+| `--accounts-db-caching-enabled (#2063)`               |
+| `--accounts-db-index-hashing (#2063)`                 |
+| `--no-accounts-db-index-hashing (#2063)`              |
+| `--incremental-snapshots (#2148)`                     |
+| `--halt-on-known-validators-accounts-hash-mismatch (#2157)` |
 
 # Summary
 
