@@ -35,7 +35,7 @@ A number of deprecated v1 Agave endpoints are set to be removed. Carefully check
 | getFeeCalculatorForBlockhash          | isBlockhashValid or getFeeForMessage |
 | getFeeRateGovernor                    | getFeeForMessage               |
 | getSnapshotSlot                       | getHighestSnapshotSlot         |
-| getStakeActivation                    | NONE                           |
+| getStakeActivation                    | getAccountInfo ([alternative approach](https://solana.stackexchange.com/questions/15710/the-alternative-method-to-get-the-stake-account-status-since-getstakeactivation))                           |
 
 
 Further deprecations are listed in the “breaking” section linked here related to the SDK and Solana client: https://github.com/anza-xyz/agave/blob/v2.0/CHANGELOG.md#200 
