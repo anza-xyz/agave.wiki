@@ -16,6 +16,6 @@
   * [v2.0 Release Schedule](v2.0-Release-Schedule)
   * [Agave Transition](Agave-Transition)
 * **Migration**
-  * [Agave v2.0 Migration] (Agave-v2.0-Transition-Guide)
+  * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
 * **Testnet**
   * [2024-01-02 Testnet Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
