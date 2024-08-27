@@ -1,3 +1,11 @@
+## Edit
+As of 2024-08-27 08:00 UTC testnet is back online. The instructions below are no longer relevant, but you will need to update your shred version and bank hash and start normally:
+
+    --expected-shred-version 4084 \
+    --expected-bank-hash EXknCC4rNBR5SyBVrUgUB3FaoGbujPMoraEjG7C49Bdk \
+
+***
+
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don’t skip sleep or disrupt other plans for this.
 
 ## Summary
