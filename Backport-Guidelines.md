@@ -5,7 +5,7 @@ Code changes to Agave are normally made to the master branch. Bug fixes can be b
 ### Backports must:
 * Fix a bug, or facilitate debugging of a known / suspected bug
 * Be the smallest / simplest solution that can reasonably address the bug. Often a bug fix involves refactoring or code cleanup. In those cases the work should be done in at least 2 PRs:
-  * The smallest / simplest solution to the bug, which can then be backported.
+  * The smallest / simplest solution to the bug, which is eligible to be backported.
   * The rest of the changes, which should not be backported.
   * Ask the reviewers for feedback on your `master` PR if you're unsure about this criteria.
 * Be merged to all newer branches first (master before beta, beta before stable).
