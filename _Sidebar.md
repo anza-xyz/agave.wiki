@@ -9,7 +9,7 @@
   * [General Debugging](General-Debugging)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
-* **Policy** TODO
+* **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
   * [v1.16 Release Schedule](v1.16-Release-Schedule)
@@ -19,7 +19,7 @@
   * [Agave Transition](Agave-Transition)
 * **Migration**
   * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
-* **Testnet**
+* **Restart Instructions**
   * [2024-01-02 Testnet Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
   * [2024-08-26 Testnet Restart](2024-08-26-Testnet-Restart)
   
