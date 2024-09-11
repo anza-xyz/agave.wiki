@@ -75,6 +75,7 @@ The version floor is the current minimum supported software version for a cluste
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 |     |     | [Enable ZK ElGamal Proof program](https://github.com/anza-xyz/agave/issues/1966) | @samkim-crypto | |
 | 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 | | | [SIMD0148: MoveStake and MoveLamports](https://github.com/anza-xyz/agave/issues/1610) | @2501babe | |
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc | v2.0.0 | | | [Vote only on full fec sets](https://github.com/anza-xyz/agave/issues/1598) | @Ashwin-Sekar | |
+| tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA | v2.0.0 | | | [Enable TowerSync ixs](https://github.com/anza-xyz/agave/issues/2902) | @Ashwin-Sekar | |
 
 ### Features are BLOCKED
 DO NOT ACTIVATE!
