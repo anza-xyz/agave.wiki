@@ -2,7 +2,7 @@
   * [Learning Blockchain, Crypto, and Solana](Learning-Blockchain,-Crypto,-and-Solana)
   * [Learning Rust](Learning-Rust)
 * **Feature Gates**
-  * [Feature Gate Activation Schedule](Feature-Gate-Activation-Schedule)
+  * [Feature Gate Activation Guidelines](Feature-Gate-Activation-Guidelines)
   * [Feature Gate Tracker Schedule](Feature-Gate-Tracker-Schedule)
   * [Feature Gate Setup Process](Feature-Gate-Setup-Process)
   * [Feature Gate Activation Process](Feature-Gate-Activation-Process)
