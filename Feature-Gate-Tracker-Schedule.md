@@ -1,4 +1,4 @@
-This schedule is generated automatically from the [Feature Gate Tracker]. Do not edit this page directly.
+This schedule is generated automatically from the [Feature Gate Tracker](https://github.com/orgs/anza-xyz/projects/9/). Do not edit this page directly.
 
 For access to the Feature Gate Tracker please contact the Anza devops team in [Solana Discord #devops](https://discord.com/channels/428295358100013066/560503042458517505).
 
