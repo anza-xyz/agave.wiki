@@ -14,7 +14,7 @@ Run `solana feature status -u[tdm]` to see if feature gate activation is allowed
 
 ### 2. Ensure the feature gate is scheduled to be activated
 
-Refer to the [Feature Gate Activation Schedule] to make sure this feature gate is next to be activated. If not, do not proceed without further coordination in `#<cluster>-feature-gates` on the [Solana Discord].
+Refer to the [Feature Gate Tracker Schedule] to make sure this feature gate is next to be activated. If not, do not proceed without further coordination in `#<cluster>-feature-gates` on the [Solana Discord].
 
 
 ### 3. Message intent-to-activate in `#<cluster>-feature-gates`
@@ -60,15 +60,15 @@ Suggested timing: 12 hours before epoch boundary
 
 Perform the feature gate activation. Plan to be available and around at the next epoch boundary to ensure the activation goes smoothly.
 
-Message in `#<cluster>-feature-gates` and the appropriate `#<cluster>-announcements` that the feature gate has been activated
+Message in `#<cluster>-feature-gates` that the feature gate has been activated. If you expect significant forking post another reminder in the appropriate `#<cluster>-announcements` channel.
 
 
 ### 6. Post-activation tasks
-1. Update the [Feature Gate Activation Schedule]
-2. Update the feature Gate's PR for the activation epoch
-3. In case it was the last activation of the feature, open a PR to remove its feature gating logic on master. But leave its key and description in [feature_set.rs](https://github.com/anza-xyz/agave/blob/master/sdk/src/feature_set.rs).
+1. Update Status and Epoch fields in the the [Feature Gate Tracker]
+3. In case it was the last activation of the feature gate, open a PR to remove its feature gating logic on master. But leave its key and description in [sdk/feature-set/src/lib.rs](https://github.com/anza-xyz/agave/blob/master/sdk/feature-set/src/lib.rs)
 
-[Feature Gate Activation Schedule]: https://github.com/anza-xyz/agave/wiki/Feature-Gate-Activation-Schedule
+[Feature Gate Tracker Schedule]: https://github.com/anza-xyz/agave/wiki/Feature-Gate-Tracker-Schedule
+[Feature Gate Tracker]: https://github.com/orgs/anza-xyz/projects/9
 [Solana Discord]: https://discordapp.com/invite/pquxPsq
 [`#mb-announcements`]: https://discord.com/channels/428295358100013066/669406841830244375
 [`#testnet-announcements`]: https://discord.com/channels/428295358100013066/594138785558691840
