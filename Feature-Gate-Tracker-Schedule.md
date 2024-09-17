@@ -2,6 +2,17 @@ This schedule is generated automatically from the [Feature Gate Tracker]. Do not
 
 For access to the Feature Gate Tracker please contact the Anza devops team in [Solana Discord #devops](https://discord.com/channels/428295358100013066/560503042458517505).
 
+## Version Floor
+The version floor is the current minimum supported software version for a cluster. As new feature gates are activated, the version floor is raised to match the software release that the feature gate shipped in. For minor version updates on mainnet-beta the version floor will be raised (and activations will begin) two full epochs after 95% of stake adopts the new minor version.
+
+|| Testnet  | Devnet   | Mainnet Beta |
+| :-----: | :------: | :------: | :----------: |
+| Current floor | v2.0.4  | v2.0.0 | v1.18.22 |
+| Next expected floor * | -- | -- | -- |
+
+\* These dates are tentative. Please keep an eye out for comms as the dates near
+
+
 ## Current Schedule
 ### Pending Mainnet Beta activation
 | Key | Version | Testnet | Devnet | Description | Owner |
