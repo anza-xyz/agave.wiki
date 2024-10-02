@@ -37,7 +37,6 @@ The version floor is the current minimum supported software version for a cluste
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 |  |  | Removing unwanted rounding in fee calculation | tao-stones |
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | v2.0.0 |  |  | Reward full priority fee to validators | tao-stones |
-| CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw | v1.18.0 |  |  | skip rent rewrites | jeffwashington |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj | v2.0.0 |  |  | Validator applies cost tracker to blocks during replay | tao-stones |
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 |  |  | Enable ZK ElGamal Proof program | samkim-crypto |
 | 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 |  |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
