@@ -14,7 +14,7 @@ The version floor is the current minimum supported software version for a cluste
 
 
 ## Current Schedule
-### Pending Mainnet Beta activation
+### Pending Mainnet Beta Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | 7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier | v1.18.2 | 674 | 734 | Enable chained Merkle shreds | behzadnouri |
