@@ -5,7 +5,7 @@ In order to test upgrading from v1.18 to v2.0 we would like to roll testnet back
 
 |Attribute|Value|
 |---------|-----|
-|Validator version|Agave: v1.18.25. </br> Frankendancer: TBD|
+|Validator version|Agave: v1.18.25. </br> Frankendancer: v0.114.20013|
 |Snapshot slot|296_876_255|
 |Restart slot|296_876_256|
 |Shred version|33276|
@@ -49,7 +49,7 @@ If you fail to create a snapshot see the appendix for possible fixes.
 ## Step 3: Install suitable version of the validator software
 Agave:  `agave-install init v1.18.25`
 
-Frankendancer: A suitable release is currently being tested and will be available 2024-08-09.
+Frankendancer: Update to v0.114.20013
 
 ## Step 4: Update startup config and start your validator
 ### Agave
