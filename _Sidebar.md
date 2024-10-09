@@ -23,4 +23,5 @@
 * **Restart Instructions**
   * [2024-01-02 Testnet Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
   * [2024-08-26 Testnet Restart](2024-08-26-Testnet-Restart)
+  * [2024-10-09 Testnet Restart](2024-10-09-Testnet-Rollback-and-Restart)
   
