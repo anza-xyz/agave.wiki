@@ -24,14 +24,12 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| 9bn2vTJUsUcnpiZWbu2woSKtTGW3ErZC9ERv88SDqQjK | v2.0.0 | 679 |  | Partitioned epoch rewards | CriesofCarrots |
-| ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 | 681 |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
-| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v2.0.0 | 682 |  | Enable account data direct mapping | alessandrod |
 
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
+| ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 |  |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 |  |  |  |  | Pause activations for Breakpoint |  |
 | PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 |  |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots, willhickey |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
@@ -43,3 +41,4 @@ The version floor is the current minimum supported software version for a cluste
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc | v2.0.0 |  |  | Vote only on full fec sets | AshwinSekar |
 | 8U4skmMVnF6k2kMvrWbQuRUT3qQSiTYpSjqmhmgfthZu | v2.0.0 |  |  | Add new unwritable reserved accounts | jstarry |
 | tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA | v2.0.0 |  |  | tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA | AshwinSekar |
+| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v2.0.0 |  |  | Enable account data direct mapping | alessandrod |
