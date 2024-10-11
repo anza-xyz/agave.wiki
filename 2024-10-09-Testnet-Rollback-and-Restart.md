@@ -16,6 +16,7 @@ In order to test upgrading from v1.18 to v2.0 we would like to roll testnet back
 
 ## Step 2: Install Agave v2.0.13
 This is necessary in order to create the correct snapshot in step 3.
+
 Agave:  `agave-install init v2.0.13`
 
 Frankendancer: Please switch to Agave for this restart and the subsequent upgrade/downgrade cycle.
