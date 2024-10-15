@@ -48,8 +48,10 @@ This command creates a snapshot but removes the activated v2.0 feature gate acco
     --  296876255 <snapshot-path>
 
 The output should include this at (or near) the end:
+```
     Successfully created snapshot for slot 296876256, hash Ea1SMrWMbGnCiYV7cAZP3gWTeFeu5UkEBb7oDp8VKaLr: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-296876256-<SNAPSHOT_HASH>.tar.zst
     Shred version: 10323
+```
 
 Note that each operator's snapshot file name may contain different base slot number and hash, but 
 * the bank hash should be Ea1SMrWMbGnCiYV7cAZP3gWTeFeu5UkEBb7oDp8VKaLr
