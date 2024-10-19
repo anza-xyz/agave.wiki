@@ -29,6 +29,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
+| CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 |  |  | SIMD0127: sol_get_sysvar | 2501babe |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.0 |  |  | Feature Gate: Syscall: `GetEpochStake` | buffalojoec |
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
 |  |  |  |  | Pause activations during testnet v2.0 migration testing |  |
