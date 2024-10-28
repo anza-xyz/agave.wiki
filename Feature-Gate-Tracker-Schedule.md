@@ -45,3 +45,4 @@ The version floor is the current minimum supported software version for a cluste
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
 | PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | v2.1.X |  |  | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
 | 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | v2.1.X |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
+| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
