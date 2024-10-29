@@ -29,7 +29,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall: `GetEpochStake` | buffalojoec |
 |  |  |  |  | Pause activations during testnet v2.0 migration testing |  |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 |  |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 | PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 |  |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots, willhickey |
@@ -47,3 +46,4 @@ The version floor is the current minimum supported software version for a cluste
 | PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | v2.1.X |  |  | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
 | 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | v2.1.X |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
+| 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall: `GetEpochStake` | buffalojoec |
