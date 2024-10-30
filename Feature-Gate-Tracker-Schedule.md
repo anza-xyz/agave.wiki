@@ -41,6 +41,7 @@ The version floor is the current minimum supported software version for a cluste
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc | v2.0.0 |  |  | Vote only on full fec sets | AshwinSekar |
 | 8U4skmMVnF6k2kMvrWbQuRUT3qQSiTYpSjqmhmgfthZu | v2.0.0 |  |  | Add new unwritable reserved accounts | jstarry |
 | tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA | v2.0.0 |  |  | This enables the vote program to start accepting this ix which would lead to divergence if not gated. | AshwinSekar |
+| wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 |  |  | cost model uses number of requested write locks | apfitzge |
 | CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 |  |  | SIMD0127: sol_get_sysvar | 2501babe |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
