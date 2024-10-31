@@ -45,3 +45,6 @@ The version floor is the current minimum supported software version for a cluste
 | CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 |  |  | SIMD0127: sol_get_sysvar | 2501babe |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
+| 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | v2.1.0 |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
+| PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | v2.1.0 |  |  | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
+| GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm |  |  |  | loosen cpi restrictions | jstarry |
