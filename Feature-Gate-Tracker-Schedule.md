@@ -30,7 +30,6 @@ The version floor is the current minimum supported software version for a cluste
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 |  |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots |
-| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 |  |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 |  |  | Removing unwanted rounding in fee calculation | tao-stones |
@@ -45,6 +44,7 @@ The version floor is the current minimum supported software version for a cluste
 | CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 |  |  | SIMD0127: sol_get_sysvar | 2501babe |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
+| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
 | 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | v2.1.0 |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
 | PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | v2.1.0 |  |  | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm |  |  |  | loosen cpi restrictions | jstarry |
