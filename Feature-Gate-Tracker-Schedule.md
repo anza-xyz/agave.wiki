@@ -24,13 +24,13 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
+| PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 | 706 |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots |
 
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | BZn14Liea52wtBwrXUxTv6vojuTTmfc7XGEDTXrvMD7b | v1.18.24 |  |  | Feature Gate: extends Turbine fanout experiment to wider fanout values | behzadnouri |
-| PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 |  |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 |  |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
 | wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 |  |  | cost model uses number of requested write locks | apfitzge |
