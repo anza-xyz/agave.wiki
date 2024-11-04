@@ -30,13 +30,13 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| BZn14Liea52wtBwrXUxTv6vojuTTmfc7XGEDTXrvMD7b | v1.18.24 |  |  | Feature Gate: extends Turbine fanout experiment to wider fanout values | behzadnouri |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 |  |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
 | wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 |  |  | cost model uses number of requested write locks | apfitzge |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14 |  |  | loosen cpi restrictions | jstarry |
 | 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 |  |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 |  |  | Enable ZK ElGamal Proof program | samkim-crypto |
+| BZn14Liea52wtBwrXUxTv6vojuTTmfc7XGEDTXrvMD7b | v1.18.24 |  |  | Feature Gate: extends Turbine fanout experiment to wider fanout values | behzadnouri |
 | BZ5g4hRbu5hLQQBdPyo2z9icGyJ8Khiyj3QS6dhWijTb | v2.0.6 |  |  | Feature Gate: enforce retransmitter signature verification | behzadnouri |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 |  |  | Removing unwanted rounding in fee calculation | tao-stones |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
