@@ -47,3 +47,4 @@ The version floor is the current minimum supported software version for a cluste
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
 | 2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV | v2.0.7 |  |  | Feature Gate: Migrate Config program to Core BPF | buffalojoec |
+|  | v2.1.1, v2.0.15 |  |  | Disable account loader special case |  |
