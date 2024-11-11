@@ -24,20 +24,19 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 |  |  | error invalid curve/op id | samkim-crypto |
 | PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 | 706 |  | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 | 707 |  | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
+| FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 | 709 |  | error invalid curve/op id | samkim-crypto |
+| wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 | 710 |  | cost model uses number of requested write locks | apfitzge |
 
 
 ### Pending Testnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 |  |  | cost model uses number of requested write locks | apfitzge |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14 |  |  | loosen cpi restrictions | jstarry |
 | 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 |  |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 |  |  | Enable ZK ElGamal Proof program | samkim-crypto |
 | BZn14Liea52wtBwrXUxTv6vojuTTmfc7XGEDTXrvMD7b | v1.18.24, v2.0.10 |  |  | extends Turbine fanout experiment to wider fanout values | behzadnouri |
-| BZ5g4hRbu5hLQQBdPyo2z9icGyJ8Khiyj3QS6dhWijTb | v2.0.6 |  |  | enforce retransmitter signature verification | behzadnouri |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 |  |  | Removing unwanted rounding in fee calculation | tao-stones |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | v2.0.0 |  |  | Reward full priority fee to validators | tao-stones |
@@ -47,4 +46,4 @@ The version floor is the current minimum supported software version for a cluste
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
 | 2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV | v2.0.7 |  |  | Feature Gate: Migrate Config program to Core BPF | buffalojoec |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
-|  | v2.1.1, v2.0.15 |  |  | Disable account loader special case |  |
+| EQUMpNFr7Nacb1sva56xn1aLfBxppEoSBH8RRVdkcD1x | v2.1.1, v2.0.15 |  |  | Disable account loader special case | Lichtso |
