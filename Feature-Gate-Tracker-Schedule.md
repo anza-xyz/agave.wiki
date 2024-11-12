@@ -36,7 +36,6 @@ The version floor is the current minimum supported software version for a cluste
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14 |  |  | loosen cpi restrictions | jstarry |
 | 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 |  |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 |  |  | Enable ZK ElGamal Proof program | samkim-crypto |
-| BZn14Liea52wtBwrXUxTv6vojuTTmfc7XGEDTXrvMD7b | v1.18.24, v2.0.10 |  |  | extends Turbine fanout experiment to wider fanout values | behzadnouri |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 |  |  | Removing unwanted rounding in fee calculation | tao-stones |
 | 7mScTYkJXsbdrcwTQRs7oeCSXoJm4WjzBsRyf8bCU3Np | v2.0.15 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | v2.0.0 |  |  | Reward full priority fee to validators | tao-stones |
@@ -45,6 +44,6 @@ The version floor is the current minimum supported software version for a cluste
 | CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | v2.0.0 |  |  | SIMD0127: sol_get_sysvar | 2501babe |
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 |  |  | Feature Gate: Programify Feature Gate | buffalojoec |
 | 2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV | v2.0.7 |  |  | Feature Gate: Migrate Config program to Core BPF | buffalojoec |
-| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 |  |  |  | Enable account data direct mapping | alessandrod |
+| EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v2.1 or v2.2 |  |  | Enable account data direct mapping | alessandrod |
 | CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v2.1 |  |  | Disable rent fees collection | HaoranYi |
 | EQUMpNFr7Nacb1sva56xn1aLfBxppEoSBH8RRVdkcD1x | v2.1.1, v2.0.15 |  |  | Disable account loader special case | Lichtso |
