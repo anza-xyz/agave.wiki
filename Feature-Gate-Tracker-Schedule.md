@@ -45,4 +45,5 @@ The version floor is the current minimum supported software version for a cluste
 | 4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky | v2.0.7 | 999999999 |  | Feature Gate: Programify Feature Gate | buffalojoec |
 | 2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV | v2.0.7 | 999999999 |  | Feature Gate: Migrate Config program to Core BPF | buffalojoec |
 | EenyoWx9UMXYKpR8mW5Jmfmy2fRjzUtM7NduYMY8bx33 | v2.1 or v2.2 | 999999999 |  | Enable account data direct mapping | alessandrod |
+| CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw | v2.1.0 | 999999999 |  | skip rent rewrites | jeffwashington |
 | CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | v2.1 | 999999999 |  | Disable rent fees collection | HaoranYi |
