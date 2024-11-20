@@ -17,6 +17,7 @@
   * [v1.17 Release Schedule](v1.17-Release-Schedule)
   * [v1.18 Release Schedule](v1.18-Release-Schedule)
   * [v2.0 Release Schedule](v2.0-Release-Schedule)
+  * [v2.1 Release Schedule](v2.1-Release-Schedule)
   * [Agave Transition](Agave-Transition)
 * **Migration**
   * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
