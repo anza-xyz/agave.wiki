@@ -18,16 +18,15 @@ The version floor is the current minimum supported software version for a cluste
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
 | 7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier | v1.18.2 | 674 | 734 | Enable chained Merkle shreds | behzadnouri |
-| PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8 | v2.0.9 | 706 | 790 | Partitioned Epoch Rewards with snapshot fix | CriesofCarrots |
 | ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo | v2.0.4 | 707 | 791 | Use verify_strict for signature verification in ed25519 precompile | samkim-crypto |
 | FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh | v2.0.0 | 709 | 793 | error invalid curve/op id | samkim-crypto |
 | wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn | 1.18 | 710 | 794 | cost model uses number of requested write locks | apfitzge |
 | GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm | v1.14 | 711 | 797 | loosen cpi restrictions | jstarry |
+| 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 | 712 |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
 
 ### Pending Devnet Activation
 | Key | Version | Testnet | Devnet | Description | Owner |
 |-----|---------|---------|--------|-------------|-------|
-| 7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4 | v2.0.0 | 712 |  | SIMD0148: MoveStake and MoveLamports | 2501babe |
 | EQUMpNFr7Nacb1sva56xn1aLfBxppEoSBH8RRVdkcD1x | v2.1.1, v2.0.15 | 713 |  | Disable account loader special case | Lichtso |
 | zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv | v2.0.0 | 714 |  | Enable ZK ElGamal Proof program | samkim-crypto |
 | BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF | v2.0.0 | 715 |  | Removing unwanted rounding in fee calculation | tao-stones |
