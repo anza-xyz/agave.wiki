@@ -10,6 +10,7 @@
   * [General Debugging](General-Debugging)
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
+  * [Snapshot Guide](Snapshot-Guide)
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
