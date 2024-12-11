@@ -27,4 +27,5 @@
   * [2024-08-26 Testnet Restart](2024-08-26-Testnet-Restart)
   * [2024-10-09 Testnet Restart](2024-10-09-Testnet-Rollback-and-Restart)
   * [2024-10-16 Testnet Restart](2024-10-16-Testnet-Rollback-and-Restart)
+  * [2024-12-11 Testnet Restart](2024-12-11-Testnet-Restart)
   
