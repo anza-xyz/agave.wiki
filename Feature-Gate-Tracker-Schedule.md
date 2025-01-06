@@ -46,3 +46,4 @@ The version floor is the current minimum supported software version for a cluste
 | FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z | v2.1.6 | 999999999 |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq | v2.1.6 | 999999999 |  | Enable account data direct mapping | alessandrod, seanyoung |
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc | v2.0.0 | 999999999 |  | Vote only on full fec sets | AshwinSekar |
+| LtHaSHHsUge7EWTPVrmpuexKz6uVHZXZL6cgJa7W7Zn | v2.2.0 | 999999999 |  | Accounts Lt Hash | brooksprumo |
