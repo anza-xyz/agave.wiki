@@ -17,7 +17,7 @@ This section outlines how to find `FAIL_SLOT`; the rest of this wiki will refere
 The panic message mentioned above includes a slot number and thus makes finding the divergent slot trivial; just grep for `panic`.
 
 One important caveat to note though:
-- Suppose a node is running with a restart mechanism, such as auto-restart in systed
+- Suppose a node is running with a restart mechanism, such as auto-restart in systemd
 - On process restarts, the node will replay the block that it previously diverged during local ledger replay at startup
     - Local replay mode means that `ReplayStage` is NOT yet running, and replay results are NOT compared against the cluster
 - The node will not be aware that it replayed a block in "local mode" incorrectly
