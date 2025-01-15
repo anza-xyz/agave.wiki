@@ -1,23 +1,23 @@
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don’t skip sleep or disrupt other plans for this.
 
 ## Summary
-In order to restart testnet on v2.0.22 we need to roll back 1 feature gate that are not yet enabled on mainnet-beta.
+In order to restart testnet on v2.0.22 we need to roll back 8 feature gates that are not yet enabled on mainnet-beta.
 
 |Attribute|Value|
 |---------|-----|
-|Validator version|Agave: v2.0.22|
+|Validator version|Agave: v2.0.22 (and v2.1.9 for creating the snapshot)|
 |Snapshot slot|312256120|
 |Restart slot|312256121|
 |Shred version|64475|
-|Expected bank hash|DFiDdThKRMPhFuLoBv5UeEbw5vTVbEUBn6S9LdsDqHdH|
+|Expected bank hash|6A7U1X8WqnWRXWtqaxF15sSYHLT66j1ycBEyFigGwr2Z|
 
 
 ## Step 1. Stop validator process if you haven’t already
 
-## Step 2: Install Agave v2.0.22
+## Step 2: Install Agave v2.1.9
 This is necessary in order to create the correct snapshot in step 3.
 
-Agave:  `agave-install init v2.0.22`
+Agave:  `agave-install init v2.1.9`
 
 Frankendancer: Please switch to Agave for this restart and the subsequent upgrade/downgrade cycle.
 
@@ -29,22 +29,29 @@ This command creates a snapshot but removes 1 activated v2.1 feature gate accoun
     --snapshot-archive-path  <snapshot-path> \
     --hard-fork 312256120 \
     --deactivate-feature-gate \
-    CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw \
+        3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 \
+        CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq \
+        tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA \
+        4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky \
+        2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV \
+        8U4skmMVnF6k2kMvrWbQuRUT3qQSiTYpSjqmhmgfthZu \
+        CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw \
+        CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU \
     --enable-capitalization-change \
     --  312256120 <snapshot-path>
 
 
 The output should include this at (or near) the end:
 ```
-    Successfully created snapshot for slot 312256121, hash DFiDdThKRMPhFuLoBv5UeEbw5vTVbEUBn6S9LdsDqHdH, base slot: <BASE_SLOT>>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-312256121-<SNAPSHOT_HASH>.tar.zst
-    Capitalization change: -953520 lamports
+    Successfully created snapshot for slot 312256121, hash 6A7U1X8WqnWRXWtqaxF15sSYHLT66j1ycBEyFigGwr2Z, base slot: <BASE_SLOT>>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-312256121-<SNAPSHOT_HASH>.tar.zst
+    Capitalization change: -7628160 lamports
     Shred version: 64475
 ```
 
 The capitalization change is expected because we deactivated a feature gate.
 
 Note that each operator's snapshot file name may contain different base slot number and hash, but
-* the bank hash should be DFiDdThKRMPhFuLoBv5UeEbw5vTVbEUBn6S9LdsDqHdH
+* the bank hash should be 6A7U1X8WqnWRXWtqaxF15sSYHLT66j1ycBEyFigGwr2Z
 * the second slot number should be 312256121
 * the shred version should be 64475
 
@@ -55,13 +62,18 @@ Once you have created a snapshot move all the other snapshots to a backup direct
 
 If you fail to create a snapshot see the appendix for possible fixes.
 
-## Step 4: Update startup config and start your validator
+## Step 4: Install Agave v2.0.22
+This is the version we want to use to restart the cluster.
+
+Agave:  `agave-install init v2.0.22`
+
+## Step 5: Update startup config and start your validator
 ### Agave
 Add these arguments to your validator startup script:
 
     --wait-for-supermajority 312256121 \
     --expected-shred-version 64475 \
-    --expected-bank-hash DFiDdThKRMPhFuLoBv5UeEbw5vTVbEUBn6S9LdsDqHdH \
+    --expected-bank-hash 6A7U1X8WqnWRXWtqaxF15sSYHLT66j1ycBEyFigGwr2Z \
 
 
 As it starts, the validator will load the snapshot for slot `312256121` and wait for 80% of the stake to come online before producing/validating new blocks.
