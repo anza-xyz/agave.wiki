@@ -41,7 +41,9 @@ The version floor is the current minimum supported software version for a cluste
 | FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z | 0133  | v2.1.6 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod, seanyoung |
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc |   | v2.0.0 |  |  | Vote only on full fec sets | AshwinSekar |
+| PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | 0082  | v2.1.0 |  |  | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
+| C9oAhLxDBm3ssWtJx1yBGzPY55r2rArHmN1pbQn6HogH | 0170  |  |  |  | Reserve minimal CUs for builtins | tao-stones |
+| B7H2caeia4ZFcpE3QcgMqbiWiBtWrdBRBSJ1DY6Ktxbq | 0182  |  |  |  | Consume requested CUs for sBPF failures | jstarry |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj |   | v2.0.0 |  |  | Validator applies cost tracker to blocks during replay | tao-stones |
 | LtHaSHHsUge7EWTPVrmpuexKz6uVHZXZL6cgJa7W7Zn | 0215  | v2.2.0 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
-|  |   |  |  |  | Consume requested CUs for sBPF failures | jstarry |
