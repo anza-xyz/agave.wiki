@@ -17,7 +17,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF |   | v2.0.0 | 715 | 802 | Removing unwanted rounding in fee calculation | tao-stones |
 |  |   |  | 715 |  | Pause mb activations until mb is on v2.1 | willhickey |
 | 3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7 | 0096  | v2.0.0 | 716 | 805 | Reward full priority fee to validators | tao-stones |
 | CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq | 0127  | v2.0.0 | 717 | 806 | SIMD0127: sol_get_sysvar | 2501babe |
