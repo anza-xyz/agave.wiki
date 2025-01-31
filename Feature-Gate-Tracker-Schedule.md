@@ -47,3 +47,10 @@ The version floor is the current minimum supported software version for a cluste
 | 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | 0159  | v2.1.0 |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
 | LtHaSHHsUge7EWTPVrmpuexKz6uVHZXZL6cgJa7W7Zn | 0215  | v2.2.0 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
+|  | 0166  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
+|  | 0173, 0174  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv2 programs | Lichtso |
+|  | 0178, 0179, 0189  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv3 programs | Lichtso |
+|  | 0162  | v2.2.0 |  |  | Feature Gate: Remove accounts executable flag checks | Lichtso |
+|  | 0163  | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
+|  | 0167  | v2.2.0 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
+|  | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
