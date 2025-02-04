@@ -31,8 +31,8 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | 0191  | v2.1.0 |  |  | Feature Gate: Charge fees for transactions that fail to load |  |
-| C9oAhLxDBm3ssWtJx1yBGzPY55r2rArHmN1pbQn6HogH | 0170  | v2.1.10 |  |  | Reserve minimal CUs for builtins |  |
+| PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | 0191  | v2.1.0 |  |  | Feature Gate: Charge fees for transactions that fail to load | jstarry |
+| C9oAhLxDBm3ssWtJx1yBGzPY55r2rArHmN1pbQn6HogH | 0170  | v2.1.10 |  |  | Reserve minimal CUs for builtins | tao-stones |
 | B7H2caeia4ZFcpE3QcgMqbiWiBtWrdBRBSJ1DY6Ktxbq | 0182  | v2.1.8 |  |  | Consume requested CUs for sBPF failures |  |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj |   | v2.0.0 |  |  | Validator applies cost tracker to blocks during replay |  |
 | sr11RdZWgbHTHxSroPALe6zgaT5A1K9LcE4nfsZS4gi | 0075  | v2.1.1 |  |  | Enable secp256r1 precompile |  |
