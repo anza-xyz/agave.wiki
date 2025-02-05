@@ -50,3 +50,4 @@ The version floor is the current minimum supported software version for a cluste
 | HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH | 0163  | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
 | 8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm | 0167  | v2.2.0 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
+| 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds | behzadnouri, ptaffet-jump |
