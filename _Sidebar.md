@@ -14,7 +14,7 @@
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
-  * [v2.1 Release Schedule](v2.1-Release-Schedule)
+  * [v2.2 Release Schedule](v2.2-Release-Schedule)
   * [Agave Transition](Agave-Transition)
 * **Migration**
   * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
