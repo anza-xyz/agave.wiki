@@ -24,14 +24,14 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
+| 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | 0159  | v2.1.0 | 755 |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | 0159  | v2.1.0 |  |  | Feature Gate: Relax Precompile Failure Constraint | jstarry |
-| 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj |   | v2.0.0 |  |  | Validator applies cost tracker to blocks during replay | tao-stones |
 | C97eKZygrkU4JxJsZdjgbUY7iQR7rKTr4NyDWo2E5pRm | 0128  | v2.0.7 |  |  | Feature Gate: Migrate Address Lookup Table to Core BPF | buffalojoec |
+| 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj |   | v2.0.0 |  |  | Validator applies cost tracker to blocks during replay | tao-stones |
 | FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z | 0133  | v2.1.6 |  |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod, seanyoung |
 | ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc |   | v2.0.0 |  |  | Vote only on full fec sets | AshwinSekar |
