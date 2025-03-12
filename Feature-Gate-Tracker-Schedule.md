@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw | 0183  | v2.1.0 | 746 | 824 | skip rent rewrites | jeffwashington |
 | CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU | 0084  | v2.1 | 746 | 825 | Disable rent fees collection | HaoranYi |
 | PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP | 0191  | v2.1.0 | 748 | 839 | Feature Gate: Charge fees for transactions that fail to load | apfitzge |
 | C9oAhLxDBm3ssWtJx1yBGzPY55r2rArHmN1pbQn6HogH | 0170  | v2.1.10 | 750 | 842 | Reserve minimal CUs for builtins | tao-stones |
