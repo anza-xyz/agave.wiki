@@ -13,15 +13,14 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| B7H2caeia4ZFcpE3QcgMqbiWiBtWrdBRBSJ1DY6Ktxbq | 0182  | v2.1.8 | 752 | 843 | Consume requested CUs for sBPF failures | jstarry |
 | 9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp | 0159  | v2.1.0 | 755 | 847 | Feature Gate: Relax Precompile Failure Constraint | jstarry |
 | C97eKZygrkU4JxJsZdjgbUY7iQR7rKTr4NyDWo2E5pRm | 0128  | v2.0.7 | 756 | 849 | Feature Gate: Migrate Address Lookup Table to Core BPF | buffalojoec |
 | 2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj |   | v2.0.0 | 759 | 852 | Validator applies cost tracker to blocks during replay | tao-stones |
+| FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z | 0133  | v2.1.6 | 760 | 853 | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 
 ### Pending Devnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z | 0133  | v2.1.6 | 760 |  | Feature Gate: Syscall `GetEpochStake` | buffalojoec |
 
 
 ### Pending Testnet Activation
