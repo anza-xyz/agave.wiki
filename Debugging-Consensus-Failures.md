@@ -86,7 +86,11 @@ Perform the following steps to confirm that the correct & incorrect behavior can
 Looking at the updated accounts for correct vs. incorrect version and noting any differences is a valuable step in debugging. With the differing account(s) known, the divergent behavior can typically be narrowed down to a single transaction.
 
 #### The Easy Way (>= v1.17)
-With [#32632](https://github.com/solana-labs/solana/pull/32632), a node creates a "debug" file at `LEDGER_DIR/bank_hash_details/` when it hits the aforementioned panic. The file contains details about every account that was updated in the slot. `solana-ledger-tool` can also be used to create this file by passing `--halt-at-slot FAIL_SLOT --write-bank-file` flags. The created file is pretty-printed json, so it is human readable and can be easily diffed.
+With [#32632](https://github.com/solana-labs/solana/pull/32632), a node creates a "debug" file at `LEDGER_DIR/bank_hash_details/` when it hits the aforementioned panic. The file contains details about every account that was updated in the slot. `solana-ledger-tool` can also be used to create this file by passing an extra flag:
+```
+$ solana-ledger-tool verify --ledger LEDGER_DIR --halt-at-slot FAIL_SLOT --write-bank-file
+```
+The created file is pretty-printed json, so it is human readable and can be easily diffed against another generated file.
 
 #### The Harder Way (< v1.17)
 Again, software modifications have minimized the manual steps, but these details retained for the sake of general understanding.
