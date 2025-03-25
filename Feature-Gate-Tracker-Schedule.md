@@ -27,7 +27,6 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
 | 5oMCU3JPaFLr8Zr4ct7yFA7jdk6Mw1RmB8K4u9ZbS42z | 0207  | v2.1.8 |  |  | Raise Block Limits to 50M CUs | apfitzge |
-| sr11RdZWgbHTHxSroPALe6zgaT5A1K9LcE4nfsZS4gi | 0075  | v2.2.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
 | LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.0 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
@@ -39,4 +38,5 @@ The version floor is the current minimum supported software version for a cluste
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
 | 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds | behzadnouri, ptaffet-jump |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 |  |  | Removes Accounts Delta Hash | brooksprumo |
+| sr11RdZWgbHTHxSroPALe6zgaT5A1K9LcE4nfsZS4gi | 0075  | v2.3.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod, seanyoung |
