@@ -38,5 +38,5 @@ The version floor is the current minimum supported software version for a cluste
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
 | 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds | behzadnouri, ptaffet-jump |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 |  |  | Removes Accounts Delta Hash | brooksprumo |
-| sr11RdZWgbHTHxSroPALe6zgaT5A1K9LcE4nfsZS4gi | 0075  | v2.3.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
+| srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.3.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod, seanyoung |
