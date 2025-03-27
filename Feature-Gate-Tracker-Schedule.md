@@ -20,12 +20,12 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
+| 5oMCU3JPaFLr8Zr4ct7yFA7jdk6Mw1RmB8K4u9ZbS42z | 0207  | v2.1.8 | 764 |  | Raise Block Limits to 50M CUs | apfitzge |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| 5oMCU3JPaFLr8Zr4ct7yFA7jdk6Mw1RmB8K4u9ZbS42z | 0207  | v2.1.8 |  |  | Raise Block Limits to 50M CUs | apfitzge |
 | LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.0 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
