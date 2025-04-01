@@ -37,5 +37,5 @@ The version floor is the current minimum supported software version for a cluste
 | 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds | behzadnouri, ptaffet-jump |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 |  |  | Removes Accounts Delta Hash | brooksprumo |
 | srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.3.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
-| GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod, seanyoung |
+| GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu |   |  |  |  | Raise Block Limits to 60M CU | bw-solana |
