@@ -24,7 +24,8 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.0 |  |  | Accounts Lt Hash | brooksprumo |
+| RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx | 0267  | v2.2.8 |  |  | Sets rent_epoch to a constant in the VM | brooksprumo |
+| LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | 2.2.6 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
 | F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP | 0173, 0174  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv2 programs | Lichtso |
@@ -38,4 +39,3 @@ The version floor is the current minimum supported software version for a cluste
 | srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.3.0 |  |  | Enable secp256r1 precompile | samkim-crypto |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  |  |  |  | Raise Block Limits to 60M CU | bw-solana |
-| RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx | 0267  | v2.2.8 |  |  | Sets rent_epoch to a constant in the VM | brooksprumo |
