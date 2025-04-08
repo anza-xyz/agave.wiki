@@ -25,12 +25,12 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
 | RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx | 0267  | v2.2.8 |  |  | Sets rent_epoch to a constant in the VM | brooksprumo |
-| LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | 2.2.6 |  |  | Accounts Lt Hash | brooksprumo |
+| LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.6 |  |  | Accounts Lt Hash | brooksprumo |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
 | F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP | 0173, 0174  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv2 programs | Lichtso |
 | C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw | 0178, 0179, 0189  | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv3 programs | Lichtso |
-| FfgtauHUWKeXTzjXkua9Px4tNGBFHKZ9WaigM5VbbzFx | 0162  | v2.2.0 |  |  | Feature Gate: Remove accounts executable flag checks | Lichtso |
+| FXs1zh47QbNnhXcnB6YiAQoJ4sGB91tKF3UFHLcKT7PM | 0162  | v2.2.0 |  |  | Feature Gate: Remove accounts executable flag checks | Lichtso |
 | HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH | 0163  | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
 | 8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm | 0167  | v2.2.0 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
