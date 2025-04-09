@@ -34,7 +34,7 @@ The version floor is the current minimum supported software version for a cluste
 | HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH | 0163  | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
 | 8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm | 0167  | v2.2.0 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
-| 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds |  |
+| 3A9WtMU4aHuryD3VN7SFKdfXto8HStLb1Jj6HjkgfnGL |   | v2.2.0 |  |  | drop unchained Merkle shreds | AshwinSekar |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 |  |  | Removes Accounts Delta Hash | brooksprumo |
 | GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  | Enable account data direct mapping | alessandrod |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  |  |  |  | Raise Block Limits to 60M CU | bw-solana |
