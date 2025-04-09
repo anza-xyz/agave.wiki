@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------|---------|--------|-------------|-------|
-| ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc |   | v2.0.0 | 763 | 856 | Vote only on full fec sets | AshwinSekar |
 | 5oMCU3JPaFLr8Zr4ct7yFA7jdk6Mw1RmB8K4u9ZbS42z | 0207  | v2.1.8 | 764 | 857 | Raise Block Limits to 50M CUs | apfitzge |
 
 ### Pending Devnet Activation
