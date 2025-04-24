@@ -36,5 +36,5 @@ The version floor is the current minimum supported software version for a cluste
 | EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 |  |  |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 |  | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | 5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8 |   | v2.2.8 |  |  |  |  | drop unchained Merkle shreds | AshwinSekar |
-| GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  |  |  | Enable account data direct mapping | alessandrod |
+| GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq |   | v2.1.6 |  |  |  |  | Enable account data direct mapping | Lichtso |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  | v2.2.7 |  |  |  |  | Raise Block Limits to 60M CU | bw-solana |
