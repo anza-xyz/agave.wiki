@@ -1325,6 +1325,60 @@
     {
       "Comms Required": null,
       "Devnet Epoch": null,
+      "Feature ID": "6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu",
+      "Min Agave Versions": [
+        "v2.2.7"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "Planned Testnet Order": 5100,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0256"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "Raise Block Limits to 60M CU"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk",
+      "Min Agave Versions": [
+        "v2.1.10"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "Planned Testnet Order": 5200,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0196-migrate-stake-to-core-bpf.md"
+      ],
+      "SIMDs": [
+        "0196"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Migrate Stake program to Core BPF"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
       "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
       "Min Agave Versions": [
         "v2.1.6"
@@ -1348,33 +1402,6 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Enable account data direct mapping"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
-      "Feature ID": "6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu",
-      "Min Agave Versions": [
-        "v2.2.7"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0256"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Raise Block Limits to 60M CU"
     }
   ],
   "No Status": [
@@ -1685,33 +1712,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Feature Gate: extends Turbine fanout experiment to wider fanout values"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Migrate Stake program to Core BPF"
     },
     {
       "Comms Required": null,
