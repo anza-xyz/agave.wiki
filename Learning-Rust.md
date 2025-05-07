@@ -7,6 +7,7 @@ Since the Solana codebase is in [Rust](https://www.rust-lang.org), it's importan
 - Coming from C++/C#/C/Java and want to learn Rust through building an application? [This one is for you](https://fasterthanli.me/articles/i-am-a-java-csharp-c-or-cplusplus-dev-time-to-do-some-rust).
 - [Rust Language Cheat Sheet](https://cheats.rs/)
 - [Rust Memory Container Cheat Sheet](https://github.com/usagi/rust-memory-container-cs)
+- [Learn Rust With Entirely Too Many Linked Lists](https://rust-unofficial.github.io/too-many-lists)
 - [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 - [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 - [Common Rust Lifetime Misconceptions](https://github.com/pretzelhammer/rust-blog/blob/master/posts/common-rust-lifetime-misconceptions.md/)
