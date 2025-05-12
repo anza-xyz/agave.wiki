@@ -17,7 +17,7 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.2.6 |  |  |  |  | Enable secp256r1 precompile | samkim-crypto |
+| srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.2.6 |  |  | 783 |  | Enable secp256r1 precompile | samkim-crypto |
 
 
 ### Pending Testnet Activation

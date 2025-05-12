@@ -967,7 +967,7 @@
         "0075"
       ],
       "Status": "2 - Ready for Devnet",
-      "Testnet Epoch": "",
+      "Testnet Epoch": 783,
       "Title": "Enable secp256r1 precompile"
     }
   ],
