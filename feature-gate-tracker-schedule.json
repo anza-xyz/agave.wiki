@@ -1743,6 +1743,31 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Relax intrabatch account locks"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": null,
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "ExtendProgramChecked loader-v3 instruction"
     }
   ]
 }
