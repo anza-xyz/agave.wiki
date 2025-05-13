@@ -1768,6 +1768,33 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "ExtendProgramChecked loader-v3 instruction"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": null,
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Loaded Transaction Data Size Specification"
     }
   ]
 }
