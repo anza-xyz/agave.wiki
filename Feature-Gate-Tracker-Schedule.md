@@ -13,17 +13,17 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
+| srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.2.6 |  |  | 783 | 881 | Enable secp256r1 precompile | samkim-crypto |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q | 0075  | v2.2.6 |  |  | 783 |  | Enable secp256r1 precompile | samkim-crypto |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx | 0267  | v2.2.8 |  | v2.2.8 |  |  | Sets rent_epoch to a constant in the VM | brooksprumo |
+| RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx | 0267  | v2.2.8 |  | v2.2.8 | 785 |  | Sets rent_epoch to a constant in the VM | brooksprumo |
 | LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.6 |  | v2.2.6 |  |  | Accounts Lt Hash | brooksprumo |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 |  |  |  |  | Removes Accounts Delta Hash | brooksprumo |
 | 2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC | 0175  | v2.2.6 |  |  |  |  | SIMD-0175: Disable partitioned rent collection | jstarry |
