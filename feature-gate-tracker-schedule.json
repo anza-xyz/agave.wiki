@@ -971,7 +971,7 @@
       "Title": "Enable secp256r1 precompile"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -995,10 +995,12 @@
       "SIMDs": [
         "0267"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
