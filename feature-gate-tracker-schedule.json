@@ -998,9 +998,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1024,10 +1022,12 @@
       "SIMDs": [
         "0215"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1039,7 +1039,7 @@
         ""
       ],
       "Min Jito Versions": [
-        ""
+        "v2.2.1"
       ],
       "Owners": [
         "brooksprumo"
@@ -1066,7 +1066,7 @@
         ""
       ],
       "Min Jito Versions": [
-        ""
+        "v2.2.6"
       ],
       "Owners": [
         "jstarry"
