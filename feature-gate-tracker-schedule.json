@@ -1025,9 +1025,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1051,10 +1049,12 @@
       "SIMDs": [
         "0223"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Removes Accounts Delta Hash"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
