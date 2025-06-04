@@ -969,9 +969,7 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 783,
       "Title": "Enable secp256r1 precompile"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -995,10 +993,12 @@
       "SIMDs": [
         "0267"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
