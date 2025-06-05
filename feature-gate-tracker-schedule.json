@@ -1381,33 +1381,6 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Migrate Stake program to Core BPF"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
-      "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
-      "Min Agave Versions": [
-        "v2.1.6"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Enable account data direct mapping"
     }
   ],
   "No Status": [
@@ -1668,6 +1641,33 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "replay: extend last fec set check for 32+ retransmitter signed shreds"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
+      "Min Agave Versions": [
+        "v2.1.6"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Enable account data direct mapping"
     },
     {
       "Comms Required": null,
