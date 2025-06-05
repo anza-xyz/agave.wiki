@@ -21,12 +21,12 @@ The version floor is the current minimum supported software version for a cluste
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.6 | v0.503.20214 | v2.2.6 | 789 |  | Accounts Lt Hash | brooksprumo |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 | v0.503.20214 | v2.2.1 |  |  | Removes Accounts Delta Hash | brooksprumo |
+| 2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC | 0175  | v2.2.6 | v0.503.20214 | v2.2.6 |  |  | SIMD-0175: Disable partitioned rent collection | jstarry |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC | 0175  | v2.2.6 | v0.503.20214 | v2.2.6 |  |  | SIMD-0175: Disable partitioned rent collection | jstarry |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
 | F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP | 0173, 0174  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv2 programs | Lichtso |
 | C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw | 0178, 0179, 0189  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv3 programs | Lichtso |

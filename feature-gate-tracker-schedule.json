@@ -1052,9 +1052,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Removes Accounts Delta Hash"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1078,10 +1076,12 @@
       "SIMDs": [
         "0175"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0175: Disable partitioned rent collection"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
