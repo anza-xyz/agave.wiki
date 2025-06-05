@@ -33,7 +33,6 @@ The version floor is the current minimum supported software version for a cluste
 | FXs1zh47QbNnhXcnB6YiAQoJ4sGB91tKF3UFHLcKT7PM | 0162  | v2.2.0 | v0.503.20214 |  |  |  | Feature Gate: Remove accounts executable flag checks | Lichtso |
 | HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH | 0163  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
 | 8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm | 0167  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
-| EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP | 0167  | v2.2.0 | v0.503.20214 |  |  |  | Feature Gate: Disable new loader-v3 deployments | Lichtso |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | 5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8 |   | v2.2.8 | no release yet |  |  |  | drop unchained Merkle shreds | AshwinSekar |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  | v2.2.7 | no release yet |  |  |  | Raise Block Limits to 60M CU | bw-solana |

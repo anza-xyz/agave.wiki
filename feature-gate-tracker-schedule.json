@@ -1250,33 +1250,6 @@
     {
       "Comms Required": null,
       "Devnet Epoch": null,
-      "Feature ID": "EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP",
-      "Min Agave Versions": [
-        "v2.2.0"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4900,
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0167"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Disable new loader-v3 deployments"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
       "Feature ID": "LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2",
       "Min Agave Versions": [
         "v2.2.0"
@@ -1436,6 +1409,33 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "enforce retransmitter signature verification"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
+      "Min Agave Versions": [
+        "v2.1.6"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": 6000,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Enable account data direct mapping"
     },
     {
       "Comms Required": null,
@@ -1645,33 +1645,6 @@
     {
       "Comms Required": null,
       "Devnet Epoch": null,
-      "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
-      "Min Agave Versions": [
-        "v2.1.6"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Enable account data direct mapping"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
         ""
@@ -1745,6 +1718,33 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Relax intrabatch account locks"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": "EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP",
+      "Min Agave Versions": [
+        "v2.2.0"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0167"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Disable new loader-v3 deployments"
     },
     {
       "Comms Required": null,
