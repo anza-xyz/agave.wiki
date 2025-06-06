@@ -996,15 +996,13 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
       "Feature ID": "LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq",
       "Min Agave Versions": [
-        "v2.2.6"
+        "v2.2.15"
       ],
       "Min FD Versions": [
         "v0.504.20215"
@@ -1022,10 +1020,12 @@
       "SIMDs": [
         "0215"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
