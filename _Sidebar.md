@@ -14,10 +14,9 @@
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
-  * [v2.2 Release Schedule](v2.2-Release-Schedule)
+  * [v2.3 Release Schedule](v2.3-Release-Schedule)
   * [Agave Transition](Agave-Transition)
 * **Migration**
   * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
 * **Restart Instructions**
   * [2025-01-14 Testnet Restart](2025-01-14-Testnet-Rollback-and-Restart)
-  
