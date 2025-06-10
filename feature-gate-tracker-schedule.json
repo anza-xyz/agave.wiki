@@ -1023,9 +1023,7 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1049,10 +1047,12 @@
       "SIMDs": [
         "0223"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": "",
       "Title": "Removes Accounts Delta Hash"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1079,9 +1079,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0175: Disable partitioned rent collection"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1105,10 +1103,12 @@
       "SIMDs": [
         "0166"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enables deployment and execution of SBPFv1 programs"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
