@@ -1114,7 +1114,7 @@
       "Devnet Epoch": null,
       "Feature ID": "FXs1zh47QbNnhXcnB6YiAQoJ4sGB91tKF3UFHLcKT7PM",
       "Min Agave Versions": [
-        "v2.2.0"
+        "v2.2.6"
       ],
       "Min FD Versions": [
         "v0.503.20214"
