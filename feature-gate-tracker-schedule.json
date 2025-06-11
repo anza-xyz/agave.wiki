@@ -967,9 +967,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 783,
       "Title": "Enable secp256r1 precompile"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": 892,
@@ -993,10 +991,12 @@
       "SIMDs": [
         "0267"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    },
+    }
+  ],
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Devnet Epoch": 893,
@@ -1822,6 +1822,31 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0242: Static Nonce Account Only"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": null,
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Export \"Description\" field to json"
     }
   ]
 }
