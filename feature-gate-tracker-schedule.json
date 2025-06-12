@@ -1050,12 +1050,10 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 794,
       "Title": "Removes Accounts Delta Hash"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 896,
       "Feature ID": "2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC",
       "Min Agave Versions": [
         "v2.2.6"
@@ -1076,10 +1074,12 @@
       "SIMDs": [
         "0175"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 795,
       "Title": "SIMD-0175: Disable partitioned rent collection"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1106,9 +1106,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 797,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv1 programs"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Devnet Epoch": null,
@@ -1132,10 +1130,12 @@
       "SIMDs": [
         "0162"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 798,
       "Title": "Feature Gate: Remove accounts executable flag checks"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Devnet Epoch": null,
