@@ -2,6 +2,7 @@
   "0 - Fully Activated": [
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -27,6 +28,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "8199Q2gMD2kwgfopK5qqVWuDbegLgpuFUFHCcUJQDN8b",
       "Min Agave Versions": [
@@ -52,6 +54,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 726,
       "Feature ID": "HooKD5NC9QNxk25QuzCssB8ecrEzGt6eXEPBUxWp1LaR",
       "Min Agave Versions": [
@@ -79,6 +82,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 730,
       "Feature ID": "6Uf8S75PVh91MYgPQSHnjRAPQq6an5BDv9vomrCwDqLe",
       "Min Agave Versions": [
@@ -104,6 +108,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 731,
       "Feature ID": "mrkPjRg79B2oK2ZLgd7S3AfEJaX9B6gAF3H9aEykRUS",
       "Min Agave Versions": [
@@ -129,6 +134,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 733,
       "Feature ID": "FNKCMBzYUdjhHyPdsKG2LSmdzH8TCHXn3ytj8RNBS4nG",
       "Min Agave Versions": [
@@ -154,6 +160,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 734,
       "Feature ID": "7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier",
       "Min Agave Versions": [
@@ -179,6 +186,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 735,
       "Feature ID": "tvcF6b1TRz353zKuhBjinZkKzjmihXmBAHJdjNYw1sQ",
       "Min Agave Versions": [
@@ -204,6 +212,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 737,
       "Feature ID": "decoMktMcnmiq6t3u7g5BfgcQu91nKZr6RvMYf9z1Jb",
       "Min Agave Versions": [
@@ -229,6 +238,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 790,
       "Feature ID": "PERzQrt5gBD1XEe2c9XdFWqwgHY3mr7cYWbm5V772V8",
       "Min Agave Versions": [
@@ -254,6 +264,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 791,
       "Feature ID": "ed9tNscbWLYBooxWA7FE2B5KHWs8A6sxfY8EzezEcoo",
       "Min Agave Versions": [
@@ -279,6 +290,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 793,
       "Feature ID": "FuS3FPfJDKSNot99ECLXtp3rueq36hMNStJkPJwWodLh",
       "Min Agave Versions": [
@@ -304,6 +316,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 794,
       "Feature ID": "wLckV1a64ngtcKPRGU4S4grVTestXjmNjxBjaKZrAcn",
       "Min Agave Versions": [
@@ -329,6 +342,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 797,
       "Feature ID": "GDH5TVdbTPUpRnXaRyQqiKUa7uZAbZ28Q2N9bhbKoMLm",
       "Min Agave Versions": [
@@ -356,6 +370,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 798,
       "Feature ID": "7bTK6Jis8Xpfrs8ZoUfiMDPazTcdPcTWheZFJTA5Z6X4",
       "Min Agave Versions": [
@@ -381,6 +396,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 800,
       "Feature ID": "EQUMpNFr7Nacb1sva56xn1aLfBxppEoSBH8RRVdkcD1x",
       "Min Agave Versions": [
@@ -407,6 +423,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 801,
       "Feature ID": "zkhiy5oLowR7HY4zogXjCjeMXyruLqBwSWH21qcFtnv",
       "Min Agave Versions": [
@@ -432,6 +449,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 802,
       "Feature ID": "BtVN7YjDzNE6Dk7kTT7YTDgMNUZTNgiSJgsdzAeTg2jF",
       "Min Agave Versions": [
@@ -457,6 +475,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
@@ -484,6 +503,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 805,
       "Feature ID": "3opE3EzAKnUftUDURkzMgwpNgimBAypW1mNDYH4x4Zg7",
       "Min Agave Versions": [
@@ -511,6 +531,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 820,
       "Feature ID": "8U4skmMVnF6k2kMvrWbQuRUT3qQSiTYpSjqmhmgfthZu",
       "Min Agave Versions": [
@@ -538,6 +559,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 806,
       "Feature ID": "CLCoTADvV64PSrnR6QXty6Fwrt9Xc6EdxSJE4wLRePjq",
       "Min Agave Versions": [
@@ -565,6 +587,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 813,
       "Feature ID": "tSynMCspg4xFiCj1v3TDb4c7crMR5tSBhLz4sF7rrNA",
       "Min Agave Versions": [
@@ -592,6 +615,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 816,
       "Feature ID": "4eohviozzEeivk1y9UbrnekbAFMDQyJz5JjA9Y6gyvky",
       "Min Agave Versions": [
@@ -619,6 +643,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 817,
       "Feature ID": "2Fr57nzzkLYXW695UdDxDeR5fhnZWSttZeZYemrnpGFV",
       "Min Agave Versions": [
@@ -646,6 +671,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 824,
       "Feature ID": "CGB2jM8pwZkeeiXQ66kBMyBR6Np61mggL7XUsmLjVcrw",
       "Min Agave Versions": [
@@ -673,6 +699,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 825,
       "Feature ID": "CJzY83ggJHqPGDq8VisV3U91jDJLuEaALZooBrXtnnLU",
       "Min Agave Versions": [
@@ -700,6 +727,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 839,
       "Feature ID": "PaymEPK2oqwT9TXAVfadjztH2H6KfLEB9Hhd5Q5frvP",
       "Min Agave Versions": [
@@ -727,6 +755,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 842,
       "Feature ID": "C9oAhLxDBm3ssWtJx1yBGzPY55r2rArHmN1pbQn6HogH",
       "Min Agave Versions": [
@@ -754,6 +783,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 843,
       "Feature ID": "B7H2caeia4ZFcpE3QcgMqbiWiBtWrdBRBSJ1DY6Ktxbq",
       "Min Agave Versions": [
@@ -781,6 +811,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 847,
       "Feature ID": "9ypxGLzkMxi89eDerRKXWDXe44UY2z4hBig4mDhNq5Dp",
       "Min Agave Versions": [
@@ -808,6 +839,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 849,
       "Feature ID": "C97eKZygrkU4JxJsZdjgbUY7iQR7rKTr4NyDWo2E5pRm",
       "Min Agave Versions": [
@@ -835,6 +867,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 852,
       "Feature ID": "2ry7ygxiYURULZCrypHhveanvP5tzZ4toRwVp89oCNSj",
       "Min Agave Versions": [
@@ -862,6 +895,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 853,
       "Feature ID": "FKe75t4LXxGaQnVHdUKM6DSFifVVraGZ8LyNo7oPwy1Z",
       "Min Agave Versions": [
@@ -889,6 +923,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 856,
       "Feature ID": "ffecLRhhakKSGhMuc6Fz2Lnfq4uT9q3iu9ZsNaPLxPc",
       "Min Agave Versions": [
@@ -916,6 +951,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 857,
       "Feature ID": "5oMCU3JPaFLr8Zr4ct7yFA7jdk6Mw1RmB8K4u9ZbS42z",
       "Min Agave Versions": [
@@ -943,6 +979,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 881,
       "Feature ID": "srremy31J5Y25FrAApwVb9kZcfXbusYMMsvTK9aWv5q",
       "Min Agave Versions": [
@@ -970,6 +1007,7 @@
     },
     {
       "Comms Required": null,
+      "Description": "Sets rent_epoch to a constant to prevent VM divergence and enable future account format changes.",
       "Devnet Epoch": 892,
       "Feature ID": "RENtePQcDLrAbxAsP3k8dwVcnNYQ466hi2uKvALjnXx",
       "Min Agave Versions": [
@@ -999,6 +1037,7 @@
   "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
+      "Description": "Adds a fast, scalable hash of all accounts per block using homomorphic lattice hashing.",
       "Devnet Epoch": 893,
       "Feature ID": "LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq",
       "Min Agave Versions": [
@@ -1026,6 +1065,7 @@
     },
     {
       "Comms Required": null,
+      "Description": "Removes redundant Accounts Delta Hash to improve validator performance and enable account scaling.",
       "Devnet Epoch": 895,
       "Feature ID": "LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz",
       "Min Agave Versions": [
@@ -1053,6 +1093,7 @@
     },
     {
       "Comms Required": null,
+      "Description": "Disables partitioned rent updates to improve block performance now that rent collection is obsolete.",
       "Devnet Epoch": 896,
       "Feature ID": "2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC",
       "Min Agave Versions": [
@@ -1082,6 +1123,7 @@
   "2 - Ready for Devnet": [
     {
       "Comms Required": null,
+      "Description": "Enables dynamic stack frames in SBF to reduce memory waste and support deeper recursion.",
       "Devnet Epoch": null,
       "Feature ID": "JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG",
       "Min Agave Versions": [
@@ -1109,6 +1151,7 @@
     },
     {
       "Comms Required": null,
+      "Description": "Removes is_executable flag checks to simplify program validation and enable loader-v4.",
       "Devnet Epoch": null,
       "Feature ID": "FXs1zh47QbNnhXcnB6YiAQoJ4sGB91tKF3UFHLcKT7PM",
       "Min Agave Versions": [
@@ -1138,6 +1181,7 @@
   "3 - Ready for Testnet": [
     {
       "Comms Required": null,
+      "Description": "Lifts CPI caller restriction to improve composability and reduce compute costs in nested calls.",
       "Devnet Epoch": null,
       "Feature ID": "HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH",
       "Min Agave Versions": [
@@ -1165,6 +1209,7 @@
     },
     {
       "Comms Required": null,
+      "Description": "A new upgradeable loader which only requires a single account per program.",
       "Devnet Epoch": null,
       "Feature ID": "8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm",
       "Min Agave Versions": [
@@ -1192,6 +1237,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP",
       "Min Agave Versions": [
@@ -1220,6 +1266,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2",
       "Min Agave Versions": [
@@ -1247,6 +1294,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8",
       "Min Agave Versions": [
@@ -1274,6 +1322,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu",
       "Min Agave Versions": [
@@ -1301,6 +1350,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk",
       "Min Agave Versions": [
@@ -1328,6 +1378,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw",
       "Min Agave Versions": [
@@ -1357,6 +1408,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz",
       "Min Agave Versions": [
@@ -1386,6 +1438,7 @@
   "No Status": [
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "turbRpTzBzDU6PJmWvRTbcJXXGxUs19CvQamUrRD9bN",
       "Min Agave Versions": [
@@ -1413,6 +1466,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "51VCKU5eV6mcTc9q9ArfWELU2CqDoi13hdAjr6fHMdtv",
       "Min Agave Versions": [
@@ -1439,6 +1493,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "GJVDwRkUPNdk9QaK4VsU4g1N41QNxhy1hevjf8kz45Mq",
       "Min Agave Versions": [
@@ -1466,6 +1521,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "chaie9S2zVfuxJKNRGkyTDokLwWxx6kD2ZLsqQHaDD8",
       "Min Agave Versions": [
@@ -1491,6 +1547,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "HTW2pSyErTj4BV6KBM9NZ9VBUJVxt7sacNWcf76wtzb3",
       "Min Agave Versions": [
@@ -1516,6 +1573,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "9LZdXeKGeBV6hRLdxS1rHbHoEUsKqesCC2ZAPTPKJAbK",
       "Min Agave Versions": [
@@ -1541,6 +1599,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "2KKG3C6RBnxQo9jVVrbzsoSh41TDXLK7gBc9gduyxSzW",
       "Min Agave Versions": [
@@ -1566,6 +1625,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "EBq48m8irRKuE7ZnMTLvLg2UuGSqhe8s8oMqnmja1fJw",
       "Min Agave Versions": [
@@ -1591,6 +1651,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ",
       "Min Agave Versions": [
@@ -1618,6 +1679,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP",
       "Min Agave Versions": [
@@ -1646,6 +1708,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "RfEcA95xnhuwooVAhUUksEJLZBF7xKCLuqrJoqk4Zph",
       "Min Agave Versions": [
@@ -1671,6 +1734,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
@@ -1696,6 +1760,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
@@ -1721,6 +1786,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "EbAhnReKK8Sf88CvAfAXbgKji8DV48rsp4q2sgHqgWef",
       "Min Agave Versions": [
@@ -1748,6 +1814,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "EmhbpdVtZ2hWRGFWBDjn2i3SJD8Z36z4mpMcZJEnebnP",
       "Min Agave Versions": [
@@ -1775,6 +1842,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
@@ -1802,6 +1870,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
@@ -1827,6 +1896,7 @@
     },
     {
       "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": null,
       "Min Agave Versions": [
