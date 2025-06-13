@@ -35,3 +35,4 @@ The version floor is the current minimum supported software version for a cluste
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  | v2.2.7 | no release yet |  |  |  | Raise Block Limits to 60M CU | bw-solana |
 | 6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk | 0196  | v2.1.10 | v0.503.20214 |  |  |  | Feature Gate: Migrate Stake program to Core BPF | 2501babe |
 | C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw | 0178, 0179, 0189  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Enables deployment and execution of SBPFv3 programs | Lichtso |
+| 2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz | 0164  | v2.2.16 |  |  |  |  | ExtendProgramChecked loader-v3 instruction | Lichtso |

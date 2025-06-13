@@ -1354,6 +1354,33 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enables deployment and execution of SBPFv3 programs"
+    },
+    {
+      "Comms Required": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz",
+      "Min Agave Versions": [
+        "v2.2.16"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": 4600,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0164"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "ExtendProgramChecked loader-v3 instruction"
     }
   ],
   "No Status": [
@@ -1745,31 +1772,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Feature Gate: Disable new loader-v3 deployments"
-    },
-    {
-      "Comms Required": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "ExtendProgramChecked loader-v3 instruction"
     },
     {
       "Comms Required": null,
