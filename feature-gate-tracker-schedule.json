@@ -1239,35 +1239,6 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP",
-      "Min Agave Versions": [
-        "v2.2.0"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        "v2.2.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4400,
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0173",
-        "0174"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2",
       "Min Agave Versions": [
         "v2.2.0"
@@ -1380,7 +1351,7 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw",
+      "Feature ID": "F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP",
       "Min Agave Versions": [
         "v2.2.0"
       ],
@@ -1393,46 +1364,17 @@
       "Owners": [
         "Lichtso"
       ],
-      "Planned Testnet Order": 4500,
+      "Planned Testnet Order": 4700,
       "SIMD Links": [
         ""
       ],
       "SIMDs": [
-        "0178",
-        "0179",
-        "0189"
+        "0173",
+        "0174"
       ],
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
-      "Title": "Feature Gate: Enables deployment and execution of SBPFv3 programs"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz",
-      "Min Agave Versions": [
-        "v2.2.16"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4600,
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0164"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "ExtendProgramChecked loader-v3 instruction"
+      "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
     }
   ],
   "No Status": [
@@ -1490,6 +1432,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "enforce retransmitter signature verification"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz",
+      "Min Agave Versions": [
+        "v2.2.16"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": 4600,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0164"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "ExtendProgramChecked loader-v3 instruction"
     },
     {
       "Comms Required": null,
@@ -1783,6 +1753,36 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Feature Gate: extends Turbine fanout experiment to wider fanout values"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw",
+      "Min Agave Versions": [
+        "v2.2.0"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        "v2.2.0"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0178",
+        "0179",
+        "0189"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Enables deployment and execution of SBPFv3 programs"
     },
     {
       "Comms Required": null,
