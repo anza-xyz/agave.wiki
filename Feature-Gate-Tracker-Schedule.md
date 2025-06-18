@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| LTHasHQX6661DaDD4S6A2TFi6QBuiwXKv66fB1obfHq | 0215  | v2.2.15 | v0.504.20215 | v2.2.15 | 789 | 893 | Accounts Lt Hash | brooksprumo |
 | LTdLt9Ycbyoipz5fLysCi1NnDnASsZfmJLJXts5ZxZz | 0223  | v2.2.1 | v0.504.20215 | v2.2.1 | 794 | 895 | Removes Accounts Delta Hash | brooksprumo |
 | 2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC | 0175  | v2.2.6 | v0.503.20214 | v2.2.6 | 795 | 896 | SIMD-0175: Disable partitioned rent collection | jstarry |
 

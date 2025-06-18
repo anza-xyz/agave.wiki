@@ -1032,9 +1032,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 785,
       "Title": "Sets rent_epoch to a constant in the VM"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Adds a fast, scalable hash of all accounts per block using homomorphic lattice hashing.",
@@ -1059,10 +1057,12 @@
       "SIMDs": [
         "0215"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    },
+    }
+  ],
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Removes redundant Accounts Delta Hash to improve validator performance and enable account scaling.",
@@ -1893,32 +1893,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0242: Static Nonce Account Only"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Export \"Description\" field to json"
     },
     {
       "Comms Required": null,
