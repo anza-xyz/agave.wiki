@@ -26,7 +26,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH | 0163  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Feature Gate: Lift CPI Caller Restriction | Lichtso |
 | 8Cb77yHjPWe9wuWUfXeh6iszFGCDGNCoFk3tprViYHNm | 0167  | v2.2.13 | v0.503.20214 | v2.2.13 |  |  | Feature Gate: Enable loader-v4 | Lichtso |
 | LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2 | 0220  | v2.2.0 | v0.503.20214 | v2.2.0 |  |  | Snapshots use Accounts Lt Hash | brooksprumo |
 | 5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8 |   | v2.2.8 | no release yet |  |  |  | drop unchained Merkle shreds | AshwinSekar |
