@@ -1209,7 +1209,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
       "Devnet Epoch": null,
       "Feature ID": "LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2",
       "Min Agave Versions": [
