@@ -1060,9 +1060,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 789,
       "Title": "Accounts Lt Hash"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Removes redundant Accounts Delta Hash to improve validator performance and enable account scaling.",
@@ -1087,10 +1085,12 @@
       "SIMDs": [
         "0223"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 794,
       "Title": "Removes Accounts Delta Hash"
-    },
+    }
+  ],
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Disables partitioned rent updates to improve block performance now that rent collection is obsolete.",
@@ -1118,9 +1118,7 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 795,
       "Title": "SIMD-0175: Disable partitioned rent collection"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": "Enables dynamic stack frames in SBF to reduce memory waste and support deeper recursion.",
@@ -1145,10 +1143,12 @@
       "SIMDs": [
         "0166"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 797,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv1 programs"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": "Removes is_executable flag checks to simplify program validation and enable loader-v4.",
@@ -1176,9 +1176,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 798,
       "Title": "Feature Gate: Remove accounts executable flag checks"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": "A new upgradeable loader which only requires a single account per program.",
@@ -1203,10 +1201,12 @@
       "SIMDs": [
         "0167"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enable loader-v4"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
