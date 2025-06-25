@@ -1088,9 +1088,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 794,
       "Title": "Removes Accounts Delta Hash"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Disables partitioned rent updates to improve block performance now that rent collection is obsolete.",
@@ -1115,10 +1113,12 @@
       "SIMDs": [
         "0175"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 795,
       "Title": "SIMD-0175: Disable partitioned rent collection"
-    },
+    }
+  ],
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Enables dynamic stack frames in SBF to reduce memory waste and support deeper recursion.",

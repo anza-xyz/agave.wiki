@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 2B2SBNbUcr438LtGXNcJNBP2GBSxjx81F945SdSkUSfC | 0175  | v2.2.6 | v0.503.20214 | v2.2.6 | 795 | 896 | SIMD-0175: Disable partitioned rent collection | jstarry |
 | JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 | v0.503.20214 | v2.2.0 | 797 |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
 
 ### Pending Devnet Activation
