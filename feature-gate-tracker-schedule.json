@@ -1146,9 +1146,7 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 797,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv1 programs"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": "Removes is_executable flag checks to simplify program validation and enable loader-v4.",
@@ -1173,10 +1171,12 @@
       "SIMDs": [
         "0162"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 798,
       "Title": "Feature Gate: Remove accounts executable flag checks"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": "A new upgradeable loader which only requires a single account per program.",
@@ -1204,9 +1204,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enable loader-v4"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
@@ -1231,10 +1229,12 @@
       "SIMDs": [
         "0220"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Snapshots use Accounts Lt Hash"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
