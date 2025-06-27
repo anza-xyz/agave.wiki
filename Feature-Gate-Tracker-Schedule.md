@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG | 0166  | v2.2.0 | v0.503.20214 | v2.2.0 | 797 |  | Feature Gate: Enables deployment and execution of SBPFv1 programs | Lichtso |
 | FXs1zh47QbNnhXcnB6YiAQoJ4sGB91tKF3UFHLcKT7PM | 0162  | v2.2.6 | v0.503.20214 |  | 798 |  | Feature Gate: Remove accounts executable flag checks | Lichtso |
 
 ### Pending Devnet Activation
