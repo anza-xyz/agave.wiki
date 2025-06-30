@@ -1900,7 +1900,7 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": null,
+      "Feature ID": "7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm",
       "Min Agave Versions": [
         ""
       ],
@@ -1913,10 +1913,10 @@
       "Owners": [],
       "Planned Testnet Order": "",
       "SIMD Links": [
-        ""
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0242-static-nonce-account.md"
       ],
       "SIMDs": [
-        ""
+        "0242"
       ],
       "Status": null,
       "Testnet Epoch": "",
