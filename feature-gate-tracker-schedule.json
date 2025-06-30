@@ -1232,9 +1232,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 804,
       "Title": "Snapshots use Accounts Lt Hash"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1259,10 +1257,12 @@
       "SIMDs": [
         ""
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 805,
       "Title": "drop unchained Merkle shreds"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
