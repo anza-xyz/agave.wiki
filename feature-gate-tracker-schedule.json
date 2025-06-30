@@ -1347,6 +1347,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "5JsG4NWH8Jbrqdd8uL6BNwnyZK3dQSoieRXG5vmofj9y",
+      "Min Agave Versions": [
+        "v2.3.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "jstarry"
+      ],
+      "Planned Testnet Order": 4710,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0180-vote-account-leader-schedule.md"
+      ],
+      "SIMDs": [
+        "0180"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0180: Use Vote Account Address To Key Leader Schedule"
     }
   ],
   "No Status": [
@@ -1973,32 +2001,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0312: CreateAccountPrefunded"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0180: Use Vote Account Address To Key Leader Schedule"
     }
   ]
 }
