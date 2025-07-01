@@ -1252,10 +1252,10 @@
       ],
       "Planned Testnet Order": 4420,
       "SIMD Links": [
-        ""
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0313-drop-unchained-merkle-shreds.md"
       ],
       "SIMDs": [
-        ""
+        "0313"
       ],
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 805,
