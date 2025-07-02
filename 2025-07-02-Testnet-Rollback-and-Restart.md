@@ -38,7 +38,6 @@ This command creates a snapshot but removes 4 activated feature gate account.
 
 The output should include this at (or near) the end:
 ```
-TODO
     Successfully created snapshot for slot 343175553, hash 4oMrSXsLTiCc1X7S27kxSfGVraTCZoZ7YTy2skEB9bPk, base slot: <BASE_SLOT>>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-343175553-<SNAPSHOT_HASH>.tar.zst
     Capitalization change: -3814080 lamports
     Shred version: 9065
