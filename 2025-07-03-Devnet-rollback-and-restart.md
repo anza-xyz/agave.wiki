@@ -5,8 +5,8 @@ This devnet restart is NOT urgent. Follow these instructions when you have time,
 |Attribute|Value|
 |---------|-----|
 |Validator version|Agave: v2.3.2 |
-|Snapshot slot|TBD|
-|Restart slot|TBD|
+|Snapshot slot|391843993|
+|Restart slot|391843994|
 |Shred version|TBD|
 |Expected bank hash|TBD|
 
