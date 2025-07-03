@@ -20,7 +20,7 @@ This is necessary in order to create the correct snapshot in step 3.
 Agave:  `agave-install init v2.3.2`
 
 ## Step 3. Create snapshot
-This command creates a snapshot but removes 4 activated feature gate account.
+This command creates a snapshot but removes 2 activated feature gate account.
 
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
     --incremental \
@@ -35,22 +35,22 @@ This command creates a snapshot but removes 4 activated feature gate account.
 
 The output should include this at (or near) the end:
 ```
-    Successfully created snapshot for slot <RESTART_SLOT>, hash <BANK_HASH>, base slot: <BASE_SLOT>>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-<RESTART_SLOT>-<SNAPSHOT_HASH>.tar.zst
-    Capitalization change: -3814080 lamports
-    Shred version: <SHRED_VERSION>
+    Successfully created snapshot for slot 391843994, hash TvMCp3TJJTQmpYyXh5E36wLkH9DqpmKZqXy882S8PnK, base slot: <BASE_SLOT>>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-391843994-<SNAPSHOT_HASH>.tar.zst
+    Capitalization change: -1907040 lamports
+    Shred version: 29062
 ```
 
 The capitalization change is expected because we deactivated a feature gate.
 
 Note that each operator's snapshot file name may contain different base slot number and hash, but
-* the bank hash should be <BANK_HASH>
-* the second slot number should be <RESTART_SLOT>
-* the shred version should be <SHRED_VERSION>
+* the bank hash should be TvMCp3TJJTQmpYyXh5E36wLkH9DqpmKZqXy882S8PnK
+* the second slot number should be 391843994
+* the shred version should be 29062
 
 Once you have created a snapshot move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
 
     snapshot-<BASE_SLOT>-<BASE_SNAPSHOT_HASH>.tar.zst
-    incremental-snapshot-<BASE_SLOT>-<RESTART_SLOT>-<SNAPSHOT_HASH>.tar.zst
+    incremental-snapshot-<BASE_SLOT>-391843994-<SNAPSHOT_HASH>.tar.zst
 
 If you fail to create a snapshot see the appendix for possible fixes.
 
@@ -58,12 +58,12 @@ If you fail to create a snapshot see the appendix for possible fixes.
 ### Agave
 Add these arguments to your validator startup script:
 
-    --wait-for-supermajority <RESTART_SLOT> \
-    --expected-shred-version <SHRED_VERSION> \
-    --expected-bank-hash <BANK_HASH> \
+    --wait-for-supermajority 391843994 \
+    --expected-shred-version 29062 \
+    --expected-bank-hash TvMCp3TJJTQmpYyXh5E36wLkH9DqpmKZqXy882S8PnK \
 
 
-As it starts, the validator will load the snapshot for slot `<RESTART_SLOT>` and wait for 80% of the stake to come online before producing/validating new blocks.
+As it starts, the validator will load the snapshot for slot `391843994` and wait for 80% of the stake to come online before producing/validating new blocks.
 
 To confirm your restarted validator is correctly waiting for 80% stake, look for this periodic log message to confirm it is waiting:
 
@@ -73,7 +73,7 @@ And if you have RPC enabled, ask it for the current slot:
 
     solana --url http://127.0.0.1:8899 slot
 
-Any number other than `<RESTART_SLOT>` means you did not complete the steps correctly.
+Any number other than `391843994` means you did not complete the steps correctly.
 
 Once started you should see log entries for “active stake” visible in gossip and “waiting for 80% of stake” to be visible. You can track these to see how the stake progresses.
 
@@ -98,10 +98,10 @@ If you couldn’t produce your snapshot locally follow these appendix steps
 
 ### Step 1: Download a snapshot from a known validator
 
-If you are unable to generate a snapshot locally for slot `<RESTART_SLOT>` you will need to download one from a known validator. Add these lines to your startup script.
+If you are unable to generate a snapshot locally for slot `391843994` you will need to download one from a known validator. Add these lines to your startup script.
 
     --known-validator dv1ZAGvdsz5hHLwWXsVnM94hWf1pjbKVau1QVkaMJ92 \
-    --expected-shred-version <SHRED_VERSION> \
+    --expected-shred-version 29062 \
 
 Remove the flag `--no-snapshot-fetch` in your startup script if it is present.
 
