@@ -73,7 +73,7 @@ And if you have RPC enabled, ask it for the current slot:
 
     solana --url http://127.0.0.1:8899 slot
 
-Any number other than `343175553` means you did not complete the steps correctly.
+Any number other than `<RESTART_SLOT>` means you did not complete the steps correctly.
 
 Once started you should see log entries for “active stake” visible in gossip and “waiting for 80% of stake” to be visible. You can track these to see how the stake progresses.
 
