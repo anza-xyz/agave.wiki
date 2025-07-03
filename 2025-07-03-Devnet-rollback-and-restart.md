@@ -67,7 +67,7 @@ As it starts, the validator will load the snapshot for slot `391843994` and wait
 
 To confirm your restarted validator is correctly waiting for 80% stake, look for this periodic log message to confirm it is waiting:
 
-    INFO  solana_core::validator] Waiting for 80% of activated stake at slot 343175553 to be in gossip...
+    INFO  solana_core::validator] Waiting for 80% of activated stake at slot 391843994 to be in gossip...
 
 And if you have RPC enabled, ask it for the current slot:
 
@@ -88,9 +88,9 @@ If you get an error like this:
 
 Or this:
 
-    Unable to process blockstore from starting slot <slot> to 343175552; the ending slot is less than the starting slot. The starting slot will be the latest snapshot slot, or genesis if the --no-snapshot flag is specified or if no snapshots are found.
+    Unable to process blockstore from starting slot <slot> to 391843993; the ending slot is less than the starting slot. The starting slot will be the latest snapshot slot, or genesis if the --no-snapshot flag is specified or if no snapshots are found.
 
-Your snapshots directory contains a snapshot that is for a slot `>343175552`. If you also have a snapshot for slot `<=<SNAPSHOT_SLOT>` then move snapshots for slots `><SNAPSHOT_SLOT>` to a backup directory and run the `agave-ledger-tool` command again. If you do not have a snapshot for slot `<=<SNAPSHOT_SLOT>` then you will need to download a snapshot
+Your snapshots directory contains a snapshot that is for a slot `>391843993`. If you also have a snapshot for slot `<=391843993` then move snapshots for slots `>391843993` to a backup directory and run the `agave-ledger-tool` command again. If you do not have a snapshot for slot `<=391843993` then you will need to download a snapshot
 
 If you successfully created a snapshot, resume the instructions above starting at Step 4. If you are unable to create a snapshot, follow the instructions below on downloading a snapshot.
 
