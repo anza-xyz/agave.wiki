@@ -7,8 +7,8 @@ This devnet restart is NOT urgent. Follow these instructions when you have time,
 |Validator version|Agave: v2.3.2 |
 |Snapshot slot|391843993|
 |Restart slot|391843994|
-|Shred version|TBD|
-|Expected bank hash|TBD|
+|Shred version|29062|
+|Expected bank hash|TvMCp3TJJTQmpYyXh5E36wLkH9DqpmKZqXy882S8PnK|
 
 
 ## Step 1. Stop validator process
