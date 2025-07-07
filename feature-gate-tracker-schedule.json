@@ -1144,9 +1144,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 797,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv1 programs"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Removes is_executable flag checks to simplify program validation and enable loader-v4.",
@@ -1171,40 +1169,12 @@
       "SIMDs": [
         "0162"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 798,
       "Title": "Feature Gate: Remove accounts executable flag checks"
-    },
-    {
-      "Comms Required": null,
-      "Description": "A new upgradeable loader which only requires a single account per program.",
-      "Devnet Epoch": 904,
-      "Feature ID": "2aQJYqER2aKyb3cZw22v4SL2xMX7vwXBRWfvS4pTrtED",
-      "Min Agave Versions": [
-        "v2.2.13"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        "v2.2.13"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4330,
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0167"
-      ],
-      "Status": "1 - Ready for Mainnet-beta",
-      "Testnet Epoch": 803,
-      "Title": "Feature Gate: Enable loader-v4"
     }
   ],
-  "2 - Ready for Devnet": [
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
@@ -1229,8 +1199,8 @@
       "SIMDs": [
         "0220"
       ],
-      "Status": "2 - Ready for Devnet",
-      "Testnet Epoch": 804,
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
       "Title": "Snapshots use Accounts Lt Hash"
     },
     {
@@ -1257,12 +1227,10 @@
       "SIMDs": [
         "0313"
       ],
-      "Status": "2 - Ready for Devnet",
-      "Testnet Epoch": 805,
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
       "Title": "drop unchained Merkle shreds"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1406,6 +1374,34 @@
     }
   ],
   "No Status": [
+    {
+      "Comms Required": null,
+      "Description": "A new upgradeable loader which only requires a single account per program.",
+      "Devnet Epoch": 904,
+      "Feature ID": "2aQJYqER2aKyb3cZw22v4SL2xMX7vwXBRWfvS4pTrtED",
+      "Min Agave Versions": [
+        "v2.2.13"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        "v2.2.13"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": 4330,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0167"
+      ],
+      "Status": null,
+      "Testnet Epoch": 803,
+      "Title": "Feature Gate: Enable loader-v4"
+    },
     {
       "Comms Required": null,
       "Description": null,
