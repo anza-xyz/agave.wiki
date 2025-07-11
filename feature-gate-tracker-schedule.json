@@ -1174,7 +1174,7 @@
       "Title": "Feature Gate: Remove accounts executable flag checks"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
@@ -1199,7 +1199,7 @@
       "SIMDs": [
         "0220"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": "",
       "Title": "Snapshots use Accounts Lt Hash"
     }
