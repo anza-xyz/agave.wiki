@@ -1178,7 +1178,7 @@
     {
       "Comms Required": null,
       "Description": "Replaces merkle-based snapshot hashing with Accounts Lattice Hash.",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 911,
       "Feature ID": "LTsNAP8h1voEVVToMNBNqoiNQex4aqfUrbFhRH3mSQ2",
       "Min Agave Versions": [
         "v2.2.0"
@@ -1200,11 +1200,11 @@
         "0220"
       ],
       "Status": "1 - Ready for Mainnet-beta",
-      "Testnet Epoch": "",
+      "Testnet Epoch": 810,
       "Title": "Snapshots use Accounts Lt Hash"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1229,10 +1229,12 @@
       "SIMDs": [
         "0313"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 811,
       "Title": "drop unchained Merkle shreds"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
