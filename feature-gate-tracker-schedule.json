@@ -1232,9 +1232,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 811,
       "Title": "drop unchained Merkle shreds"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1259,10 +1257,12 @@
       "SIMDs": [
         "0256"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Raise Block Limits to 60M CU"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
