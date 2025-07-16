@@ -19,7 +19,7 @@ The version floor is the current minimum supported software version for a cluste
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | 5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8 | 0313  | v2.2.8 | v0.603.20216 |  | 811 |  | drop unchained Merkle shreds | AshwinSekar |
 | 6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu | 0256  | v2.2.7 | v0.501.20212 |  | 812 |  | Raise Block Limits to 60M CU | bw-solana |
-| 6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk | 0196  | v2.1.10 | v0.503.20214 |  |  |  | Feature Gate: Migrate Stake program to Core BPF | 2501babe |
+| 6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk | 0196  | v2.1.10 | v0.503.20214 |  | 813 |  | Feature Gate: Migrate Stake program to Core BPF | 2501babe |
 
 
 ### Pending Testnet Activation
