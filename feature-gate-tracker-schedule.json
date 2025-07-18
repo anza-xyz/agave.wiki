@@ -1288,9 +1288,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Migrate Stake program to Core BPF"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1317,10 +1315,12 @@
         "0173",
         "0174"
       ],
-      "Status": "3 - Ready for Testnet",
+      "Status": "2 - Ready for Devnet",
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
