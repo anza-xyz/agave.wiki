@@ -27,3 +27,4 @@ The version floor is the current minimum supported software version for a cluste
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | bn2puAyxUx6JUabAxYdKdJ5QHbNNmKw8dCGuGCyRrFN | 0222  | v2.2.0 | v0.503.20214 |  |  |  | Fix alt_bn128_multiplication input length | samkim-crypto |
 | 5JsG4NWH8Jbrqdd8uL6BNwnyZK3dQSoieRXG5vmofj9y | 0180  | v2.3.0 | no fd release yet |  |  |  | SIMD-0180: Use Vote Account Address To Key Leader Schedule | jstarry |
+| sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ | 0204  | v2.3.0 |  |  |  |  | SIMD-0204: Enable slashable event verification | AshwinSekar |
