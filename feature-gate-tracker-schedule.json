@@ -1200,9 +1200,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 810,
       "Title": "Snapshots use Accounts Lt Hash"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1227,12 +1225,12 @@
       "SIMDs": [
         "0313"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 811,
       "Title": "drop unchained Merkle shreds"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1257,10 +1255,12 @@
       "SIMDs": [
         "0256"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": "",
       "Title": "Raise Block Limits to 60M CU"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
