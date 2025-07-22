@@ -1120,7 +1120,7 @@
     {
       "Comms Required": null,
       "Description": "Enables dynamic stack frames in SBF to reduce memory waste and support deeper recursion.",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 902,
       "Feature ID": "JE86WkYvTrzW8HgNmrHY7dFYpCmSptUpKupbo2AdQ9cG",
       "Min Agave Versions": [
         "v2.2.0"
@@ -1204,7 +1204,7 @@
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 914,
       "Feature ID": "5KLGJSASDVxKPjLCDWNtnABLpZjsQSrYZ8HKwcEdAMC8",
       "Min Agave Versions": [
         "v2.2.8"
@@ -1286,7 +1286,7 @@
         "0196"
       ],
       "Status": "2 - Ready for Devnet",
-      "Testnet Epoch": "",
+      "Testnet Epoch": 813,
       "Title": "Feature Gate: Migrate Stake program to Core BPF"
     },
     {
@@ -1316,7 +1316,7 @@
         "0174"
       ],
       "Status": "2 - Ready for Devnet",
-      "Testnet Epoch": "",
+      "Testnet Epoch": 814,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
     }
   ],
