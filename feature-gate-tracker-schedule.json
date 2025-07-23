@@ -1228,13 +1228,11 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 811,
       "Title": "drop unchained Merkle shreds"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Raises block CU limit to 60M for increased throughput and more transaction capacity per block",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 915,
       "Feature ID": "6oMCUgfY6BzZ6jwB681J6ju5Bh6CjVXbd7NeWYqiXBSu",
       "Min Agave Versions": [
         "v2.2.7"
@@ -1255,16 +1253,16 @@
       "SIMDs": [
         "0256"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
-      "Testnet Epoch": "",
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 812,
       "Title": "Raise Block Limits to 60M CU"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Migrates Stake program to Core BPF for simpler maintenance and cross-client compatibility",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 917,
       "Feature ID": "6M4oQ6eXneVhtLoiAr4yRYQY43eVLjrKbiDZDJc892yk",
       "Min Agave Versions": [
         "v2.1.10"
@@ -1285,10 +1283,12 @@
       "SIMDs": [
         "0196"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 813,
       "Title": "Feature Gate: Migrate Stake program to Core BPF"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": "Streamlines SBPF instruction encoding to simplify verification and unlock future VM improvements",
@@ -1318,9 +1318,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 814,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1345,10 +1343,12 @@
       "SIMDs": [
         "0222"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 816,
       "Title": "Fix alt_bn128_multiplication input length"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
