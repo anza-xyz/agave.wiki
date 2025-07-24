@@ -2101,7 +2101,9 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [],
+      "Owners": [
+        "bw-solana"
+      ],
       "Planned Testnet Order": "",
       "SIMD Links": [
         ""
