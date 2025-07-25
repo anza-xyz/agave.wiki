@@ -1256,9 +1256,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 812,
       "Title": "Raise Block Limits to 60M CU"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Migrates Stake program to Core BPF for simpler maintenance and cross-client compatibility",
@@ -1283,16 +1281,16 @@
       "SIMDs": [
         "0196"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 813,
       "Title": "Feature Gate: Migrate Stake program to Core BPF"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": "Streamlines SBPF instruction encoding to simplify verification and unlock future VM improvements",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 918,
       "Feature ID": "F6UVKh1ujTEFK3en2SyAL3cdVnqko1FVEXWhmdLRu6WP",
       "Min Agave Versions": [
         "v2.2.0"
@@ -1315,10 +1313,12 @@
         "0173",
         "0174"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 814,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
