@@ -1366,7 +1366,7 @@
       "Owners": [
         "jstarry"
       ],
-      "Planned Testnet Order": 4710,
+      "Planned Testnet Order": "",
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0180-vote-account-leader-schedule.md"
       ],
