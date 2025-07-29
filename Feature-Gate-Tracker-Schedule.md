@@ -26,3 +26,4 @@ The version floor is the current minimum supported software version for a cluste
 | 5JsG4NWH8Jbrqdd8uL6BNwnyZK3dQSoieRXG5vmofj9y | 0180  | v2.3.0 | no fd release yet |  |  |  | SIMD-0180: Use Vote Account Address To Key Leader Schedule | jstarry |
 | sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ | 0204  | v2.3.0 |  |  |  |  | SIMD-0204: Enable slashable event verification | AshwinSekar |
 | P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 |  |  |  |  | Raise Block Limits to 100M CU | bw-solana |
+|  |   |  |  |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
