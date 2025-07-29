@@ -1435,9 +1435,9 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": null,
+      "Feature ID": "htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8",
       "Min Agave Versions": [
-        ""
+        "v3.0.0"
       ],
       "Min FD Versions": [
         ""
@@ -1450,10 +1450,10 @@
       ],
       "Planned Testnet Order": "",
       "SIMD Links": [
-        ""
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0306-raise-account-cu-limits.md"
       ],
       "SIMDs": [
-        ""
+        "0306"
       ],
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
