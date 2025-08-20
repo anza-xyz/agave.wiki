@@ -1314,9 +1314,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 814,
       "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1341,12 +1339,12 @@
       "SIMDs": [
         "0222"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 816,
       "Title": "Fix alt_bn128_multiplication input length"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1371,10 +1369,12 @@
       "SIMDs": [
         "0180"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 829,
       "Title": "SIMD-0180: Use Vote Account Address To Key Leader Schedule"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
