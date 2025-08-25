@@ -1347,7 +1347,7 @@
   "2 - Ready for Devnet": [
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Keys leader schedule to vote accounts, clarifying stake attribution for rewards and slashing",
       "Devnet Epoch": null,
       "Feature ID": "5JsG4NWH8Jbrqdd8uL6BNwnyZK3dQSoieRXG5vmofj9y",
       "Min Agave Versions": [
@@ -1377,7 +1377,7 @@
   "3 - Ready for Testnet": [
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Introduces on-chain program to verify and log slashable infractions, enabling future slashing",
       "Devnet Epoch": null,
       "Feature ID": "sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ",
       "Min Agave Versions": [
@@ -1405,7 +1405,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
       "Devnet Epoch": null,
       "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
       "Min Agave Versions": [
@@ -1433,7 +1433,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Raises per-account CU limit to 40% of block CU limit, enabling more activity on hot accounts",
       "Devnet Epoch": null,
       "Feature ID": "htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8",
       "Min Agave Versions": [
