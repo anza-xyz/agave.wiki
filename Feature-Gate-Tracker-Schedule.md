@@ -24,5 +24,5 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ | 0204  | v2.3.0 |  |  |  |  | SIMD-0204: Enable slashable event verification | AshwinSekar |
-| P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 |  |  |  |  | Raise Block Limits to 100M CU | bw-solana |
-| htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 |  |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
+| P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | No release yet |  |  |  | Raise Block Limits to 100M CU | bw-solana |
+| htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 | No release yet |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
