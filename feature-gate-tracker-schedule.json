@@ -1375,34 +1375,6 @@
   "3 - Ready for Testnet": [
     {
       "Comms Required": null,
-      "Description": "Introduces on-chain program to verify and log slashable infractions, enabling future slashing",
-      "Devnet Epoch": null,
-      "Feature ID": "sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ",
-      "Min Agave Versions": [
-        "v2.3.0"
-      ],
-      "Min FD Versions": [
-        " 0.70320300"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0204-slashable-event-verification.md"
-      ],
-      "SIMDs": [
-        "0204"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0204: Enable slashable event verification"
-    },
-    {
-      "Comms Required": null,
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
       "Devnet Epoch": null,
       "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
@@ -2110,6 +2082,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0312: CreateAccountPrefunded"
+    },
+    {
+      "Comms Required": null,
+      "Description": "Introduces on-chain program to verify and log slashable infractions, enabling future slashing",
+      "Devnet Epoch": null,
+      "Feature ID": "sProgVaNWkYdP2eTRAy1CPrgb3b9p8yXCASrPEqo6VJ",
+      "Min Agave Versions": [
+        "v2.3.0"
+      ],
+      "Min FD Versions": [
+        " 0.70320300"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0204-slashable-event-verification.md"
+      ],
+      "SIMDs": [
+        "0204"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "SIMD-0204: Enable slashable event verification"
     }
   ]
 }
