@@ -22,5 +22,5 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | No release yet |  |  |  | Raise Block Limits to 100M CU | bw-solana |
-| htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 | No release yet |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
+| P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | v0.709.30000 |  |  |  | Raise Block Limits to 100M CU | bw-solana |
+| htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 | v0.709.30000 |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
