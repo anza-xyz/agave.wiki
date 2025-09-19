@@ -1815,58 +1815,6 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Disable Rent Fees Collection"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: extends Turbine fanout experiment to wider fanout values"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "C8XZNs1bfzaiT3YDeXZJ7G5swQWQv7tVzDnCxtHvnSpw",
       "Min Agave Versions": [
         "v2.2.0"
