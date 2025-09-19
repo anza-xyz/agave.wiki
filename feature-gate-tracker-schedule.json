@@ -1600,34 +1600,6 @@
     },
     {
       "Comms Required": null,
-      "Description": "Lifts CPI caller restriction to improve composability and reduce compute costs in nested calls.",
-      "Devnet Epoch": null,
-      "Feature ID": "HcW8ZjBezYYgvcbxNJwqv1t484Y2556qJsfNDWvJGZRH",
-      "Min Agave Versions": [
-        "v2.2.0"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        "v2.2.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4320,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0163-lift-cpi-caller-restriction.md"
-      ],
-      "SIMDs": [
-        "0163"
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Lift CPI Caller Restriction"
-    },
-    {
-      "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "2oMRZEDWT2tqtYMofhmmfQ8SsjqUFzT6sYXppQDavxwz",
@@ -1811,35 +1783,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "enable big modular exponentiation"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "5TuppMutoyzhUSfuYdhgzD47F92GL1g89KpCZQKqedxP",
-      "Min Agave Versions": [
-        "v2.3.4",
-        "v3.4.5"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "willhickey"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0049"
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "sol_remaining_compute_units syscall"
     },
     {
       "Comms Required": null,
