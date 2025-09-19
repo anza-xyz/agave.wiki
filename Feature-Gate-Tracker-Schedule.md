@@ -24,3 +24,4 @@ The version floor is the current minimum supported software version for a cluste
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | v0.709.30000 |  |  |  | Raise Block Limits to 100M CU | bw-solana |
 | htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 | v0.709.30000 |  |  |  | Increase Account Limit to 40% of Block CU | bw-solana |
+| turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ |   | v2.2.8 |  |  |  |  | disable turbine fanout experiment | bw-solana |

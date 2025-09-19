@@ -1390,7 +1390,7 @@
       "Owners": [
         "bw-solana"
       ],
-      "Planned Testnet Order": "",
+      "Planned Testnet Order": 4800,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0286-raise-block-limits-to-100M.md"
       ],
@@ -1418,7 +1418,7 @@
       "Owners": [
         "bw-solana"
       ],
-      "Planned Testnet Order": "",
+      "Planned Testnet Order": 4900,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0306-raise-account-cu-limits.md"
       ],
@@ -1428,6 +1428,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Increase Account Limit to 40% of Block CU"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ",
+      "Min Agave Versions": [
+        "v2.2.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "Planned Testnet Order": 5000,
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "disable turbine fanout experiment"
     }
   ],
   "No Status": [
@@ -1699,34 +1727,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "enable big modular exponentiation"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ",
-      "Min Agave Versions": [
-        "v2.2.8"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "experiments different turbine fanouts for propagating shreds"
     },
     {
       "Comms Required": null,
