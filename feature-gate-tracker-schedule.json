@@ -1375,34 +1375,6 @@
   "3 - Ready for Testnet": [
     {
       "Comms Required": null,
-      "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
-      "Devnet Epoch": null,
-      "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
-      "Min Agave Versions": [
-        "v3.0.0"
-      ],
-      "Min FD Versions": [
-        "v0.709.30000"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "Planned Testnet Order": 4800,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0286-raise-block-limits-to-100M.md"
-      ],
-      "SIMDs": [
-        "0286"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Raise Block Limits to 100M CU"
-    },
-    {
-      "Comms Required": null,
       "Description": "Raises per-account CU limit to 40% of block CU limit, enabling more activity on hot accounts",
       "Devnet Epoch": null,
       "Feature ID": "htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8",
@@ -1461,6 +1433,34 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "DeS7sR48ZcFTUmt5FFEVDr1v1bh73aAbZiZq3SYr8Eh8",
+      "Min Agave Versions": [
+        "v2.3.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "Planned Testnet Order": 5100,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0186-loaded-transaction-data-size-specification.md"
+      ],
+      "SIMDs": [
+        "0186"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Loaded Transaction Data Size Specification"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "C37iaPi6VE4CZDueU1vL8y6pGp5i8amAbEsF31xzz723",
       "Min Agave Versions": [
         ""
@@ -1484,34 +1484,6 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Stricter ABI and Runtime Constraints"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "DeS7sR48ZcFTUmt5FFEVDr1v1bh73aAbZiZq3SYr8Eh8",
-      "Min Agave Versions": [
-        "v2.3.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0186-loaded-transaction-data-size-specification.md"
-      ],
-      "SIMDs": [
-        "0186"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Feature Gate: Loaded Transaction Data Size Specification"
     },
     {
       "Comms Required": null,
@@ -1681,6 +1653,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "ExtendProgramChecked loader-v3 instruction"
+    },
+    {
+      "Comms Required": null,
+      "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
+      "Devnet Epoch": null,
+      "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
+      "Min Agave Versions": [
+        "v3.0.0"
+      ],
+      "Min FD Versions": [
+        "v0.709.30000"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "Planned Testnet Order": 4800,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0286-raise-block-limits-to-100M.md"
+      ],
+      "SIMDs": [
+        "0286"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Raise Block Limits to 100M CU"
     },
     {
       "Comms Required": null,
