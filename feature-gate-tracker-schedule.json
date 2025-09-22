@@ -1461,6 +1461,34 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm",
+      "Min Agave Versions": [
+        "v2.3.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "jstarry"
+      ],
+      "Planned Testnet Order": 5200,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0242-static-nonce-account.md"
+      ],
+      "SIMDs": [
+        "0242"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0242: Static Nonce Account Only"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "C37iaPi6VE4CZDueU1vL8y6pGp5i8amAbEsF31xzz723",
       "Min Agave Versions": [
         ""
@@ -1484,34 +1512,6 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Stricter ABI and Runtime Constraints"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm",
-      "Min Agave Versions": [
-        "v2.3.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "jstarry"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0242-static-nonce-account.md"
-      ],
-      "SIMDs": [
-        "0242"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0242: Static Nonce Account Only"
     },
     {
       "Comms Required": null,
