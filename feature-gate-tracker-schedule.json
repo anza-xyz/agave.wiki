@@ -1372,7 +1372,7 @@
       "Title": "SIMD-0180: Use Vote Account Address To Key Leader Schedule"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": "Raises per-account CU limit to 40% of block CU limit, enabling more activity on hot accounts",
@@ -1397,10 +1397,12 @@
       "SIMDs": [
         "0306"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 845,
       "Title": "Increase Account Limit to 40% of Block CU"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
