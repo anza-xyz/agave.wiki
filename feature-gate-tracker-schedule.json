@@ -1412,7 +1412,7 @@
         "v2.2.8"
       ],
       "Min FD Versions": [
-        ""
+        "v0.708.20306"
       ],
       "Min Jito Versions": [
         ""
@@ -1440,7 +1440,7 @@
         "v2.3.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.709.30000"
       ],
       "Min Jito Versions": [
         ""
@@ -1468,7 +1468,7 @@
         "v2.3.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.709.30000"
       ],
       "Min Jito Versions": [
         ""
@@ -1514,6 +1514,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Stricter ABI and Runtime Constraints"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i",
+      "Min Agave Versions": [
+        "v2.3.0"
+      ],
+      "Min FD Versions": [
+        "v0.709.30000"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0083-relax-entry-constraints.md"
+      ],
+      "SIMDs": [
+        "0083"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "Relax intrabatch account locks"
     },
     {
       "Comms Required": null,
@@ -1869,34 +1897,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Feature Gate: Enables deployment and execution of SBPFv3 programs"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "EbAhnReKK8Sf88CvAfAXbgKji8DV48rsp4q2sgHqgWef",
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        "v0.709.30000"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0083-relax-entry-constraints.md"
-      ],
-      "SIMDs": [
-        "0083"
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "Relax intrabatch account locks"
     },
     {
       "Comms Required": null,
