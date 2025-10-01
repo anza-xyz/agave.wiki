@@ -25,7 +25,7 @@ This command creates a snapshot but removes 4 activated feature gate account.
 
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
     --incremental \
-    --snapshot-archive-path  <snapshot-path> \
+    --snapshots <snapshot-path> \
     --hard-fork 361144648 \
     --deactivate-feature-gate \
         htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 \
