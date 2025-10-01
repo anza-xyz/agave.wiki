@@ -18,12 +18,12 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
+| turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ |   | v2.2.8 | v0.708.20306 |  | 846 |  | disable turbine fanout experiment | bw-solana |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ |   | v2.2.8 | v0.708.20306 |  |  |  | disable turbine fanout experiment | bw-solana |
 | DeS7sR48ZcFTUmt5FFEVDr1v1bh73aAbZiZq3SYr8Eh8 | 0186  | v2.3.0 | v0.709.30000 |  |  |  | Feature Gate: Loaded Transaction Data Size Specification | 2501babe |
 | 7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm | 0242  | v2.3.0 | v0.709.30000 |  |  |  | SIMD-0242: Static Nonce Account Only | jstarry |
 | C37iaPi6VE4CZDueU1vL8y6pGp5i8amAbEsF31xzz723 | 0219  |  |  |  |  |  | Stricter ABI and Runtime Constraints | Lichtso |

@@ -1402,7 +1402,7 @@
       "Title": "Increase Account Limit to 40% of Block CU"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1427,10 +1427,12 @@
       "SIMDs": [
         ""
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 846,
       "Title": "disable turbine fanout experiment"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
