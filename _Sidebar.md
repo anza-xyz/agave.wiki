@@ -20,4 +20,4 @@
 * **Migration**
   * [Agave v2.0 Migration](Agave-v2.0-Transition-Guide)
 * **Restart Instructions**
-  * [2025-07-02 Testnet Restart](2025-07-02-Testnet-Rollback-and-Restart)
+  * [2025-10-01 Testnet Restart](2025-10-01-Testnet-rollback-and-restart)
