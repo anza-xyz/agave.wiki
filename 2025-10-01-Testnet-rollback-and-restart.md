@@ -1,3 +1,9 @@
+
+## Edit
+As of 2025-10-02 11:40 UTC testnet is back online. The instructions below are no longer relevant. Nodes that haven't yet joined the cluster will need to update their shred version, download a snapshot, and start normally:
+
+    --expected-shred-version 41708 \
+
 ***
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don't skip sleep or disrupt other plans for this.
 
@@ -21,7 +27,7 @@ Build Agave v3.0.4. Build instructions are available here: https://docs.anza.xyz
 Confirm that `agave-ledger-tool --version` shows version v3.0.4
 
 ## Step 3. Create snapshot
-This command creates a snapshot but removes 4 activated feature gate account.
+This command creates a snapshot but removes some activated feature gate accounts.
 
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
     --incremental \
@@ -48,12 +54,12 @@ Note that each operator's snapshot file name may contain different base slot num
 * the second slot number should be 361144649
 * the shred version should be 41708
 
-Once you have created a snapshot move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
+Once you have created a snapshot, move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
 
     snapshot-<BASE_SLOT>-<BASE_SNAPSHOT_HASH>.tar.zst
     incremental-snapshot-<BASE_SLOT>-361144649-<SNAPSHOT_HASH>.tar.zst
 
-If you fail to create a snapshot see the appendix for possible fixes.
+If you fail to create a snapshot, see the appendix for possible fixes.
 
 ## Step 4: Install Restart Version
 This is the version we want to use to restart the cluster.
@@ -83,7 +89,7 @@ And if you have RPC enabled, ask it for the current slot:
 
 Any number other than `361144649` means you did not complete the steps correctly.
 
-Once started you should see log entries for “active stake” visible in gossip and “waiting for 80% of stake” to be visible. You can track these to see how the stake progresses.
+Once started, you should see log entries for “active stake” visible in gossip and “waiting for 80% of stake” to be visible. You can track these to see how the stake progresses.
 
 
 ***
@@ -102,7 +108,7 @@ Your snapshots directory contains a snapshot that is for a slot `>361144648`. If
 
 If you successfully created a snapshot, resume the instructions above starting at Step 4. If you are unable to create a snapshot, follow the instructions below on downloading a snapshot.
 
-If you could not produce your snapshot locally follow these appendix steps
+If you could not produce your snapshot locally, follow these appendix steps
 
 ### Step 1: Download a snapshot from a known validator
 
