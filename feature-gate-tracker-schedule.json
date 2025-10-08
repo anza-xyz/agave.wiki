@@ -1435,7 +1435,7 @@
   "3 - Ready for Testnet": [
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Specifies a consistent method for calculating total transaction data size across validators.",
       "Devnet Epoch": null,
       "Feature ID": "DeS7sR48ZcFTUmt5FFEVDr1v1bh73aAbZiZq3SYr8Eh8",
       "Min Agave Versions": [
@@ -1463,7 +1463,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Restricts nonce transactions to use only statically included accounts.",
       "Devnet Epoch": null,
       "Feature ID": "7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm",
       "Min Agave Versions": [
@@ -1491,7 +1491,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Enforces stricter ABI and runtime rules to prevent unsafe memory access.",
       "Devnet Epoch": null,
       "Feature ID": "C37iaPi6VE4CZDueU1vL8y6pGp5i8amAbEsF31xzz723",
       "Min Agave Versions": [
@@ -1519,7 +1519,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
       "Devnet Epoch": null,
       "Feature ID": "ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i",
       "Min Agave Versions": [
@@ -1547,7 +1547,7 @@
     },
     {
       "Comms Required": null,
-      "Description": null,
+      "Description": "Doubles the allowed depth of nested CPI calls from 4 to 8, enabling more complex program interactions.",
       "Devnet Epoch": null,
       "Feature ID": "6TkHkRmP7JZy1fdM6fg5uXn76wChQBWGokHBJzrLB3mj",
       "Min Agave Versions": [
