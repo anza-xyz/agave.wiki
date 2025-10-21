@@ -1493,9 +1493,9 @@
       "Comms Required": null,
       "Description": "Enforces stricter ABI and runtime rules to prevent unsafe memory access.",
       "Devnet Epoch": null,
-      "Feature ID": "C37iaPi6VE4CZDueU1vL8y6pGp5i8amAbEsF31xzz723",
+      "Feature ID": "sD3uVpaavUXQRvDXrMFCQ2CqLqnbz5mK8ttWNXbtD3r",
       "Min Agave Versions": [
-        ""
+        "v3.1.0"
       ],
       "Min FD Versions": [
         ""
