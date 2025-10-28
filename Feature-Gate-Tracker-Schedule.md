@@ -4,7 +4,7 @@ The version floor is the current minimum supported software version for a cluste
 || Testnet  | Devnet   | Mainnet Beta |
 | :-----: | :------: | :------: | :----------: |
 | Current floor | v3.0.0  | v3.0.0 | v2.3.0 |
-| Next expected floor * | -- | -- | -- |
+| Next expected floor * | -- | -- | v3.0.0 on 2025-11-03 |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
