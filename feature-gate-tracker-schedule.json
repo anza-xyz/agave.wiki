@@ -2035,6 +2035,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": null,
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "nbelenkov"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "SIMD-0339: Increase CPI Account Infos Limit"
     }
   ]
 }
