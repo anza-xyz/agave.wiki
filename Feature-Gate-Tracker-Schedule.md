@@ -29,3 +29,4 @@ The version floor is the current minimum supported software version for a cluste
 | sD3uVpaavUXQRvDXrMFCQ2CqLqnbz5mK8ttWNXbtD3r | 0219  | v3.1.0 |  |  |  |  | Stricter ABI and Runtime Constraints | Lichtso |
 | ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i | 0083  | v2.3.0 | v0.709.30000 |  |  |  | Relax intrabatch account locks | 2501babe |
 | 6TkHkRmP7JZy1fdM6fg5uXn76wChQBWGokHBJzrLB3mj | 0268  |  |  |  |  |  | SIMD-0268: Raise CPI Nesting Limit | buffalojoec |
+| H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 | 0339  | v3.1.0 |  |  |  |  | SIMD-0339: Increase CPI Account Infos Limit | nbelenkov |
