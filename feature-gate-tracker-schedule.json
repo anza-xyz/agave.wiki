@@ -1376,7 +1376,7 @@
     {
       "Comms Required": null,
       "Description": "Raises per-account CU limit to 40% of block CU limit, enabling more activity on hot accounts",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 949,
       "Feature ID": "htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8",
       "Min Agave Versions": [
         "v3.0.0"
