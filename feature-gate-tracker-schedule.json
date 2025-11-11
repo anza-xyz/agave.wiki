@@ -1370,9 +1370,7 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 829,
       "Title": "SIMD-0180: Use Vote Account Address To Key Leader Schedule"
-    }
-  ],
-  "1 - Ready for Mainnet-beta": [
+    },
     {
       "Comms Required": null,
       "Description": "Raises per-account CU limit to 40% of block CU limit, enabling more activity on hot accounts",
@@ -1397,7 +1395,7 @@
       "SIMDs": [
         "0306"
       ],
-      "Status": "1 - Ready for Mainnet-beta",
+      "Status": "0 - Fully Activated",
       "Testnet Epoch": 845,
       "Title": "Increase Account Limit to 40% of Block CU"
     }

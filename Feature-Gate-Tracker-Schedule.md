@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| htsptAwi2yRoZH83SKaUXykeZGtZHgxkS2QwW1pssR8 | 0306  | v3.0.0 | v0.709.30000 |  | 845 | 949 | Increase Account Limit to 40% of Block CU | bw-solana |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
