@@ -1400,11 +1400,11 @@
       "Title": "Increase Account Limit to 40% of Block CU"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 974,
       "Feature ID": "turbnbNRp22nwZCmgVVXFSshz7H7V23zMzQgA46YpmQ",
       "Min Agave Versions": [
         "v2.2.8"
@@ -1425,7 +1425,7 @@
       "SIMDs": [
         ""
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 846,
       "Title": "disable turbine fanout experiment"
     }
