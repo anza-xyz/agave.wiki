@@ -1628,6 +1628,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "jstarry"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0194-deprecate-rent-exemption-threshold.md"
+      ],
+      "SIMDs": [
+        "0194"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0194: Deprecate rent exemption threshold"
     }
   ],
   "No Status": [
@@ -2063,6 +2091,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0204: Enable slashable event verification"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": null,
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "SIMD-0185: Vote Account V4"
     }
   ]
 }

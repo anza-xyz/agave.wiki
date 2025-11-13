@@ -30,3 +30,4 @@ The version floor is the current minimum supported software version for a cluste
 | 6TkHkRmP7JZy1fdM6fg5uXn76wChQBWGokHBJzrLB3mj | 0268  |  |  |  |  |  | SIMD-0268: Raise CPI Nesting Limit | buffalojoec |
 | 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 |  |  |  |  | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
 | H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 | 0339  | v3.1.0 |  |  |  |  | SIMD-0339: Increase CPI Account Infos Limit | nbelenkov |
+| rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC | 0194  | v3.1.0 |  |  |  |  | SIMD-0194: Deprecate rent exemption threshold | jstarry |
