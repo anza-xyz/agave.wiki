@@ -1684,6 +1684,146 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0185: Vote Account V4"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "tao-stones"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0160-static-instruction-limit.md"
+      ],
+      "SIMDs": [
+        "0160"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0160: Static Instruction Limit"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0317-enforce-32-data-shreds.md"
+      ],
+      "SIMDs": [
+        "0317"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "vadorovsky"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0359-poseidon-enforce-input-length.md"
+      ],
+      "SIMDs": [
+        "0359"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0334-fix-alt-bn128-pairing-length-check.md"
+      ],
+      "SIMDs": [
+        "0334"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "alexpyattaev"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0332-cha-cha-8.md"
+      ],
+      "SIMDs": [
+        "0332"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
     }
   ],
   "No Status": [
@@ -2119,146 +2259,6 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "SIMD-0204: Enable slashable event verification"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "tao-stones"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0160: Static Instruction Limit"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "vadorovsky"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": null,
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "alexpyattaev"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Status": null,
-      "Testnet Epoch": "",
-      "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
     }
   ]
 }
