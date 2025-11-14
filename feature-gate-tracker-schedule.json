@@ -1491,34 +1491,6 @@
     },
     {
       "Comms Required": null,
-      "Description": "Enforces stricter ABI and runtime rules to prevent unsafe memory access.",
-      "Devnet Epoch": null,
-      "Feature ID": "sD3uVpaavUXQRvDXrMFCQ2CqLqnbz5mK8ttWNXbtD3r",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0219-stricter-abi-and-runtime-constraints.md"
-      ],
-      "SIMDs": [
-        "0219"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "Stricter ABI and Runtime Constraints"
-    },
-    {
-      "Comms Required": null,
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
       "Devnet Epoch": null,
       "Feature ID": "ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i",
@@ -1544,34 +1516,6 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "Relax intrabatch account locks"
-    },
-    {
-      "Comms Required": null,
-      "Description": "Doubles the allowed depth of nested CPI calls from 4 to 8, enabling more complex program interactions.",
-      "Devnet Epoch": null,
-      "Feature ID": "6TkHkRmP7JZy1fdM6fg5uXn76wChQBWGokHBJzrLB3mj",
-      "Min Agave Versions": [
-        ""
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "Planned Testnet Order": "",
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0268-raise-cpi-nesting-limit.md"
-      ],
-      "SIMDs": [
-        "0268"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0268: Raise CPI Nesting Limit"
     },
     {
       "Comms Required": null,
@@ -2124,6 +2068,34 @@
     },
     {
       "Comms Required": null,
+      "Description": "Enforces stricter ABI and runtime rules to prevent unsafe memory access.",
+      "Devnet Epoch": null,
+      "Feature ID": "sD3uVpaavUXQRvDXrMFCQ2CqLqnbz5mK8ttWNXbtD3r",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0219-stricter-abi-and-runtime-constraints.md"
+      ],
+      "SIMDs": [
+        "0219"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Stricter ABI and Runtime Constraints"
+    },
+    {
+      "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "BUwGLeF3Lxyfv1J1wY8biFHBB2hrk2QhbNftQf3VV3cC",
@@ -2179,6 +2151,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Feature Gate: Disable new loader-v3 deployments"
+    },
+    {
+      "Comms Required": null,
+      "Description": "Doubles the allowed depth of nested CPI calls from 4 to 8, enabling more complex program interactions.",
+      "Devnet Epoch": null,
+      "Feature ID": "6TkHkRmP7JZy1fdM6fg5uXn76wChQBWGokHBJzrLB3mj",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0268-raise-cpi-nesting-limit.md"
+      ],
+      "SIMDs": [
+        "0268"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "SIMD-0268: Raise CPI Nesting Limit"
     },
     {
       "Comms Required": null,
