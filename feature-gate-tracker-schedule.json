@@ -1506,7 +1506,7 @@
       "Owners": [
         "2501babe"
       ],
-      "Planned Testnet Order": "",
+      "Planned Testnet Order": 5300,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0083-relax-entry-constraints.md"
       ],
