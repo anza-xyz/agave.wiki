@@ -2228,7 +2228,7 @@
       ],
       "Status": null,
       "Testnet Epoch": "",
-      "Title": "SIMD-0312: CreateAccountPrefunded"
+      "Title": "SIMD-0312: CreateAccountAllowPrefund"
     },
     {
       "Comms Required": null,
