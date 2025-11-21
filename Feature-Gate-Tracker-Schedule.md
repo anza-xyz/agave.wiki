@@ -24,13 +24,13 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i | 0083  | v2.3.0 | v0.709.30000 |  |  |  | Relax intrabatch account locks | 2501babe |
-| 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 |  |  |  |  | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
-| H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 | 0339  | v3.1.0 |  |  |  |  | SIMD-0339: Increase CPI Account Infos Limit | nbelenkov |
-| rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC | 0194  | v3.1.0 |  |  |  |  | SIMD-0194: Deprecate rent exemption threshold | jstarry |
-| Gx4XFcrVMt4HUvPzTpTSVkdDVgcDSjKhDN1RqRS6KDuZ | 0185  | v3.1.0 |  |  |  |  | SIMD-0185: Vote Account V4 | buffalojoec |
-| 64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx | 0160  | v3.1.0 |  |  |  |  | SIMD-0160: Static Instruction Limit | tao-stones |
-| fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in | 0317  | v3.1.0 |  |  |  |  | SIMD-0317: Enforce 32 data + 32 coding shreds | AshwinSekar |
-| poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb | 0359  | v3.1.0 |  |  |  |  | SIMD-0359: Poseidon Syscall - Enforce Input Length | vadorovsky |
-| bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm | 0334  | v3.1.0 |  |  |  |  | SIMD-0334: Fix alt_bn128_pairing Syscall Length Check | samkim-crypto |
-| CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB | 0332  | v3.1.0 |  |  |  |  | SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8 | alexpyattaev |
+| ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i | 0083  | v2.3.0 | v0.709.30000 | v2.3.0 |  |  | Relax intrabatch account locks | 2501babe |
+| 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
+| H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 | 0339  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0339: Increase CPI Account Infos Limit | nbelenkov |
+| rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC | 0194  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0194: Deprecate rent exemption threshold | jstarry |
+| Gx4XFcrVMt4HUvPzTpTSVkdDVgcDSjKhDN1RqRS6KDuZ | 0185  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0185: Vote Account V4 | buffalojoec |
+| 64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx | 0160  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0160: Static Instruction Limit | tao-stones |
+| fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in | 0317  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0317: Enforce 32 data + 32 coding shreds | AshwinSekar |
+| poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb | 0359  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0359: Poseidon Syscall - Enforce Input Length | vadorovsky |
+| bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm | 0334  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0334: Fix alt_bn128_pairing Syscall Length Check | samkim-crypto |
+| CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB | 0332  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8 | alexpyattaev |
