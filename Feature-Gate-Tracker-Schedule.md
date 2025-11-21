@@ -19,12 +19,12 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | 7VVhpg5oAjAmnmz1zCcSHb2Z9ecZB2FQqpnEwReka9Zm | 0242  | v2.3.0 | v0.709.30000 |  | 872 |  | SIMD-0242: Static Nonce Account Only | jstarry |
+| ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i | 0083  | v2.3.0 | v0.709.30000 | v2.3.0 | 873 |  | Relax intrabatch account locks | 2501babe |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i | 0083  | v2.3.0 | v0.709.30000 | v2.3.0 |  |  | Relax intrabatch account locks | 2501babe |
 | 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
 | H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 | 0339  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0339: Increase CPI Account Infos Limit | nbelenkov |
 | rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC | 0194  | v3.1.0 |  | v3.1.0 |  |  | SIMD-0194: Deprecate rent exemption threshold | jstarry |

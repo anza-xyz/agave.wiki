@@ -1486,9 +1486,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 872,
       "Title": "SIMD-0242: Static Nonce Account Only"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
@@ -1513,10 +1511,12 @@
       "SIMDs": [
         "0083"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 873,
       "Title": "Relax intrabatch account locks"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
