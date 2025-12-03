@@ -9,7 +9,7 @@ This testnet restart is NOT urgent. Follow these instructions when you have time
 |Snapshot slot|374301608|
 |Restart slot|374301609|
 |Shred version|24207|
-|Expected bank hash|A3qNoPtSaAniWAyRNHR1b1kAxqF9kDbdgR4irr3akhTA|
+|Expected bank hash|CJZAAtgdqYiqHTFKJ9XD9qw4W21wHqojkhrVJSfFF9b7|
 
 ## Step 1. Stop the validator process if you haven't already
 
@@ -44,7 +44,7 @@ The output should include this at (or near) the end:
 The capitalization change is expected because we deactivated a feature gate.
 
 Note that each operator's snapshot file name may contain different base slot number and hash, but
-* the bank hash should be A3qNoPtSaAniWAyRNHR1b1kAxqF9kDbdgR4irr3akhTA
+* the bank hash should be CJZAAtgdqYiqHTFKJ9XD9qw4W21wHqojkhrVJSfFF9b7
 * the second slot number should be 374301609
 * the shred version should be 24207
 
@@ -68,7 +68,7 @@ Add these arguments to your validator startup script:
 
     --wait-for-supermajority 374301609 \
     --expected-shred-version 24207 \
-    --expected-bank-hash A3qNoPtSaAniWAyRNHR1b1kAxqF9kDbdgR4irr3akhTA \
+    --expected-bank-hash CJZAAtgdqYiqHTFKJ9XD9qw4W21wHqojkhrVJSfFF9b7 \
 
 
 As it starts, the validator will load the snapshot for slot `374301609` and wait for 80% of the stake to come online before producing/validating new blocks.
