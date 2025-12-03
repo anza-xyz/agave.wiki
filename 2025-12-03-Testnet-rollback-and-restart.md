@@ -24,6 +24,7 @@ Confirm that `agave-ledger-tool --version` shows version v3.1.4
 This command creates a snapshot but removes some activated feature gate accounts.
 
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
+    --fix-testnet-ed25519-precompile-account \
     --incremental \
     --snapshots <snapshot-path> \
     --hard-fork 374301609 \
@@ -35,7 +36,7 @@ This command creates a snapshot but removes some activated feature gate accounts
 
 The output should include this at (or near) the end:
 ```
-    Successfully created snapshot for slot 374301609, hash A3qNoPtSaAniWAyRNHR1b1kAxqF9kDbdgR4irr3akhTA, base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-374301609-<SNAPSHOT_HASH>.tar.zst
+    Successfully created snapshot for slot 374301609, hash CJZAAtgdqYiqHTFKJ9XD9qw4W21wHqojkhrVJSfFF9b7, base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-374301609-<SNAPSHOT_HASH>.tar.zst
     Capitalization change: -953520 lamports
     Shred version: 24207
 ```
