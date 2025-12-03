@@ -1697,7 +1697,7 @@
         ""
       ],
       "Min Jito Versions": [
-        "v3.1.0 (need to update tip payment program for VoteStateV4 parsing)"
+        "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
       ],
       "Owners": [
         "buffalojoec"
