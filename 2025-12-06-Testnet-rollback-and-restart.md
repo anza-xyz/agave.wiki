@@ -23,6 +23,8 @@ Confirm that `agave-ledger-tool --version` shows version v3.1.4
 ## Step 3. Create snapshot
 This command creates a snapshot but removes some activated feature gate accounts. Notice the `--hard-fork` flag is passed twice. This is necessary since the earlier restart failed.
 
+If you created a snapshot at slot 374301609 for the previous restart move it to a backup directory before creating the new snapshot.
+
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
     --fix-testnet-ed25519-precompile-account \
     --incremental \
