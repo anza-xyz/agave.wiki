@@ -1019,9 +1019,7 @@
       "Min Jito Versions": [
         "v2.2.8"
       ],
-      "Owners": [
-        "brooksprumo"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 4090,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0267-rent-epoch-in-vm-is-a-constant.md"
@@ -1047,9 +1045,7 @@
       "Min Jito Versions": [
         "v2.2.15"
       ],
-      "Owners": [
-        "brooksprumo"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 4100,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0215-accounts-lattice-hash.md"
@@ -1075,9 +1071,7 @@
       "Min Jito Versions": [
         "v2.2.1"
       ],
-      "Owners": [
-        "brooksprumo"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 4110,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0223-removes-accounts-delta-hash.md"
@@ -1187,9 +1181,7 @@
       "Min Jito Versions": [
         "v2.2.0"
       ],
-      "Owners": [
-        "brooksprumo"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 4410,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0220-snapshots-use-accounts-lattice-hash.md"
