@@ -1486,7 +1486,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1514,7 +1514,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1542,7 +1542,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1570,7 +1570,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1598,7 +1598,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1626,7 +1626,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1654,7 +1654,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1682,7 +1682,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
@@ -1710,7 +1710,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        ""
+        "No version yet"
       ],
       "Min Jito Versions": [
         "v3.1.0"
