@@ -1481,34 +1481,6 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "Planned Testnet Order": 5400,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0321-vm-r2-instruction-data-pointer.md"
-      ],
-      "SIMDs": [
-        "0321"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1560,6 +1532,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "Planned Testnet Order": 5560,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0321-vm-r2-instruction-data-pointer.md"
+      ],
+      "SIMDs": [
+        "0321"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
     },
     {
       "Comms Required": null,
