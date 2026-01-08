@@ -66,9 +66,7 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [
-        "willhickey"
-      ],
+      "Owners": [],
       "Planned Testnet Order": "",
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0047-syscall-and-sysvar-for-last-restart-slot.md"
@@ -487,9 +485,7 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [
-        "willhickey"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 1250,
       "SIMD Links": [
         ""
@@ -683,9 +679,7 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [
-        "jeffwashington"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 3050,
       "SIMD Links": [
         ""
@@ -711,9 +705,7 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [
-        "HaoranYi"
-      ],
+      "Owners": [],
       "Planned Testnet Order": 3100,
       "SIMD Links": [
         ""
@@ -1504,9 +1496,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 883,
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1531,10 +1521,12 @@
       "SIMDs": [
         "0317"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 892,
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1684,7 +1676,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        "v0.806.30102"
+        "No version yet"
       ],
       "Min Jito Versions": [
         "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
@@ -2238,7 +2230,9 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [],
+      "Owners": [
+        "jstarry"
+      ],
       "Planned Testnet Order": "",
       "SIMD Links": [
         ""
