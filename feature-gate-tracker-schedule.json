@@ -1468,11 +1468,11 @@
       "Title": "SIMD-0242: Static Nonce Account Only"
     }
   ],
-  "2 - Ready for Devnet": [
+  "1 - Ready for Mainnet-beta": [
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1493,10 +1493,12 @@
       "SIMDs": [
         "0339"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 883,
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1524,36 +1526,6 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 892,
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    }
-  ],
-  "3 - Ready for Testnet": [
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "Planned Testnet Order": 5560,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0321-vm-r2-instruction-data-pointer.md"
-      ],
-      "SIMDs": [
-        "0321"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
     },
     {
       "Comms Required": null,
@@ -1579,8 +1551,8 @@
       "SIMDs": [
         "0160"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 896,
       "Title": "SIMD-0160: Static Instruction Limit"
     },
     {
@@ -1607,10 +1579,12 @@
       "SIMDs": [
         "0359"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 897,
       "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1676,7 +1650,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        "No version yet"
+        "v0.808.30014"
       ],
       "Min Jito Versions": [
         "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
@@ -1712,7 +1686,7 @@
       "Owners": [
         "alexpyattaev"
       ],
-      "Planned Testnet Order": 6200,
+      "Planned Testnet Order": 6100,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0332-cha-cha-8.md"
       ],
@@ -1722,6 +1696,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "Planned Testnet Order": 6200,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0321-vm-r2-instruction-data-pointer.md"
+      ],
+      "SIMDs": [
+        "0321"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
     },
     {
       "Comms Required": null,
