@@ -1582,9 +1582,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 897,
       "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1609,10 +1607,12 @@
       "SIMDs": [
         "0334"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 900,
       "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
