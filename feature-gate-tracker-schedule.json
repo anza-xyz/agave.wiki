@@ -1496,13 +1496,11 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 883,
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1011,
       "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1523,10 +1521,12 @@
       "SIMDs": [
         "0317"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 892,
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
