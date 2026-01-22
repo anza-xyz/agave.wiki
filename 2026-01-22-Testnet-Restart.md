@@ -9,7 +9,7 @@ This testnet restart is NOT urgent. Follow these instructions when you have time
 |Snapshot slot|383520371|
 |Restart slot|383520372|
 |Shred version|27350|
-|Expected bank hash|Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais|
+|Expected bank hash|3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE|
 
 ## Step 1. Stop the validator process if you haven't already
 
@@ -38,22 +38,21 @@ This command creates a snapshot but removes some activated feature gate accounts
 
 The output should include this at (or near) the end:
 ```
-    Successfully created snapshot for slot 383520372, hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais, base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-383520372-<SNAPSHOT_HASH>.tar.zst
+    Successfully created snapshot for slot 383520372, hash 3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE: /home/sol/ledger-snapshots/snapshot-383520372-8ioheTv1WSo6227nvqG8bqLFtcdVbo6GRQENZdH97n1V.tar.zst
     Capitalization change: -4767600 lamports
     Shred version: 27350
 ```
 
 The capitalization change is expected because we deactivated a feature gate.
 
-Note that each operator's snapshot file name may contain different base slot number and hash, but
-* the bank hash should be Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais
-* the second slot number should be 383520372
+Note that
+* the bank hash should be 3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE
+* the slot number should be 383520372
 * the shred version should be 27350
 
-Once you have created a snapshot, move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
+Once you have created a snapshot, move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot.
 
-    snapshot-<BASE_SLOT>-<BASE_SNAPSHOT_HASH>.tar.zst
-    incremental-snapshot-<BASE_SLOT>-383520372-<SNAPSHOT_HASH>.tar.zst
+    snapshot-383520372-8ioheTv1WSo6227nvqG8bqLFtcdVbo6GRQENZdH97n1V.tar.zst
 
 If you fail to create a snapshot, see the appendix for possible fixes.
 
@@ -70,7 +69,7 @@ Add these arguments to your validator startup script:
 
     --wait-for-supermajority 383520372 \
     --expected-shred-version 27350 \
-    --expected-bank-hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais \
+    --expected-bank-hash 3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE \
 
 
 As it starts, the validator will load the snapshot for slot `383520372` and wait for 80% of the stake to come online before producing/validating new blocks.
