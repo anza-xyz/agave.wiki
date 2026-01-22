@@ -8,7 +8,7 @@ This testnet restart is NOT urgent. Follow these instructions when you have time
 |Validator version|Agave: v3.1.7 </br> Frankendancer: v0.809.30106|
 |Snapshot slot|383520371|
 |Restart slot|383520372|
-|Shred version||
+|Shred version|27350|
 |Expected bank hash|Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais|
 
 ## Step 1. Stop the validator process if you haven't already
@@ -39,8 +39,8 @@ This command creates a snapshot but removes some activated feature gate accounts
 The output should include this at (or near) the end:
 ```
     Successfully created snapshot for slot 383520372, hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais, base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-383520372-<SNAPSHOT_HASH>.tar.zst
-    Capitalization change: -X lamports
-    Shred version: 
+    Capitalization change: -4767600 lamports
+    Shred version: 27350
 ```
 
 The capitalization change is expected because we deactivated a feature gate.
@@ -48,7 +48,7 @@ The capitalization change is expected because we deactivated a feature gate.
 Note that each operator's snapshot file name may contain different base slot number and hash, but
 * the bank hash should be Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais
 * the second slot number should be 383520372
-* the shred version should be 
+* the shred version should be 27350
 
 Once you have created a snapshot, move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
 
@@ -69,7 +69,7 @@ Frankendancer: Install `v0.809.30106`
 Add these arguments to your validator startup script:
 
     --wait-for-supermajority 383520372 \
-    --expected-shred-version  \
+    --expected-shred-version 27350 \
     --expected-bank-hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais \
 
 
@@ -111,7 +111,7 @@ If you could not produce your snapshot locally, follow these appendix steps
 If you are unable to generate a snapshot locally for slot `383520372` you will need to download one from a known validator. Add these lines to your startup script.
 
     --known-validator 5D1fNXzvv5NjV1ysLjirC4WY92RNsVH18vjmcszZd8on \
-    --expected-shred-version  \
+    --expected-shred-version 27350 \
 
 Remove the flag `--no-snapshot-fetch` in your startup script if it is present.
 
