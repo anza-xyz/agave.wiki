@@ -24,7 +24,6 @@ Confirm that `agave-ledger-tool --version` shows version v3.1.7
 This command creates a snapshot but removes some activated feature gate accounts.
 
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
-    --incremental \
     --snapshots <snapshot-path> \
     --hard-fork 383520372 \
     --deactivate-feature-gate \
