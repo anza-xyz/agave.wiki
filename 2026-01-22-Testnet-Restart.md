@@ -56,12 +56,12 @@ Once you have created a snapshot, move all the other snapshots to a backup direc
 
 If you fail to create a snapshot, see the appendix for possible fixes.
 
-## Step 4: Install Restart Version
+## Step 4: Verify Installed Version
 This is the version we want to use to restart the cluster.
 
-Agave:  `agave-install init v3.1.7`
+Agave:  `v3.1.7`
 
-Frankendancer: Install `v0.809.30106`
+Frankendancer: `v0.809.30106`
 
 ## Step 5: Update startup config and start your validator
 ### Agave
