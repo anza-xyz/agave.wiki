@@ -1,4 +1,4 @@
-
+***
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don't skip sleep or disrupt other plans for this.
 
 ## Summary
@@ -6,10 +6,10 @@ This testnet restart is NOT urgent. Follow these instructions when you have time
 |---------|-----|
 |Ledger tool version|v3.1.7|
 |Validator version|Agave: v3.1.7 </br> Frankendancer: v0.809.30106|
-|Snapshot slot||
-|Restart slot||
+|Snapshot slot|383520371|
+|Restart slot|383520372|
 |Shred version||
-|Expected bank hash||
+|Expected bank hash|Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais|
 
 ## Step 1. Stop the validator process if you haven't already
 
@@ -26,7 +26,7 @@ This command creates a snapshot but removes some activated feature gate accounts
     agave-ledger-tool --ledger <ledger-path> create-snapshot \
     --incremental \
     --snapshots <snapshot-path> \
-    --hard-fork  \
+    --hard-fork 383520372 \
     --deactivate-feature-gate \
         H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5 \
         fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in \
@@ -34,12 +34,12 @@ This command creates a snapshot but removes some activated feature gate accounts
         poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb \
         bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm \
     --enable-capitalization-change \
-    --   <snapshot-path>
+    --  383520371 <snapshot-path>
 
 
 The output should include this at (or near) the end:
 ```
-    Successfully created snapshot for slot , hash , base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>--<SNAPSHOT_HASH>.tar.zst
+    Successfully created snapshot for slot 383520372, hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais, base slot: <BASE_SLOT>: /home/sol/ledger-snapshots/incremental-snapshot-<BASE_SLOT>-383520372-<SNAPSHOT_HASH>.tar.zst
     Capitalization change: -X lamports
     Shred version: 
 ```
@@ -47,14 +47,14 @@ The output should include this at (or near) the end:
 The capitalization change is expected because we deactivated a feature gate.
 
 Note that each operator's snapshot file name may contain different base slot number and hash, but
-* the bank hash should be 
-* the second slot number should be 
+* the bank hash should be Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais
+* the second slot number should be 383520372
 * the shred version should be 
 
 Once you have created a snapshot, move all the other snapshots to a backup directory, so your snapshot directory contains one full snapshot and one incremental snapshot. Note that the <BASE_SLOT> in these two filenames should match.
 
     snapshot-<BASE_SLOT>-<BASE_SNAPSHOT_HASH>.tar.zst
-    incremental-snapshot-<BASE_SLOT>--<SNAPSHOT_HASH>.tar.zst
+    incremental-snapshot-<BASE_SLOT>-383520372-<SNAPSHOT_HASH>.tar.zst
 
 If you fail to create a snapshot, see the appendix for possible fixes.
 
@@ -69,22 +69,22 @@ Frankendancer: Install `v0.809.30106`
 ### Agave
 Add these arguments to your validator startup script:
 
-    --wait-for-supermajority  \
+    --wait-for-supermajority 383520372 \
     --expected-shred-version  \
-    --expected-bank-hash  \
+    --expected-bank-hash Aed8wUvw2otnqLWysy93fqb8g8YthgWDuVX5brmEiais \
 
 
-As it starts, the validator will load the snapshot for slot `` and wait for 80% of the stake to come online before producing/validating new blocks.
+As it starts, the validator will load the snapshot for slot `383520372` and wait for 80% of the stake to come online before producing/validating new blocks.
 
 To confirm your restarted validator is correctly waiting for 80% stake, look for this periodic log message to confirm it is waiting:
 
-    INFO  solana_core::validator] Waiting for 80% of activated stake at slot  to be in gossip...
+    INFO  solana_core::validator] Waiting for 80% of activated stake at slot 383520372 to be in gossip...
 
 And if you have RPC enabled, ask it for the current slot:
 
     solana --url http://127.0.0.1:8899 slot
 
-Any number other than `` means you did not complete the steps correctly.
+Any number other than `383520372` means you did not complete the steps correctly.
 
 Once started, you should see log entries for “active stake” visible in gossip and “waiting for 80% of stake” to be visible. You can track these to see how the stake progresses.
 
@@ -95,13 +95,13 @@ Once started, you should see log entries for “active stake” visible in gossi
 
 If you get an error like this:
 
-    Error: Slot  is not available
+    Error: Slot 383520371 is not available
 
 Or this:
 
-    Unable to process blockstore from starting slot <slot> to ; the ending slot is less than the starting slot. The starting slot will be the latest snapshot slot, or genesis if the --no-snapshot flag is specified or if no snapshots are found.
+    Unable to process blockstore from starting slot <slot> to 383520371; the ending slot is less than the starting slot. The starting slot will be the latest snapshot slot, or genesis if the --no-snapshot flag is specified or if no snapshots are found.
 
-Your snapshots directory contains a snapshot that is for a slot `>`. If you also have a snapshot for slot `<=` then move snapshots for slots `>` to a backup directory and run the `agave-ledger-tool` command again. If you do not have a snapshot for slot `<=` then you will need to download a snapshot
+Your snapshots directory contains a snapshot that is for a slot `>383520371`. If you also have a snapshot for slot `<=383520371` then move snapshots for slots `>383520371` to a backup directory and run the `agave-ledger-tool` command again. If you do not have a snapshot for slot `<=383520371` then you will need to download a snapshot
 
 If you successfully created a snapshot, resume the instructions above starting at Step 4. If you are unable to create a snapshot, follow the instructions below on downloading a snapshot.
 
@@ -109,7 +109,7 @@ If you could not produce your snapshot locally, follow these appendix steps
 
 ### Step 1: Download a snapshot from a known validator
 
-If you are unable to generate a snapshot locally for slot `` you will need to download one from a known validator. Add these lines to your startup script.
+If you are unable to generate a snapshot locally for slot `383520372` you will need to download one from a known validator. Add these lines to your startup script.
 
     --known-validator 5D1fNXzvv5NjV1ysLjirC4WY92RNsVH18vjmcszZd8on \
     --expected-shred-version  \
