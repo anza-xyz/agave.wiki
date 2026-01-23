@@ -1,3 +1,9 @@
+
+## Edit
+As of 2026-01-23 testnet is back online. The instructions below are no longer relevant. Nodes that haven't yet joined the cluster will need to update their shred version, download a snapshot, and start normally:
+
+    --expected-shred-version 27350 \
+
 ***
 This testnet restart is NOT urgent. Follow these instructions when you have time, but don't skip sleep or disrupt other plans for this.
 
@@ -71,7 +77,15 @@ Add these arguments to your validator startup script:
     --expected-shred-version 27350 \
     --expected-bank-hash 3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE \
 
+### Frankendancer
+Add these paramethers into `[consensus]` section of the configuration file:
+```
+    expected_shred_version = 27350
+    wait_for_supermajority_at_slot = 383520372
+    expected_bank_hash = "3zk4WMwk6wCTVJXu9UAk2dYWMedCKooDs15XL5u6FkvE"
+```
 
+### Common
 As it starts, the validator will load the snapshot for slot `383520372` and wait for 80% of the stake to come online before producing/validating new blocks.
 
 To confirm your restarted validator is correctly waiting for 80% stake, look for this periodic log message to confirm it is waiting:
