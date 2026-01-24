@@ -1524,13 +1524,11 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 892,
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1012,
       "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1551,10 +1549,12 @@
       "SIMDs": [
         "0160"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 896,
       "Title": "SIMD-0160: Static Instruction Limit"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1645,34 +1645,6 @@
       "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "Gx4XFcrVMt4HUvPzTpTSVkdDVgcDSjKhDN1RqRS6KDuZ",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.808.30014"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "Planned Testnet Order": 6000,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0185-vote-account-v4.md"
-      ],
-      "SIMDs": [
-        "0185"
-      ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
-      "Title": "SIMD-0185: Vote Account V4"
-    },
-    {
-      "Comms Required": null,
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1686,7 +1658,7 @@
       "Owners": [
         "alexpyattaev"
       ],
-      "Planned Testnet Order": 6100,
+      "Planned Testnet Order": 6000,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0332-cha-cha-8.md"
       ],
@@ -1696,6 +1668,34 @@
       "Status": "3 - Ready for Testnet",
       "Testnet Epoch": "",
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "Gx4XFcrVMt4HUvPzTpTSVkdDVgcDSjKhDN1RqRS6KDuZ",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.808.30014"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "Planned Testnet Order": 6100,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0185-vote-account-v4.md"
+      ],
+      "SIMDs": [
+        "0185"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "SIMD-0185: Vote Account V4"
     },
     {
       "Comms Required": null,
