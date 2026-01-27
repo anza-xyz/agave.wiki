@@ -1552,13 +1552,11 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 896,
       "Title": "SIMD-0160: Static Instruction Limit"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1014,
       "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1579,10 +1577,12 @@
       "SIMDs": [
         "0359"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 897,
       "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
