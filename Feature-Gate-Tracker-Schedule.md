@@ -31,4 +31,5 @@ The version floor is the current minimum supported software version for a cluste
 | CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB | 0332  | v3.1.0 | v0.808.30014 | v3.1.0 |  |  | SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8 | alexpyattaev |
 | Gx4XFcrVMt4HUvPzTpTSVkdDVgcDSjKhDN1RqRS6KDuZ | 0185  | v3.1.0 | v0.808.30014 | v3.1.0 (need to update tip distribution program for VoteStateV4 parsing) |  |  | SIMD-0185: Vote Account V4 | buffalojoec |
 | 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 | v0.806.30102 | v3.1.0 |  |  | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
+| 4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99 | 0083  | v3.1.7 | v0.811.30108 | v3.1.7 |  |  | Relax intrabatch account locks | 2501babe |
 | BRUoCu28xjjPkDcNm7iY9a8LqgftZko99ioXz84wivXh | 0249  | v4.0.0 | No version yet |  |  |  | SIMD-0249: Delay Commission Updates | jstarry |

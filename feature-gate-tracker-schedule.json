@@ -1727,6 +1727,34 @@
     },
     {
       "Comms Required": null,
+      "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
+      "Devnet Epoch": null,
+      "Feature ID": "4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99",
+      "Min Agave Versions": [
+        "v3.1.7"
+      ],
+      "Min FD Versions": [
+        "v0.811.30108"
+      ],
+      "Min Jito Versions": [
+        "v3.1.7"
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "Planned Testnet Order": 6300,
+      "SIMD Links": [
+        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0083-relax-entry-constraints.md"
+      ],
+      "SIMDs": [
+        "0083"
+      ],
+      "Status": "3 - Ready for Testnet",
+      "Testnet Epoch": "",
+      "Title": "Relax intrabatch account locks"
+    },
+    {
+      "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "BRUoCu28xjjPkDcNm7iY9a8LqgftZko99ioXz84wivXh",
@@ -1782,34 +1810,6 @@
       "Status": null,
       "Testnet Epoch": 803,
       "Title": "Feature Gate: Enable loader-v4"
-    },
-    {
-      "Comms Required": null,
-      "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
-      "Devnet Epoch": null,
-      "Feature ID": "ENTRYnPAoT5Swwx73YDGzMp3XnNH1kxacyvLosRHza1i",
-      "Min Agave Versions": [
-        "v2.3.0"
-      ],
-      "Min FD Versions": [
-        "No version yet"
-      ],
-      "Min Jito Versions": [
-        "v2.3.0"
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "Planned Testnet Order": 5300,
-      "SIMD Links": [
-        "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0083-relax-entry-constraints.md"
-      ],
-      "SIMDs": [
-        "0083"
-      ],
-      "Status": null,
-      "Testnet Epoch": 873,
-      "Title": "Relax intrabatch account locks"
     },
     {
       "Comms Required": null,
