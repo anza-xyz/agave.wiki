@@ -1650,7 +1650,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        "v0.808.30014"
+        "v0.806.30102"
       ],
       "Min Jito Versions": [
         "v3.1.0"
@@ -1678,7 +1678,7 @@
         "v3.1.0"
       ],
       "Min FD Versions": [
-        "v0.808.30014"
+        "v0.811.30108"
       ],
       "Min Jito Versions": [
         "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
