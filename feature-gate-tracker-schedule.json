@@ -1580,13 +1580,11 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 897,
       "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1015,
       "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
       "Min Agave Versions": [
         "v3.1.0"
@@ -1607,7 +1605,7 @@
       "SIMDs": [
         "0334"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 900,
       "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
     }
