@@ -1584,7 +1584,7 @@
       "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
     }
   ],
-  "3 - Ready for Testnet": [
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -1609,10 +1609,12 @@
       "SIMDs": [
         "0194"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 907,
       "Title": "SIMD-0194: Deprecate rent exemption threshold"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
