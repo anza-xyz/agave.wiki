@@ -1612,9 +1612,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 907,
       "Title": "SIMD-0194: Deprecate rent exemption threshold"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -1639,10 +1637,12 @@
       "SIMDs": [
         "0332"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 909,
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
