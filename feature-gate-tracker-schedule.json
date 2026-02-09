@@ -2288,7 +2288,9 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [],
+      "Owners": [
+        "LucasSte"
+      ],
       "Planned Testnet Order": "",
       "SIMD Links": [
         ""
