@@ -3,6 +3,162 @@
     {
       "Comms Required": null,
       "Description": null,
+      "Devnet Epoch": 12,
+      "Feature ID": "E3PHP7w8kB7np3CTQ1qQ2tW3KCtjRSXBQgW9vM2mWv2Y",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 104,
+      "Title": "secp256k1 program"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 12,
+      "Feature ID": "GaBtBJvmS4Arjj5W1NmFcyvPjsHN38UGYDq2MDwbs9Qu",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 104,
+      "Title": "deprecate unused rewards sysvar"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 12,
+      "Feature ID": "E5JiFDQCwyC6QfT9REFyMpfK2mHcmv1GUDySU1Ue7TYv",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 105,
+      "Title": "spl-token multisig fix"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 42,
+      "Feature ID": "4kpdyrcj5jS47CZb2oJGfVxjYbsMm2Kx97gFyZrxxwXz",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 123,
+      "Title": "no overflow rent distribution"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 44,
+      "Feature ID": "4RWNif6C2WCNiKVW7otP4G7dkmkHGyKQWRpuZ1pxKU5m",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 128,
+      "Title": "pico inflation"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 58,
+      "Feature ID": "GE7fRxmW46K6EmCD9AMZSbnaJ2e3LfqCZzdHi9hmYAgi",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 138,
+      "Title": "filter stake_delegation_accounts #14062"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -1440,11 +1596,141 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 872,
       "Title": "SIMD-0242: Static Nonce Account Only"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "BL99GYhdjjcv6ys22C9wPgn2aTVERDbPHHo4NbS3hgp7",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "spl-token self-transfer fix"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "3ccR6QpxGYsAbWyfevEtBNGfWV4xBffxRj2tD6A9i39F",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "check initialized Vote data"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "D4jsDcXaqdW8tDAWn8H4R25Cdns2YwLneujSL1zvjW6R",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "require custodian to authorize withdrawer change for locked stake"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "BrTR9hzw4WBGFP65AJMbpAo64DcA3U6jdPSga9fMV5cS",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "perform all checks for transfers of 0 lamports"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6RvdSWHh8oh72Dp7wMTS2DBkf3fRPtChfNrAo3cZZoXJ",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "secp256k1_recover syscall"
     }
   ],
   "1 - Ready for Mainnet-beta": [
     {
-      "Comms Required": "Yes",
+      "Comms Required": null,
       "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
