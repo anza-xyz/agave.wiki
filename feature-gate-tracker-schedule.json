@@ -2264,9 +2264,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 909,
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -2291,10 +2289,12 @@
       "SIMDs": [
         "0185"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 910,
       "Title": "SIMD-0185: Vote Account V4"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": null,
