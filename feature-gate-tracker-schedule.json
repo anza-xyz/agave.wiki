@@ -2064,6 +2064,214 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 872,
       "Title": "SIMD-0242: Static Nonce Account Only"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "BKCPBQQBZqggVnFso5nQ8rQ4RwwogYwjuUt9biBjxwNF",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "collect rent from accounts owned by sysvars"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "4d5AKtxoh93Dwm1vHXUU3iRATuMndx1c431KgT2td52r",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "Add compute_budget_program"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "HTTgmruMYRZEntyL3EdCDdnS6e4D5wRq1FA7kQsb66qq",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "remove support for the native loader"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6ppMXNYLhVd7GcsZ5uV11wQEW7spppiMVfqQv5SXhDpX",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "enable builtin ed25519 signature verify program"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6uaHcKPGUy4J7emLBgUTeufhJdiwhngW6a1R9B7c2ob9",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "enable sol_log_data syscall"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "DwScAzPUjuv65TMbDnFY7AgwmotzWy3xpEJMXM3hZFaB",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "enable sol_{set,get}_return_data syscall"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "Ftok2jhqAqxUWEiCVRrfRs9DPppWP8cgTB7NQNKL88mS",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "spl-token v3.3.0 release"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "7txXZZD6Um59YoLMF7XUNimbMjsqsWhc7g2EniiTrmp1",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": "",
+      "Title": "fail vote withdraw instructions which leave the account non-rent-exempt"
     }
   ],
   "1 - Ready for Mainnet-beta": [
