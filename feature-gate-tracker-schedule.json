@@ -783,10 +783,10 @@
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": 734,
-      "Feature ID": "7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier",
+      "Devnet Epoch": 737,
+      "Feature ID": "decoMktMcnmiq6t3u7g5BfgcQu91nKZr6RvMYf9z1Jb",
       "Min Agave Versions": [
-        "v1.18.2"
+        "v1.18.0"
       ],
       "Min FD Versions": [
         ""
@@ -800,11 +800,11 @@
         ""
       ],
       "SIMDs": [
-        ""
+        "0079"
       ],
       "Status": "0 - Fully Activated",
-      "Testnet Epoch": 674,
-      "Title": "Enable chained Merkle shreds"
+      "Testnet Epoch": 676,
+      "Title": "Allow commission decreases at any time"
     },
     {
       "Comms Required": null,
@@ -829,16 +829,16 @@
         ""
       ],
       "Status": "0 - Fully Activated",
-      "Testnet Epoch": 675,
+      "Testnet Epoch": 705,
       "Title": "Timely vote credits"
     },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": 737,
-      "Feature ID": "decoMktMcnmiq6t3u7g5BfgcQu91nKZr6RvMYf9z1Jb",
+      "Devnet Epoch": 734,
+      "Feature ID": "7uZBkJXJ1HkuP6R3MJfZs7mLwymBcDbKdqbF51ZWLier",
       "Min Agave Versions": [
-        "v1.18.0"
+        "v1.18.2"
       ],
       "Min FD Versions": [
         ""
@@ -852,11 +852,11 @@
         ""
       ],
       "SIMDs": [
-        "0079"
+        ""
       ],
       "Status": "0 - Fully Activated",
-      "Testnet Epoch": 676,
-      "Title": "Allow commission decreases at any time"
+      "Testnet Epoch": 705,
+      "Title": "Enable chained Merkle shreds"
     },
     {
       "Comms Required": null,
@@ -1756,6 +1756,32 @@
       "Status": "0 - Fully Activated",
       "Testnet Epoch": 798,
       "Title": "Feature Gate: Remove accounts executable flag checks"
+    },
+    {
+      "Comms Required": null,
+      "Description": null,
+      "Devnet Epoch": 899,
+      "Feature ID": "zkdoVwnSFnSLtGJG7irJPEYUpmb4i7sGMGcnN6T9rnC",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Status": "0 - Fully Activated",
+      "Testnet Epoch": 801,
+      "Title": "Disables zk-elgamal-proof program"
     },
     {
       "Comms Required": null,
