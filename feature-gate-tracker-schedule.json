@@ -3059,34 +3059,6 @@
   "No Status": [
     {
       "Comms Required": null,
-      "Description": "A new upgradeable loader which only requires a single account per program.",
-      "Devnet Epoch": 904,
-      "Feature ID": "2aQJYqER2aKyb3cZw22v4SL2xMX7vwXBRWfvS4pTrtED",
-      "Min Agave Versions": [
-        "v2.2.13"
-      ],
-      "Min FD Versions": [
-        "v0.503.20214"
-      ],
-      "Min Jito Versions": [
-        "v2.2.13"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "Planned Testnet Order": 4330,
-      "SIMD Links": [
-        ""
-      ],
-      "SIMDs": [
-        "0167"
-      ],
-      "Status": null,
-      "Testnet Epoch": 803,
-      "Title": "Feature Gate: Enable loader-v4"
-    },
-    {
-      "Comms Required": null,
       "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "turbRpTzBzDU6PJmWvRTbcJXXGxUs19CvQamUrRD9bN",
@@ -3435,6 +3407,34 @@
       "Status": null,
       "Testnet Epoch": "",
       "Title": "Pause mb activations until mb is on v2.1"
+    },
+    {
+      "Comms Required": null,
+      "Description": "A new upgradeable loader which only requires a single account per program.",
+      "Devnet Epoch": null,
+      "Feature ID": "2aQJYqER2aKyb3cZw22v4SL2xMX7vwXBRWfvS4pTrtED",
+      "Min Agave Versions": [
+        "v2.2.13"
+      ],
+      "Min FD Versions": [
+        "v0.503.20214"
+      ],
+      "Min Jito Versions": [
+        "v2.2.13"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "Planned Testnet Order": "",
+      "SIMD Links": [
+        ""
+      ],
+      "SIMDs": [
+        "0167"
+      ],
+      "Status": null,
+      "Testnet Epoch": "",
+      "Title": "Feature Gate: Enable loader-v4"
     },
     {
       "Comms Required": null,
