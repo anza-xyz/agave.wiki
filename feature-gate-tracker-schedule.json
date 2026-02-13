@@ -3618,9 +3618,7 @@
       "Status": "2 - Ready for Devnet",
       "Testnet Epoch": 910,
       "Title": "SIMD-0185: Vote Account V4"
-    }
-  ],
-  "3 - Ready for Testnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
@@ -3645,10 +3643,12 @@
       "SIMDs": [
         "0321"
       ],
-      "Status": "3 - Ready for Testnet",
-      "Testnet Epoch": "",
+      "Status": "2 - Ready for Devnet",
+      "Testnet Epoch": 911,
       "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
-    },
+    }
+  ],
+  "3 - Ready for Testnet": [
     {
       "Comms Required": null,
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
