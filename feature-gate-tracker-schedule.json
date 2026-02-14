@@ -3532,13 +3532,11 @@
       "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 906,
       "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
-    }
-  ],
-  "2 - Ready for Devnet": [
+    },
     {
       "Comms Required": null,
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1023,
       "Feature ID": "rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC",
       "Min Agave Versions": [
         "v3.1.0"
@@ -3559,10 +3557,12 @@
       "SIMDs": [
         "0194"
       ],
-      "Status": "2 - Ready for Devnet",
+      "Status": "1 - Ready for Mainnet-beta",
       "Testnet Epoch": 907,
       "Title": "SIMD-0194: Deprecate rent exemption threshold"
-    },
+    }
+  ],
+  "2 - Ready for Devnet": [
     {
       "Comms Required": null,
       "Description": null,
@@ -3694,7 +3694,7 @@
       "Owners": [
         "jstarry"
       ],
-      "Planned Testnet Order": "",
+      "Planned Testnet Order": 10000,
       "SIMD Links": [
         "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0249-delay-commission-updates.md"
       ],
