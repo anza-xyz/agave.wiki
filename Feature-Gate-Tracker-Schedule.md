@@ -32,4 +32,4 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | 4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99 | 0083  | v3.1.7 | v0.811.30108 | v3.1.7 |  |  | SIMD-0083: Relax intrabatch account locks | 2501babe |
-| BRUoCu28xjjPkDcNm7iY9a8LqgftZko99ioXz84wivXh | 0249  | v4.0.0 | No version yet |  |  |  | SIMD-0249: Delay Commission Updates | jstarry |
+| BRUoCu28xjjPkDcNm7iY9a8LqgftZko99ioXz84wivXh | 0249  | v4.0.0 | No version yet |  |  |  | SIMD-0249: Delay Commission Updates |  |
