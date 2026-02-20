@@ -4369,9 +4369,7 @@
       ],
       "Testnet Epoch": 911,
       "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
       "Devnet Epoch": null,
@@ -4391,9 +4389,11 @@
       "SIMDs": [
         "0083"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 915,
       "Title": "SIMD-0083: Relax intrabatch account locks"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
