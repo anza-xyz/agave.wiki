@@ -32,4 +32,3 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0 | TBD |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |

@@ -4393,28 +4393,5 @@
       "Title": "SIMD-0083: Relax intrabatch account locks"
     }
   ],
-  "Pending Testnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        "TBD"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0249"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0249: Delay Commission Updates"
-    }
-  ]
+  "Pending Testnet Activation": null
 }
