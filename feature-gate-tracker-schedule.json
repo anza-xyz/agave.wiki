@@ -4415,28 +4415,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0249: Delay Commission Updates"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        "TBD"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0340"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0340 validate chained block id"
     }
   ]
 }
