@@ -4301,12 +4301,10 @@
       ],
       "Testnet Epoch": 907,
       "Title": "SIMD-0194: Deprecate rent exemption threshold"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1029,
       "Feature ID": "CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB",
       "Min Agave Versions": [
         "v3.1.0"
@@ -4325,7 +4323,9 @@
       ],
       "Testnet Epoch": 909,
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
