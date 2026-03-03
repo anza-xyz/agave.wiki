@@ -4170,6 +4170,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1011,
+      "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0317"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4192,28 +4214,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1011,
-      "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "SIMDs": [
-        "0317"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1012,
