@@ -4393,5 +4393,270 @@
       "Title": "SIMD-0083: Relax intrabatch account locks"
     }
   ],
-  "Pending Testnet Activation": null
+  "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "tao-stones"
+      ],
+      "SIMDs": [
+        "0458"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0387"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "ksn6"
+      ],
+      "SIMDs": [
+        "0337"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0312"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0312: CreateAccountAllowPrefund"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0249"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0340 validate chained block id"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0302"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0266: Efficient Token program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0284"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "b1sraWPVFdcUizB2LV5wQTeMuK8M313bi5bHjco5eVU",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0388"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0388: BLS12-381 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": "",
+      "Title": "Re-enables zk-elgamal-proof program"
+    }
+  ]
 }
