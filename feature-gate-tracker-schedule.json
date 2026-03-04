@@ -4170,28 +4170,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1011,
-      "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "SIMDs": [
-        "0317"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4211,6 +4189,28 @@
       ],
       "Testnet Epoch": 906,
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1011,
+      "Feature ID": "fixfecLZYMfkGzwq6NJA11Yw6KYztzXiK9QcL3K78in",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0317"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
     }
   ],
   "Pending Mainnet Beta Activation": [
@@ -4485,6 +4485,50 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0284"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0302"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4551,28 +4595,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0302"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
       "Min Agave Versions": [
         "v3.1.8"
@@ -4591,28 +4613,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0266: Efficient Token program"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0284"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
     },
     {
       "Description": null,
