@@ -4170,6 +4170,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1012,
+      "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "tao-stones"
+      ],
+      "SIMDs": [
+        "0160"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0160: Static Instruction Limit"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4214,28 +4236,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1012,
-      "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "tao-stones"
-      ],
-      "SIMDs": [
-        "0160"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0160: Static Instruction Limit"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1014,
