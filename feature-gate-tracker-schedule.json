@@ -4170,28 +4170,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1012,
-      "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "tao-stones"
-      ],
-      "SIMDs": [
-        "0160"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0160: Static Instruction Limit"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4211,6 +4189,28 @@
       ],
       "Testnet Epoch": 906,
       "Title": "SIMD-0339: Increase CPI Account Infos Limit"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1012,
+      "Feature ID": "64ixypL1HPu8WtJhNSMb9mSgfFaJvsANuRkTbHyuLfnx",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "tao-stones"
+      ],
+      "SIMDs": [
+        "0160"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0160: Static Instruction Limit"
     },
     {
       "Description": null,
@@ -4613,6 +4613,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "LucasSte"
+      ],
+      "SIMDs": [
+        "0406"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0406: Maximum instruction accounts"
     },
     {
       "Description": null,
