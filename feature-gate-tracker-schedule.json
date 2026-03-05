@@ -4551,6 +4551,50 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0444"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0444: Relax program data account check in migration"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0266: Efficient Token program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4591,28 +4635,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0340 validate chained block id"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0266"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0266: Efficient Token program"
     },
     {
       "Description": null,
