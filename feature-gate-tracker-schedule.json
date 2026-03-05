@@ -4485,6 +4485,28 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0312"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0312: CreateAccountAllowPrefund"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4525,28 +4547,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0312"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0312: CreateAccountAllowPrefund"
     },
     {
       "Description": null,
