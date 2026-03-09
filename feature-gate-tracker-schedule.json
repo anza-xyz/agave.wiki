@@ -4405,50 +4405,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0387"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN",
       "Min Agave Versions": [
         "v3.1.0"
@@ -4537,50 +4493,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0444"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0444: Relax program data account check in migration"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0266"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0266: Efficient Token program"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4665,6 +4577,94 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0388: BLS12-381 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0444"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0444: Relax program data account check in migration"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0266: Efficient Token program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0387"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
     },
     {
       "Description": null,
