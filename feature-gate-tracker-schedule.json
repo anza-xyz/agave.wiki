@@ -4603,28 +4603,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0266"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0266: Efficient Token program"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4665,6 +4643,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0266: Efficient Token program"
     },
     {
       "Description": null,
