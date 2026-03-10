@@ -4353,12 +4353,10 @@
       ],
       "Testnet Epoch": 911,
       "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1036,
       "Feature ID": "4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99",
       "Min Agave Versions": [
         "v3.1.7"
@@ -4379,6 +4377,7 @@
       "Title": "SIMD-0083: Relax intrabatch account locks"
     }
   ],
+  "Pending Devnet Activation": null,
   "Pending Testnet Activation": [
     {
       "Description": null,
