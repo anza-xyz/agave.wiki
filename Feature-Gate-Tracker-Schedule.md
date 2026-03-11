@@ -43,3 +43,4 @@ The version floor is the current minimum supported software version for a cluste
 | VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA | 0357  | v4.0.0 |  |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.8 |  |  |  |  | SIMD-0266: Efficient Token program | febo |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0 |  |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
+| ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS | 0449  |  |  |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |

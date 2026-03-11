@@ -4686,6 +4686,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "Re-enables zk-elgamal-proof program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ]
 }
