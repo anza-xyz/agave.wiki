@@ -4156,6 +4156,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1014,
+      "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "vadorovsky"
+      ],
+      "SIMDs": [
+        "0359"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4222,28 +4244,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1014,
-      "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "vadorovsky"
-      ],
-      "SIMDs": [
-        "0359"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1015,
@@ -4585,7 +4585,7 @@
         "v3.1.8"
       ],
       "Min FD Versions": [
-        ""
+        "v0.811.30108"
       ],
       "Min Jito Versions": [
         ""
@@ -4651,7 +4651,7 @@
         "v3.1.8"
       ],
       "Min FD Versions": [
-        ""
+        "v0.811.30108"
       ],
       "Min Jito Versions": [
         ""

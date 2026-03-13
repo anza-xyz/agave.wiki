@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb | 0359  | v3.1.0 | v0.806.30102 | v3.1.0 | 906 | 1014 | SIMD-0359: Poseidon Syscall - Enforce Input Length | vadorovsky |
 | bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm | 0334  | v3.1.0 | v0.806.30102 | v3.1.0 | 906 | 1015 | SIMD-0334: Fix alt_bn128_pairing Syscall Length Check | samkim-crypto |
 | rent6iVy6PDoViPBeJ6k5EJQrkj62h7DPyLbWGHwjrC | 0194  | v3.1.0 | v0.806.30102 | v3.1.0 | 907 | 1023 | SIMD-0194: Deprecate rent exemption threshold | deanmlittle |
 | CHaChatUnR3s6cPyPMMGNJa3VdQQ8PNH2JqdD4LpCKnB | 0332  | v3.1.0 | v0.812.30108 | v3.1.0 | 909 | 1029 | SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8 | alexpyattaev |
@@ -38,9 +37,9 @@ The version floor is the current minimum supported software version for a cluste
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0 |  |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |
 | vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn | 0340  | v4.0.0 |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0 |  |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
-| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.8 |  |  |  |  | SIMD-0444: Relax program data account check in migration | febo |
+| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.8 | v0.811.30108 |  |  |  | SIMD-0444: Relax program data account check in migration | febo |
 | 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0 |  |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA | 0357  | v4.0.0 |  |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
-| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.8 |  |  |  |  | SIMD-0266: Efficient Token program | febo |
+| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.8 | v0.811.30108 |  |  |  | SIMD-0266: Efficient Token program | febo |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0 |  |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
 | ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS | 0449  |  |  |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
