@@ -4321,7 +4321,7 @@
         "v0.811.30108"
       ],
       "Min Jito Versions": [
-        "v3.1.0 (need to update tip distribution program for VoteStateV4 parsing)"
+        "v3.1.0"
       ],
       "Owners": [
         "buffalojoec"
@@ -4390,7 +4390,7 @@
         "v0.811.30108"
       ],
       "Min Jito Versions": [
-        ""
+        "v3.1.8"
       ],
       "Owners": [
         "febo"
@@ -4412,7 +4412,7 @@
         "v0.811.30108"
       ],
       "Min Jito Versions": [
-        ""
+        "v3.1.8"
       ],
       "Owners": [
         "febo"
