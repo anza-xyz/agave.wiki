@@ -4156,28 +4156,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1014,
-      "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "vadorovsky"
-      ],
-      "SIMDs": [
-        "0359"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4241,6 +4219,28 @@
       ],
       "Testnet Epoch": 906,
       "Title": "SIMD-0317: Enforce 32 data + 32 coding shreds"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1014,
+      "Feature ID": "poUdAqRXXsNmfqAZ6UqpjbeYgwBygbfQLEvWSqVhSnb",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "vadorovsky"
+      ],
+      "SIMDs": [
+        "0359"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
     }
   ],
   "Pending Mainnet Beta Activation": [
@@ -4379,6 +4379,50 @@
   ],
   "Pending Devnet Activation": null,
   "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        "v0.811.30108"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0444"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0444: Relax program data account check in migration"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.8"
+      ],
+      "Min FD Versions": [
+        "v0.811.30108"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0266: Efficient Token program"
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4580,28 +4624,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        "v0.811.30108"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0444"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0444: Relax program data account check in migration"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4642,28 +4664,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
-      "Min Agave Versions": [
-        "v3.1.8"
-      ],
-      "Min FD Versions": [
-        "v0.811.30108"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0266"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0266: Efficient Token program"
     },
     {
       "Description": null,
