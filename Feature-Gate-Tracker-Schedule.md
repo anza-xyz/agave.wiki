@@ -28,18 +28,18 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.8 | v0.811.30108 | v3.1.8 |  |  | SIMD-0444: Relax program data account check in migration | febo |
-| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.8 | v0.811.30108 | v3.1.8 |  |  | SIMD-0266: Efficient Token program | febo |
+| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | v0.811.30108 | v3.1.7 |  |  | SIMD-0444: Relax program data account check in migration | febo |
+| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v0.811.30108 | v3.1.7 |  |  | SIMD-0266: Efficient Token program | febo |
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0 |  |  |  |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
-| 8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN | 0337  | v3.1.0 |  |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0 |  |  |  |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
+| zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0 |  |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
+| 8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN | 0337  | v3.1.0 |  |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0 |  |  |  |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 | bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0 |  |  |  |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
-| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0 |  |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0 |  |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |
-| vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn | 0340  | v4.0.0 |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0 |  |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0 |  |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA | 0357  | v4.0.0 |  |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
-| zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0 |  |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
-| ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS | 0449  |  |  |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
+| vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn | 0340  | v4.0.0 |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
+| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0 |  |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
+| ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS | 0449  | v4.0.0 |  |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
