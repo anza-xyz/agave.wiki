@@ -4156,6 +4156,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1015,
+      "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0334"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4244,28 +4266,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1015,
-      "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0334"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1023,
@@ -4377,8 +4377,7 @@
       "Title": "SIMD-0083: Relax intrabatch account locks"
     }
   ],
-  "Pending Devnet Activation": null,
-  "Pending Testnet Activation": [
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4398,9 +4397,11 @@
       "SIMDs": [
         "0444"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 928,
       "Title": "SIMD-0444: Relax program data account check in migration"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
