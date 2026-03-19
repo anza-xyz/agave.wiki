@@ -31,7 +31,7 @@ The version floor is the current minimum supported software version for a cluste
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0 |  |  |  |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
 | 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0 |  |  |  |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0 |  |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
-| 8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN | 0337  | v3.1.0 |  |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
+| shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0 |  |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0 |  |  |  |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 | bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0 |  |  |  |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0 |  |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |

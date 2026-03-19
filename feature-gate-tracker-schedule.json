@@ -4493,9 +4493,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "8MhfKhoZEoiySpVe248bDkisyEcBA7JQLyUS94xoTSqN",
+      "Feature ID": "shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU",
       "Min Agave Versions": [
-        "v3.1.0"
+        "v4.0.0"
       ],
       "Min FD Versions": [
         ""
