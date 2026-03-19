@@ -41,3 +41,4 @@ The version floor is the current minimum supported software version for a cluste
 | vbiddkDHTSHSvL8B21AetWvTBLxxUZ1FmU6DFjztyRn | 0340  | v4.0.0 |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0 |  |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
 | ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS | 0449  | v4.0.0 |  |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
+| STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0 |  |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |

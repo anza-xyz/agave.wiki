@@ -4156,28 +4156,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1015,
-      "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
-      "Min Agave Versions": [
-        "v3.1.0"
-      ],
-      "Min FD Versions": [
-        "v0.806.30102"
-      ],
-      "Min Jito Versions": [
-        "v3.1.0"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0334"
-      ],
-      "Testnet Epoch": 906,
-      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1008,
       "Feature ID": "H6iVbVaDZgDphcPbcZwc5LoznMPWQfnJ1AM7L1xzqvt5",
       "Min Agave Versions": [
@@ -4263,6 +4241,28 @@
       ],
       "Testnet Epoch": 906,
       "Title": "SIMD-0359: Poseidon Syscall - Enforce Input Length"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1015,
+      "Feature ID": "bnYzodLwmybj7e1HAe98yZrdJTd7we69eMMLgCXqKZm",
+      "Min Agave Versions": [
+        "v3.1.0"
+      ],
+      "Min FD Versions": [
+        "v0.806.30102"
+      ],
+      "Min Jito Versions": [
+        "v3.1.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0334"
+      ],
+      "Testnet Epoch": 906,
+      "Title": "SIMD-0334: Fix alt_bn128_pairing Syscall Length Check"
     },
     {
       "Description": null,
@@ -4709,6 +4709,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "490"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
     }
   ]
 }
