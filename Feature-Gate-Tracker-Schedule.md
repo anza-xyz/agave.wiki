@@ -22,12 +22,12 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | v0.811.30108 | v3.1.7 | 928 |  | SIMD-0444: Relax program data account check in migration | febo |
+| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v0.811.30108 | v3.1.7 | 930 |  | SIMD-0266: Efficient Token program | febo |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v0.811.30108 | v3.1.7 |  |  | SIMD-0266: Efficient Token program | febo |
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0 |  |  |  |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
 | 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0 |  |  |  |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0 |  |  |  |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |

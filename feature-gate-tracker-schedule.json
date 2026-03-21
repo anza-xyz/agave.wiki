@@ -4399,9 +4399,7 @@
       ],
       "Testnet Epoch": 928,
       "Title": "SIMD-0444: Relax program data account check in migration"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4421,9 +4419,11 @@
       "SIMDs": [
         "0266"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 930,
       "Title": "SIMD-0266: Efficient Token program"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
