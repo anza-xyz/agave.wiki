@@ -4375,12 +4375,10 @@
       ],
       "Testnet Epoch": 915,
       "Title": "SIMD-0083: Relax intrabatch account locks"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1043,
       "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
       "Min Agave Versions": [
         "v3.1.7"
@@ -4399,7 +4397,9 @@
       ],
       "Testnet Epoch": 928,
       "Title": "SIMD-0444: Relax program data account check in migration"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
