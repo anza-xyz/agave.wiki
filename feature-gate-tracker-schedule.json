@@ -4581,28 +4581,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
       "Min Agave Versions": [
         "v4.0.0"
@@ -4691,7 +4669,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "ptrXWLkSDMZZmZN8GAT6W5yW4EvYByfw6cRRHbXwQNS",
+      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
       "Min Agave Versions": [
         "v4.0.0"
       ],
@@ -4702,13 +4680,13 @@
         ""
       ],
       "Owners": [
-        "febo"
+        "AshwinSekar"
       ],
       "SIMDs": [
-        "0449"
+        "0357"
       ],
       "Testnet Epoch": "",
-      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
     },
     {
       "Description": null,
