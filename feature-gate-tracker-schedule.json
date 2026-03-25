@@ -4285,9 +4285,7 @@
       ],
       "Testnet Epoch": 907,
       "Title": "SIMD-0194: Deprecate rent exemption threshold"
-    }
-  ],
-  "Pending Mainnet Beta Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": 1029,
@@ -4309,7 +4307,9 @@
       ],
       "Testnet Epoch": 909,
       "Title": "SIMD-0332: Reduce ChaCha rounds for Turbine from 20 to 8"
-    },
+    }
+  ],
+  "Pending Mainnet Beta Activation": [
     {
       "Description": null,
       "Devnet Epoch": 1033,
