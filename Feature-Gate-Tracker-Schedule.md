@@ -17,11 +17,11 @@ The version floor is the current minimum supported software version for a cluste
 | 5xXZc66h4UdB6Yq7FzdBxBiRAFMMScMLwHxk2QZDaNZL | 0321  | v3.1.0 | v0.806.30102 | v3.1.0 | 911 | 1034 | SIMD-0321: Instruction Data Pointer in VM Register 2 | buffalojoec |
 | 4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99 | 0083  | v3.1.7 | v0.811.30108 | v3.1.7 | 915 | 1036 | SIMD-0083: Relax intrabatch account locks | 2501babe |
 | rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | v0.811.30108 | v3.1.7 | 928 | 1043 | SIMD-0444: Relax program data account check in migration | febo |
+| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v0.811.30108 | v3.1.7 | 930 | 1044 | SIMD-0266: Efficient Token program | febo |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v0.811.30108 | v3.1.7 | 930 |  | SIMD-0266: Efficient Token program | febo |
 
 
 ### Pending Testnet Activation

@@ -4397,12 +4397,10 @@
       ],
       "Testnet Epoch": 928,
       "Title": "SIMD-0444: Relax program data account check in migration"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1044,
       "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
       "Min Agave Versions": [
         "v3.1.7"
@@ -4423,6 +4421,7 @@
       "Title": "SIMD-0266: Efficient Token program"
     }
   ],
+  "Pending Devnet Activation": null,
   "Pending Testnet Activation": [
     {
       "Description": null,
