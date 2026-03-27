@@ -4431,7 +4431,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4453,7 +4453,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4475,7 +4475,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4497,7 +4497,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4519,7 +4519,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4541,7 +4541,7 @@
         "v4.0.0-beta.2"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4563,7 +4563,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4585,7 +4585,7 @@
         "v4.0.0-beta.0"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4607,7 +4607,7 @@
         "v4.0.0-beta.3"
       ],
       "Min FD Versions": [
-        ""
+        "v0.903.40004"
       ],
       "Min Jito Versions": [
         ""
@@ -4620,6 +4620,72 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0249"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
+      "Min Agave Versions": [
+        "v4.0.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "490"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
     },
     {
       "Description": null,
@@ -4642,72 +4708,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0340 validate chained block id"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0249"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0249: Delay Commission Updates"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
-      "Min Agave Versions": [
-        "v4.0.0-beta.3"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "SIMDs": [
-        "490"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
     }
   ]
 }
