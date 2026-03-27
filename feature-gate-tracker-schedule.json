@@ -4536,28 +4536,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
-      "Min Agave Versions": [
-        "v4.0.0-beta.2"
-      ],
-      "Min FD Versions": [
-        "v0.902.40002"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0388"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4576,6 +4554,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Min FD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0388"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0388: BLS12-381 syscalls"
     },
     {
       "Description": null,

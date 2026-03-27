@@ -32,8 +32,8 @@ The version floor is the current minimum supported software version for a cluste
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | v0.902.40002 |  |  |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 | bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | v0.902.40002 |  |  |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.0 | v0.902.40002 |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |
-| b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v0.902.40002 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0-beta.0 | v0.902.40002 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
+| b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v0.902.40002 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | v0.902.40002 |  |  |  | Re-enables zk-elgamal-proof program | samkim-crypto |
 | shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0-beta.3 | v0.903.40004 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v0.903.40004 |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
