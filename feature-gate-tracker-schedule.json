@@ -4426,28 +4426,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v0.902.40002"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "tao-stones"
-      ],
-      "SIMDs": [
-        "0458"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4466,6 +4444,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "tao-stones"
+      ],
+      "SIMDs": [
+        "0458"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
     },
     {
       "Description": null,
