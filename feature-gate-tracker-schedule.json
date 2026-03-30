@@ -4421,8 +4421,7 @@
       "Title": "SIMD-0266: Efficient Token program"
     }
   ],
-  "Pending Devnet Activation": null,
-  "Pending Testnet Activation": [
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4442,9 +4441,11 @@
       "SIMDs": [
         "0312"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 935,
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
