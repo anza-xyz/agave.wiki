@@ -36,6 +36,6 @@ The version floor is the current minimum supported software version for a cluste
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v0.902.40002 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0-beta.3 | v0.903.40004 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v0.903.40004 |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
-| VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA | 0357  | v4.0.0-beta.0 | v0.903.40004 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
+| VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.TBD | v0.903.40004 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | v0.903.40004 |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
 | vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.TBD |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |

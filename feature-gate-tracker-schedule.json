@@ -4647,9 +4647,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
       "Min Agave Versions": [
-        "v4.0.0-beta.0"
+        "v4.0.0-beta.TBD"
       ],
       "Min FD Versions": [
         "v0.903.40004"
