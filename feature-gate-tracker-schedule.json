@@ -4471,6 +4471,28 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": "",
+      "Title": "Re-enables zk-elgamal-proof program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4577,28 +4599,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v0.902.40002"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Testnet Epoch": "",
-      "Title": "Re-enables zk-elgamal-proof program"
     },
     {
       "Description": null,
