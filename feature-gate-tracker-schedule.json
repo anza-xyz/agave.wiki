@@ -4537,6 +4537,28 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "0.1"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0249"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4603,31 +4625,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "0.1"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0249"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0249: Delay Commission Updates"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
       "Min Agave Versions": [
-        "TBD"
+        "v4.0.0-beta.6"
       ],
       "Min FD Versions": [
         "0.1"
@@ -4671,7 +4671,7 @@
       "Devnet Epoch": null,
       "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
       "Min Agave Versions": [
-        "TBD"
+        "v4.0.0-beta.6"
       ],
       "Min FD Versions": [
         "0.1"
