@@ -4537,28 +4537,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "0.1"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "LucasSte"
-      ],
-      "SIMDs": [
-        "0406"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0406: Maximum instruction accounts"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4647,7 +4625,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "VATtb1DepUwdPh5bFVasdtkbeDNsftZSRzr2aKpKWJA",
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
       "Min Agave Versions": [
         "TBD"
       ],
