@@ -4465,9 +4465,7 @@
       ],
       "Testnet Epoch": 936,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4487,9 +4485,11 @@
       "SIMDs": [
         ""
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 937,
       "Title": "Re-enables zk-elgamal-proof program"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
