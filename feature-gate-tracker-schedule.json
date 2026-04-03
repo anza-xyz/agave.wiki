@@ -4329,9 +4329,7 @@
       ],
       "Testnet Epoch": 910,
       "Title": "SIMD-0185: Vote Account V4"
-    }
-  ],
-  "Pending Mainnet Beta Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": 1034,
@@ -4353,7 +4351,9 @@
       ],
       "Testnet Epoch": 911,
       "Title": "SIMD-0321: Instruction Data Pointer in VM Register 2"
-    },
+    }
+  ],
+  "Pending Mainnet Beta Activation": [
     {
       "Description": "Remove the constraint that transaction entries cannot contain conflicting transactions.",
       "Devnet Epoch": 1036,
