@@ -23,12 +23,12 @@ The version floor is the current minimum supported software version for a cluste
 | 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0-beta.0 | 0.1 |  | 935 |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0-beta.0 | 0.1 |  | 936 |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | 0.1 |  | 937 |  | Re-enables zk-elgamal-proof program | samkim-crypto |
+| bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | 0.1 |  | 938 |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 | bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
 | 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
