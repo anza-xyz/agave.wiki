@@ -4691,6 +4691,30 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        "0.1"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0178",
+        "0189",
+        "0377"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
       "Min Agave Versions": [
         "v4.0.0-beta.0"

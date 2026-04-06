@@ -37,6 +37,7 @@ The version floor is the current minimum supported software version for a cluste
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 |  |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
 | vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
+| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | 0.1 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | 0.1 |  |  |  | Account Data Direct Mapping | Lichtso |
