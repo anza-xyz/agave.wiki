@@ -4537,6 +4537,50 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Min FD Versions": [
+        "0.1"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0388"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0388: BLS12-381 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
+      "Min Agave Versions": [
+        "v4.0.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "0.1"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "490"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4581,50 +4625,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
-      "Min Agave Versions": [
-        "v4.0.0-beta.2"
-      ],
-      "Min FD Versions": [
-        "0.1"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0388"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU",
-      "Min Agave Versions": [
-        "v4.0.0-beta.3"
-      ],
-      "Min FD Versions": [
-        "0.1"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "ksn6"
-      ],
-      "SIMDs": [
-        "0337"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
       "Min Agave Versions": [
         "v4.0.0-beta.6"
@@ -4647,7 +4647,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
+      "Feature ID": "shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU",
       "Min Agave Versions": [
         "v4.0.0-beta.3"
       ],
@@ -4658,13 +4658,13 @@
         ""
       ],
       "Owners": [
-        "2501babe"
+        "ksn6"
       ],
       "SIMDs": [
-        "490"
+        "0337"
       ],
       "Testnet Epoch": "",
-      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
     },
     {
       "Description": null,
