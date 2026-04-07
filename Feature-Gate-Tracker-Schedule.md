@@ -35,7 +35,7 @@ The version floor is the current minimum supported software version for a cluste
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | 0.1 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0-beta.3 | 0.1 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
-| STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 |  |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
+| STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | 0.1 |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
 | vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
 | 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | 0.1 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
