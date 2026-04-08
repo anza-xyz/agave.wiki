@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 4WeHX6QoXCCwqbSFgi6dxnB6QsPo6YApaNTH7P4MLQ99 | 0083  | v3.1.7 | 0.1 | v3.1.7 | 915 | 1036 | SIMD-0083: Relax intrabatch account locks | 2501babe |
 | rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | 0.1 | v3.1.7 | 928 | 1043 | SIMD-0444: Relax program data account check in migration | febo |
 | ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | 0.1 | v3.1.7 | 930 | 1044 | SIMD-0266: Efficient Token program | febo |
 
