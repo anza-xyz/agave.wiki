@@ -13,30 +13,30 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | 0.1 | v3.1.7 | 928 | 1043 | SIMD-0444: Relax program data account check in migration | febo |
-| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | 0.1 | v3.1.7 | 930 | 1044 | SIMD-0266: Efficient Token program | febo |
+| rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h | 0444  | v3.1.7 | v1.0 | v3.1.7 | 928 | 1043 | SIMD-0444: Relax program data account check in migration | febo |
+| ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP | 0266  | v3.1.7 | v1.0 | v3.1.7 | 930 | 1044 | SIMD-0266: Efficient Token program | febo |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0-beta.0 | 0.1 |  | 935 |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
-| 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0-beta.0 | 0.1 |  | 936 |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
-| zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | 0.1 |  | 937 |  | Re-enables zk-elgamal-proof program | samkim-crypto |
-| bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | 0.1 |  | 938 |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
-| bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | 0.1 |  | 939 |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
+| 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0-beta.0 | v1.0 |  | 935 |  | SIMD-0312: CreateAccountAllowPrefund | joncinque |
+| 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0-beta.0 | v1.0 |  | 936 |  | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
+| zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | v1.0 |  | 937 |  | Re-enables zk-elgamal-proof program | samkim-crypto |
+| bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | v1.0 |  | 938 |  | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
+| bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | v1.0 |  | 939 |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | 0.1 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
-| STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | 0.1 |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
-| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
-| 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
-| VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
-| shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0-beta.3 | 0.1 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
-| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | 0.1 |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
-| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | 0.1 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
-| EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
-| 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | 0.1 |  |  |  | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
-| CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | 0.1 |  |  |  | Account Data Direct Mapping | Lichtso |
+| b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v1.0 |  |  |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
+| STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | v1.0 |  |  |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
+| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0249: Delay Commission Updates | joncinque |
+| 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
+| VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.6 |  |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
+| shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU | 0337  | v4.0.0-beta.3 | v1.0 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | ksn6 |
+| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
+| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
+| EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
+| 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
+| CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v1.0 |  |  |  | Account Data Direct Mapping | Lichtso |
