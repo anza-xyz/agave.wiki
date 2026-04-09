@@ -4649,10 +4649,10 @@
       "Devnet Epoch": null,
       "Feature ID": "shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU",
       "Min Agave Versions": [
-        "v4.0.0-beta.3"
+        "v4.0.0-beta.7"
       ],
       "Min FD Versions": [
-        "v1.0"
+        ""
       ],
       "Min Jito Versions": [
         ""
