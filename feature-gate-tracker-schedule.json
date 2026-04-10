@@ -4419,12 +4419,10 @@
       ],
       "Testnet Epoch": 930,
       "Title": "SIMD-0266: Efficient Token program"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4443,7 +4441,9 @@
       ],
       "Testnet Epoch": 935,
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4647,7 +4647,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "shredXP8xLjJWp1AWh3gAFsFn4GSH1vohhCMDHw5koU",
+      "Feature ID": "dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os",
       "Min Agave Versions": [
         "v4.0.0-beta.7"
       ],
