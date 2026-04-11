@@ -4531,9 +4531,7 @@
       ],
       "Testnet Epoch": 939,
       "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4553,9 +4551,11 @@
       "SIMDs": [
         "0388"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 941,
       "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
