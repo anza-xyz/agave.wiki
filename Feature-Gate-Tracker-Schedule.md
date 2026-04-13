@@ -35,7 +35,7 @@ The version floor is the current minimum supported software version for a cluste
 | 2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq | 0387  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.0.0-beta.6 |  |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os | 0337  | v4.0.0-beta.7 |  |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
-| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
+| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 |  |  |  |  | SIMD-0340 validate chained block id | AshwinSekar |
 | 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
