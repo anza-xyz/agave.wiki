@@ -4441,12 +4441,10 @@
       ],
       "Testnet Epoch": 935,
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1054,
       "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4465,7 +4463,9 @@
       ],
       "Testnet Epoch": 936,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
