@@ -4575,9 +4575,7 @@
       ],
       "Testnet Epoch": 942,
       "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4597,9 +4595,11 @@
       "SIMDs": [
         "0249"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 943,
       "Title": "SIMD-0249: Delay Commission Updates"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
