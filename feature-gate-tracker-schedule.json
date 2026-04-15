@@ -4625,28 +4625,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
-      "Min Agave Versions": [
-        "v4.0.0-beta.6"
-      ],
-      "Min FD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os",
       "Min Agave Versions": [
         "v4.0.0-beta.7"
@@ -4687,6 +4665,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0340 validate chained block id"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
     },
     {
       "Description": null,
