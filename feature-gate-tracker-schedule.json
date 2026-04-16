@@ -4463,12 +4463,10 @@
       ],
       "Testnet Epoch": 936,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1055,
       "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4487,7 +4485,9 @@
       ],
       "Testnet Epoch": 937,
       "Title": "Re-enables zk-elgamal-proof program"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
