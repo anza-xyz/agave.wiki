@@ -4603,50 +4603,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "2uxQgtKa2ECHGs67Zdj7dgmzn2w9HiqhdcedwCWfYzzq",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0387"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os",
-      "Min Agave Versions": [
-        "v4.0.0-beta.7"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0337"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
       "Min Agave Versions": [
         "v4.0.0-beta.6"
@@ -4669,12 +4625,12 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Feature ID": "dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os",
       "Min Agave Versions": [
-        "v4.0.0-beta.6"
+        "v4.0.0-beta.7"
       ],
       "Min FD Versions": [
-        ""
+        "v1.0"
       ],
       "Min Jito Versions": [
         ""
@@ -4683,10 +4639,10 @@
         "AshwinSekar"
       ],
       "SIMDs": [
-        "0357"
+        "0337"
       ],
       "Testnet Epoch": "",
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
     },
     {
       "Description": null,
