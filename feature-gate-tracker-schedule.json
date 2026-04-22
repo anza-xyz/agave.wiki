@@ -4507,12 +4507,10 @@
       ],
       "Testnet Epoch": 938,
       "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1058,
       "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4531,7 +4529,9 @@
       ],
       "Testnet Epoch": 939,
       "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,

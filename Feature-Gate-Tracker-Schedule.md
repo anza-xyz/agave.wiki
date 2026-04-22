@@ -18,11 +18,11 @@ The version floor is the current minimum supported software version for a cluste
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0-beta.0 | v1.0 |  | 936 | 1054 | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | v1.0 |  | 937 | 1055 | Re-enables zk-elgamal-proof program | samkim-crypto |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | v1.0 |  | 938 | 1056 | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
+| bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | v1.0 |  | 939 | 1058 | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | v1.0 |  | 939 |  | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v1.0 |  | 941 |  | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
 | STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | v1.0 |  | 942 |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v1.0 |  | 943 |  | SIMD-0249: Delay Commission Updates | joncinque |
