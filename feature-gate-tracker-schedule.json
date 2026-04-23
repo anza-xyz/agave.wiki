@@ -4529,12 +4529,10 @@
       ],
       "Testnet Epoch": 939,
       "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1059,
       "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
       "Min Agave Versions": [
         "v4.0.0-beta.2"
@@ -4553,7 +4551,9 @@
       ],
       "Testnet Epoch": 941,
       "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
