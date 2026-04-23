@@ -28,12 +28,12 @@ The version floor is the current minimum supported software version for a cluste
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v1.0 |  | 943 |  | SIMD-0249: Delay Commission Updates | joncinque |
 | vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 |  | 945 |  | SIMD-0340 validate chained block id | AshwinSekar |
 | dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os | 0337  | v4.0.0-beta.7 | v1.0 |  | 946 |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
+| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 |  | 947 |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 |  |  |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 |  |  |  | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v1.0 |  |  |  | Account Data Direct Mapping | Lichtso |
