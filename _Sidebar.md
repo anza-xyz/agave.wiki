@@ -15,5 +15,6 @@
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
   * [v4.0 Release Schedule](v4.0-Release-Schedule)
+  * [v4.1 Release Schedule](v4.1-Release-Schedule)
 * **Restart Instructions**
   * [2026-04-23 Testnet Restart](https://docs.google.com/document/d/e/2PACX-1vRRRZipSm5CcZzWD4kTBS8G5VWAY4c9a51TWFShNlVllVs3rRkX-XsIAeXPS7cRVtuJDn2DBJTS3fZ8/pub)
