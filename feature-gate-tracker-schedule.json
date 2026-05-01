@@ -4623,28 +4623,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os",
-      "Min Agave Versions": [
-        "v4.0.0-beta.7"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0337"
-      ],
-      "Testnet Epoch": 946,
-      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC",
       "Min Agave Versions": [
         "v4.0.0"

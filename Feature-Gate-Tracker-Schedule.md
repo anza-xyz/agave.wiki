@@ -27,7 +27,6 @@ The version floor is the current minimum supported software version for a cluste
 | STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk | 490  | v4.0.0-beta.3 | v1.0 |  | 942 |  | SIMD-0490: Upgrade BPF Stake Program to v5.0.0 | 2501babe |
 | 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v1.0 |  | 943 |  | SIMD-0249: Delay Commission Updates | joncinque |
 | vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 |  | 945 |  | SIMD-0340 validate chained block id | AshwinSekar |
-| dcomRRWHXP1FVWPqi9Mm4oxJhF4ehC795SvAtUdA9os | 0337  | v4.0.0-beta.7 | v1.0 |  | 946 |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 |  | 947 |  | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 
 
