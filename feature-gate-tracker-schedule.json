@@ -4595,12 +4595,10 @@
       ],
       "Testnet Epoch": 943,
       "Title": "SIMD-0249: Delay Commission Updates"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1067,
       "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
       "Min Agave Versions": [
         "v4.0.0-beta.6"
@@ -4619,7 +4617,9 @@
       ],
       "Testnet Epoch": 945,
       "Title": "SIMD-0340 validate chained block id"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
