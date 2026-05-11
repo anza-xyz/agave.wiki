@@ -4643,12 +4643,10 @@
       ],
       "Testnet Epoch": 947,
       "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 956,
       "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4667,7 +4665,9 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
