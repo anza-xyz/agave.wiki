@@ -4395,9 +4395,7 @@
       ],
       "Testnet Epoch": 928,
       "Title": "SIMD-0444: Relax program data account check in migration"
-    }
-  ],
-  "Pending Mainnet Beta Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": 1044,
@@ -4419,7 +4417,9 @@
       ],
       "Testnet Epoch": 930,
       "Title": "SIMD-0266: Efficient Token program"
-    },
+    }
+  ],
+  "Pending Mainnet Beta Activation": [
     {
       "Description": null,
       "Devnet Epoch": 1052,
