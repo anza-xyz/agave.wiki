@@ -4646,6 +4646,28 @@
   "Pending Devnet Activation": [
     {
       "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0460"
+      ],
+      "Testnet Epoch": 957,
+      "Title": "SIMD-0460: Virtual Address Space Adjustments"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 956,
       "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
       "Min Agave Versions": [
@@ -4668,28 +4690,6 @@
     }
   ],
   "Pending Testnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0460"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0460: Virtual Address Space Adjustments"
-    },
     {
       "Description": null,
       "Devnet Epoch": null,
