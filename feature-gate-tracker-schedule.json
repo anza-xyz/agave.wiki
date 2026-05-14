@@ -4132,7 +4132,7 @@
         "0186"
       ],
       "Testnet Epoch": 869,
-      "Title": "Feature Gate: Loaded Transaction Data Size Specification"
+      "Title": "SIMD-0186: Loaded Transaction Data Size Specification"
     },
     {
       "Description": "Restricts nonce transactions to use only statically included accounts.",
@@ -4641,6 +4641,28 @@
       ],
       "Testnet Epoch": 947,
       "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1070,
+      "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0459"
+      ],
+      "Testnet Epoch": 956,
+      "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
     }
   ],
   "Pending Devnet Activation": [
@@ -4668,30 +4690,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 956,
-      "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0459"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
-    }
-  ],
-  "Pending Testnet Activation": [
-    {
-      "Description": null,
       "Devnet Epoch": null,
       "Feature ID": "CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE",
       "Min Agave Versions": [
@@ -4709,8 +4707,9 @@
       "SIMDs": [
         ""
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 958,
       "Title": "Account Data Direct Mapping"
     }
-  ]
+  ],
+  "Pending Testnet Activation": null
 }
