@@ -4711,5 +4711,204 @@
       "Title": "Account Data Direct Mapping"
     }
   ],
-  "Pending Testnet Activation": null
+  "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0387"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
+      "Min Agave Versions": [
+        "v4.0.0-beta.7"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "LucasSte"
+      ],
+      "SIMDs": [
+        "0406"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0406: Maximum instruction accounts"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0500"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0431"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0431: Loader V3 minimum extend program size"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0512"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0512: SHA512 Syscall"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0291"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0291: Commission rate in basis points"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0337"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    }
+  ]
 }
