@@ -4663,12 +4663,10 @@
       ],
       "Testnet Epoch": 956,
       "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1073,
       "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4687,7 +4685,9 @@
       ],
       "Testnet Epoch": 957,
       "Title": "SIMD-0460: Virtual Address Space Adjustments"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
