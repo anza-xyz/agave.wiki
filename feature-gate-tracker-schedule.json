@@ -4685,12 +4685,10 @@
       ],
       "Testnet Epoch": 957,
       "Title": "SIMD-0460: Virtual Address Space Adjustments"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1074,
       "Feature ID": "CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE",
       "Min Agave Versions": [
         "v4.0.0-beta.0"
@@ -4711,6 +4709,7 @@
       "Title": "Account Data Direct Mapping"
     }
   ],
+  "Pending Devnet Activation": null,
   "Pending Testnet Activation": [
     {
       "Description": null,
