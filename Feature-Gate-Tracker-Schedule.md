@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331 | 0312  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 935 | 1052 | SIMD-0312: CreateAccountAllowPrefund | joncinque |
 | 2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a | 0458  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 936 | 1054 | SIMD-0458: Stop use static SimpleVote transaction cost | tao-stones |
 | zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 937 | 1055 | Re-enables zk-elgamal-proof program | samkim-crypto |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 938 | 1056 | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
