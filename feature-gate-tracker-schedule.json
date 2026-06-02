@@ -4439,9 +4439,7 @@
       ],
       "Testnet Epoch": 935,
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
-    }
-  ],
-  "Pending Mainnet Beta Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": 1054,
@@ -4463,7 +4461,9 @@
       ],
       "Testnet Epoch": 936,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
-    },
+    }
+  ],
+  "Pending Mainnet Beta Activation": [
     {
       "Description": null,
       "Devnet Epoch": 1055,
