@@ -28,12 +28,12 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
+| AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |
 | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | 0500  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | Lichtso |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
