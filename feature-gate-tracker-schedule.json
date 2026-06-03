@@ -4437,7 +4437,7 @@
       "SIMDs": [
         "0312"
       ],
-      "Testnet Epoch": 935,
+      "Testnet Epoch": 954,
       "Title": "SIMD-0312: CreateAccountAllowPrefund"
     },
     {
@@ -4459,7 +4459,7 @@
       "SIMDs": [
         "0458"
       ],
-      "Testnet Epoch": 936,
+      "Testnet Epoch": 954,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
     }
   ],
