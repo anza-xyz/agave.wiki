@@ -4275,9 +4275,7 @@
       "Min Jito Versions": [
         "v3.1.0"
       ],
-      "Owners": [
-        "deanmlittle"
-      ],
+      "Owners": [],
       "SIMDs": [
         "0194"
       ],
@@ -4812,7 +4810,7 @@
         ""
       ],
       "Owners": [
-        "samkim-crypto"
+        "deanmlittle"
       ],
       "SIMDs": [
         "0512"
