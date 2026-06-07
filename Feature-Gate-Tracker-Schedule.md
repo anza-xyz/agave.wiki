@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN |   | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 937 | 1055 | Re-enables zk-elgamal-proof program | samkim-crypto |
 | bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM | 0284  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 938 | 1056 | SIMD-0284: Add little-endian compatibility for alt_bn128 | samkim-crypto |
 | bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH | 0302  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 939 | 1058 | SIMD-0302: Add alt_bn128 G2 syscalls | samkim-crypto |
 | b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ | 0388  | v4.0.0-beta.2 | v1.0 | v4.0.0-beta.2 | 941 | 1059 | SIMD-0388: BLS12-381 syscalls | samkim-crypto |
@@ -29,12 +28,12 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
 | AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
+| 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  | 970 |  | SIMD-0406: Maximum instruction accounts | LucasSte |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  |  |  | SIMD-0406: Maximum instruction accounts | LucasSte |
 | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | 0500  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | Lichtso |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0512: SHA512 Syscall | deanmlittle |
