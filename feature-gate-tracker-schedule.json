@@ -4416,50 +4416,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1055,
-      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Testnet Epoch": 937,
-      "Title": "Re-enables zk-elgamal-proof program"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1056,
-      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0284"
-      ],
-      "Testnet Epoch": 938,
-      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
@@ -4482,6 +4438,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1056,
+      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0284"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1054,
       "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
       "Min Agave Versions": [
@@ -4501,6 +4479,28 @@
       ],
       "Testnet Epoch": 954,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1055,
+      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 954,
+      "Title": "Re-enables zk-elgamal-proof program"
     }
   ],
   "Pending Mainnet Beta Activation": [
