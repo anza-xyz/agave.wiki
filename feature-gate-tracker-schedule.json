@@ -4438,6 +4438,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1058,
+      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0302"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1056,
       "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
       "Min Agave Versions": [
@@ -4504,28 +4526,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1058,
-      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0302"
-      ],
-      "Testnet Epoch": 939,
-      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1059,
@@ -4771,9 +4771,7 @@
       ],
       "Testnet Epoch": 971,
       "Title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4793,9 +4791,11 @@
       "SIMDs": [
         "0431"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 972,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
