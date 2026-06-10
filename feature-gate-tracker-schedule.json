@@ -4706,7 +4706,7 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1084,
       "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
       "Min Agave Versions": [
         "v4.1.0-beta.0"

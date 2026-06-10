@@ -21,7 +21,7 @@ The version floor is the current minimum supported software version for a cluste
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 956 | 1070 | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
-| AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 |  | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
+| AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 | 1084 | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
