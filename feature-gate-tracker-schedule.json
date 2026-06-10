@@ -4703,9 +4703,7 @@
       ],
       "Testnet Epoch": 958,
       "Title": "Account Data Direct Mapping"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4727,7 +4725,9 @@
       ],
       "Testnet Epoch": 968,
       "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
