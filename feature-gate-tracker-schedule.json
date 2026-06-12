@@ -4793,9 +4793,7 @@
       ],
       "Testnet Epoch": 972,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4815,9 +4813,11 @@
       "SIMDs": [
         "0512"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 973,
       "Title": "SIMD-0512: SHA512 Syscall"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
