@@ -90,11 +90,11 @@ expected_bank_hash = "14Ev1zNXpm95UHYYbACwao8Xt4W9ziQ2PVL64iusnGg1"
 
 ### Step 6: Restart validator and wait for supermajority
 
-The restarted validator will load the snapshot for slot TODO and wait for 80% of stake to come online before resuming normal block production/validation.
+The restarted validator will load the snapshot for slot 415524281 and wait for 80% of stake to come online before resuming normal block production/validation.
 
 If running Agave, look for the following periodic log message to confirm the node is waiting:
 ```
-Waiting for 80% of activated stake at slot TODO to be in gossip...
+Waiting for 80% of activated stake at slot 415524281 to be in gossip...
 ```
 
 Stake participation can be tracked by running the following command:
