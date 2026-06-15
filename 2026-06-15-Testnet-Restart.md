@@ -29,8 +29,8 @@ agave-ledger-tool blockstore latest-optimistic-slots \
 
 The expected output is:
 ```
-Slot: OC_SLOT_TODO
-Bank hash: OC_SLOT_HASH_TODO
+Slot: 415524280
+Bank hash: 4Ao99roVzaBoqp2U3bqET9Arh4ACn1Jwf6GVuwpXQDp5
 ```
 
 ### Step 3: Create restart snapshot
@@ -48,8 +48,8 @@ agave-ledger-tool create-snapshot \
   s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh \
   Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj \
 --enable-capitalization-change \
---hard-fork OC_SLOT_PLUS1_TODO \
--- OC_SLOT_TODO $SNAPSHOTS_DIR
+--hard-fork 415524281 \
+-- 415524280 $SNAPSHOTS_DIR
 ```
 ### Step 4: Verify created snapshot
 
