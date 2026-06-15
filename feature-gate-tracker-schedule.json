@@ -4815,9 +4815,7 @@
       ],
       "Testnet Epoch": 973,
       "Title": "SIMD-0512: SHA512 Syscall"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4837,9 +4835,11 @@
       "SIMDs": [
         "0291"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 974,
       "Title": "SIMD-0291: Commission rate in basis points"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
