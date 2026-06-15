@@ -4905,6 +4905,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
+      "Min Agave Versions": [
+        "v4.0.2 / v4.1.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-340: Encompassing check for validate chained block ID"
     }
   ]
 }

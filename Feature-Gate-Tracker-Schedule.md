@@ -38,3 +38,4 @@ The version floor is the current minimum supported software version for a cluste
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | 0449  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
+| vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA | 0340  | v4.0.2 / v4.1.0-beta.3 | v1.0 |  |  |  | SIMD-340: Encompassing check for validate chained block ID | AshwinSekar |
