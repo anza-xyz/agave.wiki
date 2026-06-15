@@ -41,7 +41,12 @@ agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
 --deactivate-feature-gate \
-  ...
+  AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo \
+  6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC \
+  B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g \
+  YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 \
+  s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh \
+  Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj \
 --enable-capitalization-change \
 --hard-fork OC_SLOT_PLUS1_TODO \
 -- OC_SLOT_TODO $SNAPSHOTS_DIR
