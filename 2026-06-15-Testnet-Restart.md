@@ -55,16 +55,16 @@ agave-ledger-tool create-snapshot \
 
 The output from the previous step should include the following at (or near) the end:
 ```
-Successfully created snapshot for ...
+Successfully created snapshot for slot ...
 Capitalization change: ...
 Shred version: ...
 ```
 
 The values should match the following
 ```
-Slot: TODO
-Hash: TODO
-Shred version: TODO
+Slot: 415524281
+Hash: 14Ev1zNXpm95UHYYbACwao8Xt4W9ziQ2PVL64iusnGg1
+Shred version: 1516
 ```
 
 ### Step 5: Update validator configuration
@@ -74,18 +74,18 @@ Perform the following client specific configuration
 #### Agave
 Add these arguments to your validator startup script:
 ```
---wait-for-supermajority TODO \
---expected-shred-version TODO \
---expected-bank-hash TODO \
+--wait-for-supermajority 415524281 \
+--expected-shred-version 1516 \
+--expected-bank-hash 14Ev1zNXpm95UHYYbACwao8Xt4W9ziQ2PVL64iusnGg1 \
 ```
 
 #### Frankendancer
 
 Add these parameters into `[consensus]` section of the configuration file:
 ```
-expected_shred_version = TODO
-wait_for_supermajority_at_slot = TODO
-expected_bank_hash = "TODO"
+expected_shred_version = 1516
+wait_for_supermajority_at_slot = 415524281
+expected_bank_hash = "14Ev1zNXpm95UHYYbACwao8Xt4W9ziQ2PVL64iusnGg1"
 ```
 
 ### Step 6: Restart validator and wait for supermajority
