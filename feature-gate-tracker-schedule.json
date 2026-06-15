@@ -4416,28 +4416,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1059,
-      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
-      "Min Agave Versions": [
-        "v4.0.0-beta.2"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.2"
-      ],
-      "Owners": [
-        "samkim-crypto"
-      ],
-      "SIMDs": [
-        "0388"
-      ],
-      "Testnet Epoch": 941,
-      "Title": "SIMD-0388: BLS12-381 syscalls"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
@@ -4501,6 +4479,28 @@
       ],
       "Testnet Epoch": 954,
       "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1059,
+      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0388"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0388: BLS12-381 syscalls"
     },
     {
       "Description": null,
