@@ -1,3 +1,8 @@
+## Edit
+As of June 15, 2026 21:00 UTC Testnet is back online. The instructions below are no longer relevant. Nodes that haven't yet joined the cluster will need to update their shred version, download a snapshot, and start normally:
+
+    --expected-shred-version 1516 \
+
 ## Summary
 As previously announced on [Discord](https://discord.com/channels/428295358100013066/594138785558691840/1515004122322042930), Testnet was intentionally halted on June 15, 2026 around 10:00 UTC as part of routine stabilization process. The following instructions are provided to operators in order to participate in the cluster restart.
 
