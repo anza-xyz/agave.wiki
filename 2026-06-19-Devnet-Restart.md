@@ -1,5 +1,5 @@
 ## Edit
-Block production has resumed on Devnet. If you did not participate in the cluster restart, just restart your node with the new shred version:
+Block production has resumed on Devnet. If you did not participate in the cluster restart, you should update your shred version and download a new snapshot:
 ```
 --expected-shred-version 7016
 ```
