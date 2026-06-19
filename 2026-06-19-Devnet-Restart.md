@@ -1,3 +1,9 @@
+## Edit
+Block production has resumed on Devnet. If you did not participate in the cluster restart, just restart your node with the new shred version:
+```
+--expected-shred-version 7016
+```
+
 ## Summary
 As previously announced on [Discord](https://discord.com/channels/428295358100013066/749059399875690557/1517400724802244689), Devnet was intentionally halted on June 19, 2026 around 16:00 UTC to deactivate two features. The following instructions are provided to operators in order to participate in the cluster restart.
 
