@@ -21,7 +21,6 @@ The version floor is the current minimum supported software version for a cluste
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
 | AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 | 1084 | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  | 970 | 1085 | SIMD-0406: Maximum instruction accounts | LucasSte |
-| B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | 0500  | v4.1.0-beta.0 | v1.0 |  | 971 | 1088 | SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | Lichtso |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
@@ -29,12 +28,12 @@ The version floor is the current minimum supported software version for a cluste
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  | 972 |  | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  | 973 |  | SIMD-0512: SHA512 Syscall | deanmlittle |
 | Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v1.0 |  | 974 |  | SIMD-0291: Commission rate in basis points | buffalojoec |
+| vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA | 0340  | v4.0.2 / v4.1.0-beta.3 | v1.0 |  | 977 |  | SIMD-340: Encompassing check for validate chained block ID | AshwinSekar |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA | 0340  | v4.0.2 / v4.1.0-beta.3 | v1.0 |  |  |  | SIMD-340: Encompassing check for validate chained block ID | AshwinSekar |
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | 0449  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
