@@ -4438,6 +4438,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1066,
+      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0249"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1058,
       "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
       "Min Agave Versions": [
@@ -4572,28 +4594,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1066,
-      "Feature ID": "76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0249"
-      ],
-      "Testnet Epoch": 943,
-      "Title": "SIMD-0249: Delay Commission Updates"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1067,
       "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
       "Min Agave Versions": [
@@ -4611,7 +4611,7 @@
       "SIMDs": [
         "0340"
       ],
-      "Testnet Epoch": 945,
+      "Testnet Epoch": 954,
       "Title": "SIMD-0340 validate chained block id"
     },
     {
@@ -4635,7 +4635,7 @@
         "0189",
         "0377"
       ],
-      "Testnet Epoch": 947,
+      "Testnet Epoch": 954,
       "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
     },
     {

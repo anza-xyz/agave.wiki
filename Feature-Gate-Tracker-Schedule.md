@@ -13,9 +13,8 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| 76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B | 0249  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 943 | 1066 | SIMD-0249: Delay Commission Updates | joncinque |
-| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 | v4.0.0-beta.6 | 945 | 1067 | SIMD-0340 validate chained block id | AshwinSekar |
-| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 | v4.0.0 | 947 | 1069 | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
+| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 | v4.0.0-beta.6 | 954 | 1067 | SIMD-0340 validate chained block id | AshwinSekar |
+| 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 | v4.0.0 | 954 | 1069 | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 956 | 1070 | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
