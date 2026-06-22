@@ -4747,12 +4747,10 @@
       ],
       "Testnet Epoch": 970,
       "Title": "SIMD-0406: Maximum instruction accounts"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1090,
       "Feature ID": "YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5",
       "Min Agave Versions": [
         "v4.1.0-beta.0"
@@ -4771,7 +4769,9 @@
       ],
       "Testnet Epoch": 972,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4883,6 +4883,28 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD",
+      "Min Agave Versions": [
+        "v4.1.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "0186"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0186 Amendment: Define fee-only semantics"
     },
     {
       "Description": null,
