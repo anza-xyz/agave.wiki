@@ -4837,9 +4837,7 @@
       ],
       "Testnet Epoch": 977,
       "Title": "SIMD-340: Encompassing check for validate chained block ID"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4859,9 +4857,11 @@
       "SIMDs": [
         "0337"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 978,
       "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
