@@ -4769,6 +4769,28 @@
       ],
       "Testnet Epoch": 972,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1091,
+      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
+      "Min Agave Versions": [
+        "v4.0.2 / v4.1.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-340: Encompassing check for validate chained block ID"
     }
   ],
   "Pending Devnet Activation": [
@@ -4815,28 +4837,6 @@
       ],
       "Testnet Epoch": 974,
       "Title": "SIMD-0291: Commission rate in basis points"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
-      "Min Agave Versions": [
-        "v4.0.2 / v4.1.0-beta.3"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0340"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-340: Encompassing check for validate chained block ID"
     },
     {
       "Description": null,
