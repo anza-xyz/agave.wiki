@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ | 0340  | v4.0.0-beta.6 | v1.0 | v4.0.0-beta.6 | 954 | 1067 | SIMD-0340 validate chained block id | AshwinSekar |
 | 5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC | 0178, 0189, 0377  | v4.0.0 | v1.0 | v4.0.0 | 954 | 1069 | SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs | Lichtso |
 | EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF | 0459  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 956 | 1070 | SIMD-0459: Syscall Parameter Address Restrictions | Lichtso |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
@@ -21,7 +20,6 @@ The version floor is the current minimum supported software version for a cluste
 | AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 | 1084 | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  | 970 | 1085 | SIMD-0406: Maximum instruction accounts | LucasSte |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  | 972 | 1090 | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
-| vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA | 0340  | v4.0.2 / v4.1.0-beta.3 | v1.0 |  | 977 | 1091 | SIMD-340: Encompassing check for validate chained block ID | AshwinSekar |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
@@ -29,11 +27,11 @@ The version floor is the current minimum supported software version for a cluste
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  | 973 |  | SIMD-0512: SHA512 Syscall | deanmlittle |
 | Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v1.0 |  | 974 |  | SIMD-0291: Commission rate in basis points | buffalojoec |
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v1.0 |  | 978 |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
+| VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  | 979 |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD | 0186  | v4.1.0-beta.1 | v1.0 |  |  |  | SIMD-0186 Amendment: Define fee-only semantics | 2501babe |
 | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | 0449  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |

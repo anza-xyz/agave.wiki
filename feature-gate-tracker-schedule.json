@@ -4416,6 +4416,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1067,
+      "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0340 validate chained block id"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
@@ -4589,21 +4611,19 @@
       ],
       "Testnet Epoch": 955,
       "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
-    }
-  ],
-  "Pending Mainnet Beta Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": 1067,
-      "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
+      "Devnet Epoch": 1091,
+      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
       "Min Agave Versions": [
-        "v4.0.0-beta.6"
+        "v4.0.2 / v4.1.0-beta.3"
       ],
       "Min FD Versions": [
         "v1.0"
       ],
       "Min Jito Versions": [
-        "v4.0.0-beta.6"
+        ""
       ],
       "Owners": [
         "AshwinSekar"
@@ -4611,9 +4631,11 @@
       "SIMDs": [
         "0340"
       ],
-      "Testnet Epoch": 954,
-      "Title": "SIMD-0340 validate chained block id"
-    },
+      "Testnet Epoch": 977,
+      "Title": "SIMD-340: Encompassing check for validate chained block ID"
+    }
+  ],
+  "Pending Mainnet Beta Activation": [
     {
       "Description": null,
       "Devnet Epoch": 1069,
@@ -4769,28 +4791,6 @@
       ],
       "Testnet Epoch": 972,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1091,
-      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
-      "Min Agave Versions": [
-        "v4.0.2 / v4.1.0-beta.3"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0340"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-340: Encompassing check for validate chained block ID"
     }
   ],
   "Pending Devnet Activation": [
@@ -4859,9 +4859,7 @@
       ],
       "Testnet Epoch": 978,
       "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4881,9 +4879,11 @@
       "SIMDs": [
         "0357"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 979,
       "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
