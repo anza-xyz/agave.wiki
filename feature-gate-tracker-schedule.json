@@ -4416,28 +4416,6 @@
     },
     {
       "Description": null,
-      "Devnet Epoch": 1067,
-      "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
-      "Min Agave Versions": [
-        "v4.0.0-beta.6"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.6"
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0340"
-      ],
-      "Testnet Epoch": 954,
-      "Title": "SIMD-0340 validate chained block id"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
@@ -4479,6 +4457,28 @@
       ],
       "Testnet Epoch": 954,
       "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1067,
+      "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0340 validate chained block id"
     },
     {
       "Description": null,
