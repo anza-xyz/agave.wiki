@@ -20,11 +20,11 @@ The version floor is the current minimum supported software version for a cluste
 | AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v1.0 |  | 968 | 1084 | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  | 970 | 1085 | SIMD-0406: Maximum instruction accounts | LucasSte |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  | 972 | 1090 | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
+| s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  | 973 | 1092 | SIMD-0512: SHA512 Syscall | deanmlittle |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  | 973 |  | SIMD-0512: SHA512 Syscall | deanmlittle |
 | Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v1.0 |  | 974 |  | SIMD-0291: Commission rate in basis points | buffalojoec |
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v1.0 |  | 978 |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  | 979 |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
