@@ -4416,6 +4416,30 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1069,
+      "Feature ID": "5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC",
+      "Min Agave Versions": [
+        "v4.0.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0178",
+        "0189",
+        "0377"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1052,
       "Feature ID": "6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331",
       "Min Agave Versions": [
@@ -4638,30 +4662,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1069,
-      "Feature ID": "5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC",
-      "Min Agave Versions": [
-        "v4.0.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0178",
-        "0189",
-        "0377"
-      ],
-      "Testnet Epoch": 954,
-      "Title": "SIMD-0178/0189/0377: Enables deployment and execution of SBPFv3 programs"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1070,
       "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
       "Min Agave Versions": [
@@ -4881,9 +4881,7 @@
       ],
       "Testnet Epoch": 979,
       "Title": "SIMD-0357: Alpenglow VAT implementation"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4903,9 +4901,11 @@
       "SIMDs": [
         "0186"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 980,
       "Title": "SIMD-0186 Amendment: Define fee-only semantics"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
