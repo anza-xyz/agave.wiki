@@ -4813,12 +4813,10 @@
       ],
       "Testnet Epoch": 973,
       "Title": "SIMD-0512: SHA512 Syscall"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1093,
       "Feature ID": "Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj",
       "Min Agave Versions": [
         "v4.1.0-beta.0"
@@ -4837,7 +4835,9 @@
       ],
       "Testnet Epoch": 974,
       "Title": "SIMD-0291: Commission rate in basis points"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4903,9 +4903,7 @@
       ],
       "Testnet Epoch": 980,
       "Title": "SIMD-0186 Amendment: Define fee-only semantics"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -4925,8 +4923,9 @@
       "SIMDs": [
         "0449"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 981,
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
-  ]
+  ],
+  "Pending Testnet Activation": null
 }

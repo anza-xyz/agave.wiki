@@ -20,17 +20,17 @@ The version floor is the current minimum supported software version for a cluste
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v1.0 |  | 970 | 1085 | SIMD-0406: Maximum instruction accounts | LucasSte |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v1.0 |  | 972 | 1090 | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v1.0 |  | 973 | 1092 | SIMD-0512: SHA512 Syscall | deanmlittle |
+| Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v1.0 |  | 974 | 1093 | SIMD-0291: Commission rate in basis points | buffalojoec |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v1.0 |  | 974 |  | SIMD-0291: Commission rate in basis points | buffalojoec |
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v1.0 |  | 978 |  | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v1.0 |  | 979 |  | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD | 0186  | v4.1.0-beta.1 | v1.0 |  | 980 |  | SIMD-0186 Amendment: Define fee-only semantics | 2501babe |
+| ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | 0449  | v4.1.0-beta.0 | v1.0 |  | 981 |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|------------|--------------|---------|--------|-------------|-------|
-| ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | 0449  | v4.1.0-beta.0 | v1.0 |  |  |  | SIMD-0449: Direct Account Pointers in Program Input | febo |
