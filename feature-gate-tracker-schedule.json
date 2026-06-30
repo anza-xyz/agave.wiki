@@ -4638,6 +4638,28 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1070,
+      "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0459"
+      ],
+      "Testnet Epoch": 956,
+      "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1091,
       "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
       "Min Agave Versions": [
@@ -4660,28 +4682,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1070,
-      "Feature ID": "EDGMC5kxFxGk4ixsNkGt8bW7QL5hDMXnbwaZvYMwNfzF",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0459"
-      ],
-      "Testnet Epoch": 956,
-      "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1073,
@@ -4835,12 +4835,10 @@
       ],
       "Testnet Epoch": 974,
       "Title": "SIMD-0291: Commission rate in basis points"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1095,
       "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
       "Min Agave Versions": [
         "v4.1.0-beta.0"
@@ -4859,7 +4857,9 @@
       ],
       "Testnet Epoch": 978,
       "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
