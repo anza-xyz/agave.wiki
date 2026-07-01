@@ -13,14 +13,14 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
-| 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
-| CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
 | AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo | 0387  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1084 | SIMD-0387: BLS Pubkey Management in Vote Account | buffalojoec |
 | 6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC | 0406  | v4.0.0-beta.7 | v0.905.40007 |v1.0 |  | 977 | 1085 | SIMD-0406: Maximum instruction accounts | LucasSte |
 | YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5 | 0431  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1090 | SIMD-0431: Loader V3 minimum extend program size | buffalojoec |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | SIMD-0512: SHA512 Syscall | deanmlittle |
 | Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj | 0291  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1093 | SIMD-0291: Commission rate in basis points | buffalojoec |
 | disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 978 | 1095 | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
+| 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
+| CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
 
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
