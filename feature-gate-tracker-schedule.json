@@ -5650,5 +5650,31 @@
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
-  "Pending Testnet Activation": null
+  "Pending Testnet Activation": [
+    {
+      "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
+      "Devnet Epoch": null,
+      "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
+      "Min Agave Versions": [
+        "v3.0.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.709.30000"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0286"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0286: Raise Block Limits to 100M CU"
+    }
+  ]
 }

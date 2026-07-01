@@ -33,3 +33,4 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
+| P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | v0.709.30000 |v1.0 |  |  |  | SIMD-0286: Raise Block Limits to 100M CU | bw-solana |
