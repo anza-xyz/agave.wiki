@@ -5444,7 +5444,7 @@
       "SIMDs": [
         "0387"
       ],
-      "Testnet Epoch": 968,
+      "Testnet Epoch": 977,
       "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
     },
     {
@@ -5469,7 +5469,7 @@
       "SIMDs": [
         "0406"
       ],
-      "Testnet Epoch": 970,
+      "Testnet Epoch": 977,
       "Title": "SIMD-0406: Maximum instruction accounts"
     },
     {
@@ -5494,7 +5494,7 @@
       "SIMDs": [
         "0431"
       ],
-      "Testnet Epoch": 972,
+      "Testnet Epoch": 977,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
     },
     {
@@ -5519,7 +5519,7 @@
       "SIMDs": [
         "0512"
       ],
-      "Testnet Epoch": 973,
+      "Testnet Epoch": 977,
       "Title": "SIMD-0512: SHA512 Syscall"
     },
     {
@@ -5544,7 +5544,7 @@
       "SIMDs": [
         "0291"
       ],
-      "Testnet Epoch": 974,
+      "Testnet Epoch": 977,
       "Title": "SIMD-0291: Commission rate in basis points"
     },
     {
