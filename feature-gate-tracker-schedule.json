@@ -5524,6 +5524,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1096,
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": 979,
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1073,
       "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
       "Min Agave Versions": [
@@ -5574,31 +5599,6 @@
     }
   ],
   "Pending Devnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": 979,
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
     {
       "Description": null,
       "Devnet Epoch": null,
