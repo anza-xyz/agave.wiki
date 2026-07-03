@@ -5648,9 +5648,7 @@
       ],
       "Testnet Epoch": 981,
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
       "Devnet Epoch": null,
@@ -5673,8 +5671,9 @@
       "SIMDs": [
         "0286"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 983,
       "Title": "SIMD-0286: Raise Block Limits to 100M CU"
     }
-  ]
+  ],
+  "Pending Testnet Activation": null
 }
