@@ -5172,6 +5172,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1084,
+      "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0387"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1044,
       "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
       "Min Agave Versions": [
@@ -5374,31 +5399,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1084,
-      "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0387"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1085,
       "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
       "Min Agave Versions": [
@@ -5574,6 +5574,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1099,
+      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": 981,
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1073,
       "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
       "Min Agave Versions": [
@@ -5624,31 +5649,6 @@
     }
   ],
   "Pending Devnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0449"
-      ],
-      "Testnet Epoch": 981,
-      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
-    },
     {
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
       "Devnet Epoch": null,
