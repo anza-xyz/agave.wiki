@@ -5646,12 +5646,10 @@
       ],
       "Testnet Epoch": 958,
       "Title": "Account Data Direct Mapping"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1100,
       "Feature ID": "P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz",
       "Min Agave Versions": [
         "v3.0.0"
@@ -5675,5 +5673,6 @@
       "Title": "SIMD-0286: Raise Block Limits to 100M CU"
     }
   ],
+  "Pending Devnet Activation": null,
   "Pending Testnet Activation": null
 }
