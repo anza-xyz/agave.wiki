@@ -2,31 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1085,
-      "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
-      "Min Agave Versions": [
-        "v4.0.0-beta.7"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.905.40007"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "LucasSte"
-      ],
-      "SIMDs": [
-        "0406"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-0406: Maximum instruction accounts"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -1600,6 +1575,31 @@
       ],
       "Testnet Epoch": 954,
       "Title": "SIMD-0249: Delay Commission Updates"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1085,
+      "Feature ID": "6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC",
+      "Min Agave Versions": [
+        "v4.0.0-beta.7"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.905.40007"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "LucasSte"
+      ],
+      "SIMDs": [
+        "0406"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0406: Maximum instruction accounts"
     },
     {
       "Description": null,
@@ -5397,6 +5397,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1090,
+      "Feature ID": "YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0431"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0431: Loader V3 minimum extend program size"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1091,
       "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
       "Min Agave Versions": [
@@ -5422,31 +5447,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1090,
-      "Feature ID": "YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0431"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-0431: Loader V3 minimum extend program size"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1092,
