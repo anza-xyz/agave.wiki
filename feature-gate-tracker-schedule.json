@@ -5674,5 +5674,106 @@
     }
   ],
   "Pending Devnet Activation": null,
-  "Pending Testnet Activation": null
+  "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "iBRL5RuWhw4yqaAZu96RUULHckHTZAoe2b77qaV38JZ",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0525: Reduce Slot Time to 350ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0525: Reduce Slot Time to 250ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0525: Reduce Slot Time to 200ms"
+    }
+  ]
 }
