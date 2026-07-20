@@ -2,56 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1093,
-      "Feature ID": "Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0291"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-0291: Commission rate in basis points"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1095,
-      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0337"
-      ],
-      "Testnet Epoch": 978,
-      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5247,6 +5197,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1093,
+      "Feature ID": "Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0291"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0291: Commission rate in basis points"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1084,
       "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
       "Min Agave Versions": [
@@ -5369,6 +5344,31 @@
       ],
       "Testnet Epoch": 954,
       "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1095,
+      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0337"
+      ],
+      "Testnet Epoch": 978,
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
     },
     {
       "Description": null,
