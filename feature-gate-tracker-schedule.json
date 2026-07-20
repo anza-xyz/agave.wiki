@@ -27,6 +27,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1095,
+      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0337"
+      ],
+      "Testnet Epoch": 978,
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5472,31 +5497,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1095,
-      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0337"
-      ],
-      "Testnet Epoch": 978,
-      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1096,

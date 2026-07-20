@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
-| disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe | 0337  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 978 | 1095 | SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules | AshwinSekar |
 | VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ | 0357  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 979 | 1096 | SIMD-0357: Alpenglow VAT implementation | AshwinSekar |
 | LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD | 0186  | v4.1.0-beta.1 | v0.1001.40101 |v1.0 |  | 980 | 1098 | SIMD-0186 Amendment: Define fee-only semantics | 2501babe |
 | P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | v0.709.30000 |v1.0 |  | 983 | 1100 | SIMD-0286: Raise Block Limits to 100M CU | bw-solana |
