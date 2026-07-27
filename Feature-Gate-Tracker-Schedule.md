@@ -13,7 +13,6 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Mainnet Beta Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
-| LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD | 0186  | v4.1.0-beta.1 | v0.1001.40101 |v1.0 |  | 980 | 1098 | SIMD-0186 Amendment: Define fee-only semantics | 2501babe |
 | P1BCUMpAC7V2GRBRiJCNUgpMyWZhoqt3LKo712ePqsz | 0286  | v3.0.0 | v0.709.30000 |v1.0 |  | 983 | 1100 | SIMD-0286: Raise Block Limits to 100M CU | bw-solana |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | SIMD-0512: SHA512 Syscall | deanmlittle |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |

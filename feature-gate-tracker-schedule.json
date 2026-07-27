@@ -2,31 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1096,
-      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0357"
-      ],
-      "Testnet Epoch": 979,
-      "Title": "SIMD-0357: Alpenglow VAT implementation"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5447,6 +5422,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1096,
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": 979,
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1065,
       "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
       "Min Agave Versions": [
@@ -5497,6 +5497,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1098,
+      "Feature ID": "LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD",
+      "Min Agave Versions": [
+        "v4.1.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "0186"
+      ],
+      "Testnet Epoch": 980,
+      "Title": "SIMD-0186 Amendment: Define fee-only semantics"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1091,
       "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
       "Min Agave Versions": [
@@ -5522,31 +5547,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1098,
-      "Feature ID": "LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD",
-      "Min Agave Versions": [
-        "v4.1.0-beta.1"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "SIMDs": [
-        "0186"
-      ],
-      "Testnet Epoch": 980,
-      "Title": "SIMD-0186 Amendment: Define fee-only semantics"
-    },
     {
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
       "Devnet Epoch": 1100,
