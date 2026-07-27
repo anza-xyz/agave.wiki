@@ -11,6 +11,7 @@
   * [Debugging Consensus Failures](Debugging-Consensus-Failures)
   * [Incremental Snapshots](Incremental-Snapshots)
   * [Snapshot Guide](Snapshot-Guide)
+  * [Conformance Testing](Conformance-Testing)
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
