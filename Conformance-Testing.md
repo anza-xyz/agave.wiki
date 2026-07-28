@@ -37,3 +37,51 @@ The table below details each vector entrypoint and its associated coverage.
 | `sol_compat_vm_serialize_execute_v1` | Serialize an instruction's program input parameters into VM memory; reports the serialized-memory hash, input memory regions, and per-account metadata. | `solana-program-runtime` |
 | `sol_compat_vm_syscall_execute_v1` | Set up an sBPF VM and invoke a single syscall, checking memory mapping, CU consumption, and post-syscall effects. | `solana-syscalls`, `solana-program-runtime`, `solana-sbpf` |
 | `sol_compat_elf_loader_v1` | Load and verify an sBPF program ELF under a program-runtime environment; reports rodata hash, entry PC, text section layout, and call destinations. | `solana-sbpf`, `solana-syscalls` |
+
+The rest of this section walks through running fixtures for one entrypoint,
+using the ELF loader (`sol_compat_elf_loader_v1`) as the worked example. The same
+steps apply to every entrypoint — only the category name changes.
+
+### Getting the Test Vectors
+
+Fixtures live in the
+[test-vectors](https://github.com/firedancer-io/test-vectors) repository, grouped
+by entrypoint into per-category directories (`elf_loader/`, `instr/`, `txn/`,
+...), each with a `fixtures/` directory of `.fix` files. A `.fix` is a
+Protobuf-encoded `<Category>Fixture` holding the recorded input and expected
+output for a single entrypoint invocation.
+
+Until fixtures are published as release tarballs, clone the repository and point
+a runner directly at the relevant `<category>/fixtures/` directory:
+
+```bash
+git clone https://github.com/firedancer-io/test-vectors.git
+```
+
+### Running the Vectors
+
+Each entrypoint has a runner binary in the `solana-svm-conformance` crate
+(`dev-bins` workspace), named `test_exec_<category>` — here,
+`test_exec_elf_loader`. It decodes each `.fix`, runs it through Agave, and
+compares the result against the expected output.
+
+Build the desired runner:
+
+```bash
+cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance
+```
+
+Run it against its fixtures:
+
+```bash
+dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix
+```
+
+Each fixture prints `OK: <file>` or `FAIL: <file>` (with the expected and actual
+effects on failure); the process exits with the number of failures, so `0` means
+every vector passed. For the tally alone:
+
+```bash
+dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix \
+  | grep -c '^OK:'
+```
