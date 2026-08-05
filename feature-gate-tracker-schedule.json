@@ -5673,8 +5673,7 @@
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
-  "Pending Devnet Activation": null,
-  "Pending Testnet Activation": [
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -5697,9 +5696,11 @@
       "SIMDs": [
         "0525"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1000,
       "Title": "SIMD-0525: Reduce Slot Time to 350ms"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
