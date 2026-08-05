@@ -85,3 +85,95 @@ every vector passed. For the tally alone:
 dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix \
   | grep -c '^OK:'
 ```
+
+## Debugging Mismatches with solana-conformance
+
+[solana-conformance](https://github.com/firedancer-io/solfuzz/tree/main/solana-conformance)
+is a CLI for running fixtures against one or more clients and diffing the
+results. It is the main tool for debugging conformance mismatches.
+
+Setup instructions live in the
+[solfuzz wiki](https://github.com/firedancer-io/solfuzz/wiki/Debugging-Fuzz-Mismatches).
+Note: the solfuzz repository is currently private, so the link requires access.
+
+### Building the Agave Target
+
+solana-conformance does not run Agave code directly. It loads a shared object
+(`.so`) that exports the `sol_compat_*` entrypoints.
+
+Build it from this repository:
+
+```bash
+cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --lib
+```
+
+This produces `dev-bins/target/debug/libsolana_svm_conformance.so`.
+
+### Usage Examples
+
+Set a variable to keep the commands short:
+
+```bash
+AGAVE_SO=dev-bins/target/debug/libsolana_svm_conformance.so
+```
+
+**Check fixtures against their expected output.** Each `.fix` file embeds the
+expected effects. `run-fixtures` executes the input and diffs the result
+against them:
+
+```bash
+solana-conformance run-fixtures -i test-vectors/instr/fixtures/system -t $AGAVE_SO -o results
+```
+
+A summary line reports the counts, e.g. `Results: 7400 passed, 0 failed, 0 skipped`.
+
+**Inspect a fixture.** Decode it into readable text:
+
+```bash
+solana-conformance decode-protobufs -i <fixture or dir> -o decoded
+```
+
+**Execute a fixture and print its effects.** Best for one fixture or a small
+directory. This is also how you see log output (e.g. `eprintln!`) from the
+target:
+
+```bash
+solana-conformance execute -i <fixture or dir> -t $AGAVE_SO
+```
+
+Pass `-n` to hide the effects and only show logs.
+
+**Diff two clients.** `run-tests` runs each fixture through a reference target
+(`-s`) and one or more test targets (`-t`), then diffs the outputs:
+
+```bash
+solana-conformance run-tests -i <fixture or dir> \
+  -s $AGAVE_SO \
+  -t <firedancer>/build/native/clang/lib/libfd_exec_sol_compat.so \
+  -o results
+```
+
+Each target's effects are written under `results/`, one text file per target:
+
+```bash
+diff results/libsolana_svm_conformance.so.txt results/libfd_exec_sol_compat.so.txt
+```
+
+### Debugging a Failing Fixture
+
+The general loop:
+
+1. Run `run-fixtures` (or `run-tests`) to find failing fixtures.
+2. Re-run on a single failing `.fix` — `-i` accepts one file.
+3. Run `execute` against your target to see its effects.
+4. Add debug prints (e.g. `eprintln!`) to the Agave code in question.
+5. Rebuild the `.so` and re-run `execute`.
+6. Repeat until the divergence has been identified.
+
+Tips:
+
+- `run-tests` hides target stderr. Use `execute` to see your log output.
+- `-l 2` raises the target log level. Firedancer's `FD_LOG_NOTICE` /
+  `FD_LOG_WARNING` prints only show at `-l 2` or lower. The default (`-l 5`)
+  hides them.
+- `-d` runs single-threaded, which is easier to follow while debugging.
