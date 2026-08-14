@@ -14,6 +14,7 @@ The version floor is the current minimum supported software version for a cluste
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
 | iBRL5RuWhw4yqaAZu96RUULHckHTZAoe2b77qaV38JZ | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1000 | 1115 | SIMD-0525: Reduce Slot Time to 350ms | bw-solana |
+| iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1002 | 1118 | SIMD-0525: Reduce Slot Time to 300ms | bw-solana |
 | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | 0512  | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | SIMD-0512: SHA512 Syscall | deanmlittle |
 | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | 0460  | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | SIMD-0460: Virtual Address Space Adjustments | Lichtso |
 | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE |   | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 958 | 1074 | Account Data Direct Mapping | Lichtso |
@@ -22,11 +23,10 @@ The version floor is the current minimum supported software version for a cluste
 ### Pending Devnet Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
-| iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1002 |  | SIMD-0525: Reduce Slot Time to 300ms | bw-solana |
+| iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1004 |  | SIMD-0525: Reduce Slot Time to 250ms | bw-solana |
 
 
 ### Pending Testnet Activation
 | Key | SIMD | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Description | Owner |
 |-----|------|---------------|-------------|------------|--------------|---------|--------|-------------|-------|
-| iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  |  |  | SIMD-0525: Reduce Slot Time to 250ms | bw-solana |
 | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | 0525  | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  |  |  | SIMD-0525: Reduce Slot Time to 200ms | bw-solana |
