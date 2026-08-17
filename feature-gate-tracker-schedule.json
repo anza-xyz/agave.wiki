@@ -5748,9 +5748,7 @@
       ],
       "Testnet Epoch": 1004,
       "Title": "SIMD-0525: Reduce Slot Time to 250ms"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -5773,8 +5771,9 @@
       "SIMDs": [
         "0525"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1006,
       "Title": "SIMD-0525: Reduce Slot Time to 200ms"
     }
-  ]
+  ],
+  "Pending Testnet Activation": null
 }
