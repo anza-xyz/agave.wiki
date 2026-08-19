@@ -34,4 +34,4 @@ The version floor is the current minimum supported software version for a cluste
 | SIMD-0437-1: Set lamports per byte to 6333 | 4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC | v4.2.0-beta.1 | v0.1102.40201 |v26.08.0 |  |  |  | igor56D |
 | SIMD-0232: Custom Commission Collector | 3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  |  |  | joncinque |
 | SIMD-0437-2: Set lamports per byte to 5080 | 61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81 | v4.2.0-beta.1 | v0.1102.40201 |v26.08.0 |  |  |  | igor56D |
-| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.0-beta.0 |  |v26.08.0 |  |  |  | apfitzge |
+| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.0-beta.0 | v0.1106.40201 |v26.08.0 |  |  |  | apfitzge |
