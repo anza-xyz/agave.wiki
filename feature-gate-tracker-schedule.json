@@ -5775,5 +5775,31 @@
       "Title": "SIMD-0525: Reduce Slot Time to 200ms"
     }
   ],
-  "Pending Testnet Activation": null
+  "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
+      "Min Agave Versions": [
+        "v4.2.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0392"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
+    }
+  ]
 }
