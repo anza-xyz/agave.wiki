@@ -5800,6 +5800,106 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-1: Set lamports per byte to 6333"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0232"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0232: Custom Commission Collector"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-2: Set lamports per byte to 5080"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0385"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0385: Transaction V1"
     }
   ]
 }
