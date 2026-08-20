@@ -10,6 +10,8 @@ The version floor is the current minimum supported software version for a cluste
 
 
 ## Current Schedule
+The schedule is also available in machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/feature-gate-tracker-schedule.json
+
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
