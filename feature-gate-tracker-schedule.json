@@ -5773,6 +5773,31 @@
       ],
       "Testnet Epoch": 1006,
       "Title": "SIMD-0525: Reduce Slot Time to 200ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "grod220"
+      ],
+      "SIMDs": [
+        "0391"
+      ],
+      "Testnet Epoch": 1011,
+      "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
     }
   ],
   "Pending Testnet Activation": [
@@ -5850,31 +5875,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0385: Transaction V1"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
-      "Min Agave Versions": [
-        "v4.2.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "grod220"
-      ],
-      "SIMDs": [
-        "0391"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
     },
     {
       "Description": null,

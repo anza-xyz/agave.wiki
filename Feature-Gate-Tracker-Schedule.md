@@ -26,6 +26,7 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
 | SIMD-0525: Reduce Slot Time to 200ms | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1006 |  | bw-solana |
+| SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown) | s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  | 1011 |  | grod220 |
 
 
 ### Pending Testnet Activation
@@ -34,6 +35,5 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | SIMD-0392: Relaxation of post-execution min_balance check | BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME | v4.2.0 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
 | SIMD-0437-1: Set lamports per byte to 6333 | 4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
 | SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.0-beta.0 | v0.1106.40201 |v26.08.0 |  |  |  | apfitzge |
-| SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown) | s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  |  |  | grod220 |
 | SIMD-0232: Custom Commission Collector | 3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  |  |  | joncinque |
 | SIMD-0437-2: Set lamports per byte to 5080 | 61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81 | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
