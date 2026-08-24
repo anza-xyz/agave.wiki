@@ -4,7 +4,7 @@ The version floor is the current minimum supported software version for a cluste
 || Testnet  | Devnet   | Mainnet Beta |
 | :-----: | :------: | :------: | :----------: |
 | Current floor | Agave: v4.2.0-beta.1 <br> Frankendancer: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> Frankendancer: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> Frankendancer: v0.1102.40201 <br> Firedancer: v1.1.1 |
-| Next expected floor * |  Agave: v4.2.0 <br> Frankendancer: v0.1105.40200 | Agave: v4.2.0 <br> Frankendancer: v0.1105.40200 | Agave: v4.2.0-beta.1 <br> Frankendancer: v0.1102.40201 |
+| Next expected floor * |  Agave: v4.2.0 <br> Frankendancer: v0.1105.40200 | Agave: v4.2.0 <br> Frankendancer: v0.1105.40200 |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
