@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.2.0-beta.1 <br> FD: v26.08.0 <br> FRD: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 |
-| Next expected floor * | Agave: v4.2.0 <br> FRD: v0.1105.40200 | FD: v26.08.0 |  |
+| Current floor | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 |
+| Next expected floor * | FRD: v0.1106.40201 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -28,12 +28,12 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+| SIMD-0392: Relaxation of post-execution min_balance check | BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME | v4.2.0 | v0.1105.40200 |v26.08.0 |  | 1018 |  | igor56D |
 | SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown) | s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  | 1011 |  | grod220 |
 
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0392: Relaxation of post-execution min_balance check | BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME | v4.2.0 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
 | SIMD-0437-1: Set lamports per byte to 6333 | 4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
 | SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.0-beta.0 | v0.1106.40201 |v26.08.0 |  |  |  | apfitzge |
 | SIMD-0232: Custom Commission Collector | 3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  |  |  | joncinque |
