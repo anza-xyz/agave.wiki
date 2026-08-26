@@ -2,6 +2,31 @@
   "Fully Activated": [
     {
       "Description": null,
+      "Devnet Epoch": 1118,
+      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1002,
+      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5599,31 +5624,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1118,
-      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
-      "Min Agave Versions": [
-        "v4.2.0-beta.1"
-      ],
-      "Min FD Versions": [
-        "v1.1.1"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "SIMDs": [
-        "0525"
-      ],
-      "Testnet Epoch": 1002,
-      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1123,
       "Feature ID": "iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV",
       "Min Agave Versions": [
@@ -5777,31 +5777,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
-      "Min Agave Versions": [
-        "v4.2.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1105.40200"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "igor56D"
-      ],
-      "SIMDs": [
-        "0392"
-      ],
-      "Testnet Epoch": 1018,
-      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
       "Min Agave Versions": [
         "v4.2.0-beta.0"
@@ -5823,6 +5798,31 @@
       ],
       "Testnet Epoch": 1011,
       "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
+      "Min Agave Versions": [
+        "v4.2.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0392"
+      ],
+      "Testnet Epoch": 1018,
+      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
     }
   ],
   "Pending Testnet Activation": [

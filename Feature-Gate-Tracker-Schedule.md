@@ -17,7 +17,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0525: Reduce Slot Time to 300ms | iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1002 | 1118 | bw-solana |
 | SIMD-0525: Reduce Slot Time to 250ms | iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1004 | 1123 | bw-solana |
 | SIMD-0525: Reduce Slot Time to 200ms | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1006 | 1128 | bw-solana |
 | SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | deanmlittle |
@@ -28,8 +27,8 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0392: Relaxation of post-execution min_balance check | BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME | v4.2.0 | v0.1105.40200 |v26.08.0 |  | 1018 |  | igor56D |
 | SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown) | s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr | v4.2.0-beta.0 | v0.1102.40201 |v26.08.0 |  | 1011 |  | grod220 |
+| SIMD-0392: Relaxation of post-execution min_balance check | BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME | v4.2.0 | v0.1105.40200 |v26.08.0 |  | 1018 |  | igor56D |
 
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
