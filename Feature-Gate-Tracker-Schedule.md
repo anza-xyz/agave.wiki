@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 | Agave: v4.2.0-beta.1 <br> FD: v1.1.1 <br> FRD: v0.1102.40201 |
-| Next expected floor * | FRD: v0.1106.40201 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 |  |
+| Next expected floor * | FRD: v0.1106.40201 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
