@@ -5848,9 +5848,7 @@
       ],
       "Testnet Epoch": 1019,
       "Title": "SIMD-0437-1: Set lamports per byte to 6333"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -5873,9 +5871,11 @@
       "SIMDs": [
         "0232"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1020,
       "Title": "SIMD-0232: Custom Commission Collector"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
