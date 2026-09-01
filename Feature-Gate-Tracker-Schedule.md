@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 | Agave: v4.2.0-beta.1 <br> FD: v26.08.0 <br> FRD: v0.1102.40201 |
-| Next expected floor * | FRD: v0.1106.40201 |  | Agave: v4.2.0 <br> FRD: v0.1105.40200 |
+| Next expected floor * | Agave: v4.2.2 <br> FRD: v0.1106.40201 |  | Agave: v4.2.0 <br> FRD: v0.1105.40200 |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -34,5 +34,5 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.0-beta.0 | v0.1106.40201 |v26.08.0 |  |  |  | apfitzge |
+| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.2 | v0.1106.40201 |v26.08.0 |  |  |  | apfitzge |
 | SIMD-0437-2: Set lamports per byte to 5080 | 61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81 | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  |  |  | igor56D |
