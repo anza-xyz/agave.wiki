@@ -52,6 +52,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1132,
+      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
+      "Min Agave Versions": [
+        "v4.2.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0392"
+      ],
+      "Testnet Epoch": 1018,
+      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5649,31 +5674,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1132,
-      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
-      "Min Agave Versions": [
-        "v4.2.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1105.40200"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "igor56D"
-      ],
-      "SIMDs": [
-        "0392"
-      ],
-      "Testnet Epoch": 1018,
-      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1137,
       "Feature ID": "4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC",
       "Min Agave Versions": [
@@ -5696,6 +5696,31 @@
       ],
       "Testnet Epoch": 1019,
       "Title": "SIMD-0437-1: Set lamports per byte to 6333"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1138,
+      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0232"
+      ],
+      "Testnet Epoch": 1020,
+      "Title": "SIMD-0232: Custom Commission Collector"
     },
     {
       "Description": null,
@@ -5852,33 +5877,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
-      "Min Agave Versions": [
-        "v4.2.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0232"
-      ],
-      "Testnet Epoch": 1020,
-      "Title": "SIMD-0232: Custom Commission Collector"
-    }
-  ],
-  "Pending Testnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
       "Min Agave Versions": [
         "v4.2.2"
@@ -5898,9 +5896,11 @@
       "SIMDs": [
         "0385"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1025,
       "Title": "SIMD-0385: Transaction V1"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
