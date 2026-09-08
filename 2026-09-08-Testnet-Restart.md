@@ -66,7 +66,7 @@ Perform the following client specific configuration
 #### Agave
 Add these arguments to your validator startup script:
 ```
---wait-for-supermajority 440004501 \
+--wait-for-supermajority 440004500 \
 --expected-shred-version 45567 \
 --expected-bank-hash 6H2BY7bkpY5zMugNnKTZ1fMgZfrRDTQs1uN5HRUcBv2t \
 ```
@@ -76,7 +76,7 @@ Add these arguments to your validator startup script:
 Add these parameters into `[consensus]` section of the configuration file:
 ```
 expected_shred_version = 45567
-wait_for_supermajority_at_slot = 440004501
+wait_for_supermajority_at_slot = 440004500
 expected_bank_hash = "6H2BY7bkpY5zMugNnKTZ1fMgZfrRDTQs1uN5HRUcBv2t"
 ```
 
@@ -86,7 +86,7 @@ The restarted validator will load the snapshot for slot 440004501 and wait for 8
 
 If running Agave, look for the following periodic log message to confirm the node is waiting:
 ```
-Waiting for 80% of activated stake at slot 440004501 to be in gossip...
+Waiting for 80% of activated stake at slot 440004500 to be in gossip...
 ```
 
 Stake participation can be tracked by running the following command:
