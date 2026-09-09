@@ -2,81 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1118,
-      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
-      "Min Agave Versions": [
-        "v4.2.0-beta.1"
-      ],
-      "Min FD Versions": [
-        "v1.1.1"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "bw-solana"
-      ],
-      "SIMDs": [
-        "0525"
-      ],
-      "Testnet Epoch": 1002,
-      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1131,
-      "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
-      "Min Agave Versions": [
-        "v4.2.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "grod220"
-      ],
-      "SIMDs": [
-        "0391"
-      ],
-      "Testnet Epoch": 1011,
-      "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1132,
-      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
-      "Min Agave Versions": [
-        "v4.2.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1105.40200"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "igor56D"
-      ],
-      "SIMDs": [
-        "0392"
-      ],
-      "Testnet Epoch": 1018,
-      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5272,6 +5197,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1137,
+      "Feature ID": "4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": 1019,
+      "Title": "SIMD-0437-1: Set lamports per byte to 6333"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1058,
       "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
       "Min Agave Versions": [
@@ -5547,6 +5497,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1138,
+      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0232"
+      ],
+      "Testnet Epoch": 1020,
+      "Title": "SIMD-0232: Custom Commission Collector"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1065,
       "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
       "Min Agave Versions": [
@@ -5594,6 +5569,31 @@
       ],
       "Testnet Epoch": 977,
       "Title": "SIMD-0431: Loader V3 minimum extend program size"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1132,
+      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
+      "Min Agave Versions": [
+        "v4.2.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "igor56D"
+      ],
+      "SIMDs": [
+        "0392"
+      ],
+      "Testnet Epoch": 1018,
+      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
     },
     {
       "Description": null,
@@ -5647,6 +5647,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1118,
+      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1002,
+      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1091,
       "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
       "Min Agave Versions": [
@@ -5669,13 +5694,63 @@
       ],
       "Testnet Epoch": 977,
       "Title": "SIMD-340: Encompassing check for validate chained block ID"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1131,
+      "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "grod220"
+      ],
+      "SIMDs": [
+        "0391"
+      ],
+      "Testnet Epoch": 1011,
+      "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
     }
   ],
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1137,
-      "Feature ID": "4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC",
+      "Devnet Epoch": 1140,
+      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
+      "Min Agave Versions": [
+        "v4.2.2"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1106.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0385"
+      ],
+      "Testnet Epoch": 1025,
+      "Title": "SIMD-0385: Transaction V1"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1141,
+      "Feature ID": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
       "Min Agave Versions": [
         "v4.2.0-beta.1"
       ],
@@ -5694,33 +5769,8 @@
       "SIMDs": [
         "0437"
       ],
-      "Testnet Epoch": 1019,
-      "Title": "SIMD-0437-1: Set lamports per byte to 6333"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1138,
-      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
-      "Min Agave Versions": [
-        "v4.2.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1102.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "joncinque"
-      ],
-      "SIMDs": [
-        "0232"
-      ],
-      "Testnet Epoch": 1020,
-      "Title": "SIMD-0232: Custom Commission Collector"
+      "Testnet Epoch": 1026,
+      "Title": "SIMD-0437-2: Set lamports per byte to 5080"
     },
     {
       "Description": null,
@@ -5873,58 +5923,6 @@
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
-  "Pending Devnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
-      "Min Agave Versions": [
-        "v4.2.2"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1106.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "apfitzge"
-      ],
-      "SIMDs": [
-        "0385"
-      ],
-      "Testnet Epoch": 1025,
-      "Title": "SIMD-0385: Transaction V1"
-    }
-  ],
-  "Pending Testnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
-      "Min Agave Versions": [
-        "v4.2.0-beta.1"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1105.40200"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "igor56D"
-      ],
-      "SIMDs": [
-        "0437"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0437-2: Set lamports per byte to 5080"
-    }
-  ]
+  "Pending Devnet Activation": [],
+  "Pending Testnet Activation": []
 }
