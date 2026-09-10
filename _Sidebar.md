@@ -15,7 +15,6 @@
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
 * **Schedule**
-  * [v4.2 Release Schedule](v4.2-Release-Schedule)
   * [v4.3 Release Schedule](v4.3-Release-Schedule)
 * **Restart Instructions**
   * [2026-09-08 Testnet Restart](2026-09-08-Testnet-Restart)
