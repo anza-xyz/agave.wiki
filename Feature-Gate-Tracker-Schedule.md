@@ -17,8 +17,8 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.2 | v0.1106.40201 |v26.08.0 |  | 1025 | 1140 | apfitzge |
 | SIMD-0437-2: Set lamports per byte to 5080 | 61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81 | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  | 1026 | 1141 | igor56D |
+| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.2 | v0.1106.40201 |v26.08.0 |  | 1025 | 1140 | apfitzge |
 | SIMD-0525: Reduce Slot Time to 250ms | iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1004 | 1123 | bw-solana |
 | SIMD-0525: Reduce Slot Time to 200ms | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1006 | 1128 | bw-solana |
 | SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | deanmlittle |

@@ -340,9 +340,7 @@
       "Min Jito Versions": [
         ""
       ],
-      "Owners": [
-        "tao-stones"
-      ],
+      "Owners": [],
       "SIMDs": [
         ""
       ],
@@ -1467,9 +1465,7 @@
       "Min Jito Versions": [
         "v3.1.0"
       ],
-      "Owners": [
-        "tao-stones"
-      ],
+      "Owners": [],
       "SIMDs": [
         "0160"
       ],
@@ -5386,9 +5382,7 @@
       "Min Jito Versions": [
         "v4.0.0-beta.0"
       ],
-      "Owners": [
-        "tao-stones"
-      ],
+      "Owners": [],
       "SIMDs": [
         "0458"
       ],
@@ -5724,31 +5718,6 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
-      "Devnet Epoch": 1140,
-      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
-      "Min Agave Versions": [
-        "v4.2.2"
-      ],
-      "Min FD Versions": [
-        "v26.08.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1106.40201"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "apfitzge"
-      ],
-      "SIMDs": [
-        "0385"
-      ],
-      "Testnet Epoch": 1025,
-      "Title": "SIMD-0385: Transaction V1"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 1141,
       "Feature ID": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
       "Min Agave Versions": [
@@ -5771,6 +5740,31 @@
       ],
       "Testnet Epoch": 1026,
       "Title": "SIMD-0437-2: Set lamports per byte to 5080"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1140,
+      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
+      "Min Agave Versions": [
+        "v4.2.2"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1106.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0385"
+      ],
+      "Testnet Epoch": 1025,
+      "Title": "SIMD-0385: Transaction V1"
     },
     {
       "Description": null,
