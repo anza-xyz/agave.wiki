@@ -29,6 +29,7 @@ export SNAPSHOTS_DIR=<your-snapshots-path>
 
 The latest recommended software versions are as follows:
 - Agave: v4.3.0-rc.0
+- Firedancer: v26.09.2
 - Frankendancer: v0.1202.40302
 
 ### Step 1: Stop the validator process if you have not already done so
@@ -118,6 +119,26 @@ Add these arguments to your validator startup script:
 ```
 
 `--wait-for-supermajority 440004500` is required. Besides gating the restart, it is what triggers the automatic discard of the slots left over from the September 9 attempt.
+
+#### Firedancer
+
+Remove any stale snapshots, then modify the `config.toml`:
+
+```
+[consensus]
+    expected_shred_version = 4457
+    wait_for_supermajority_with_bank_hash = "8goR7im7b3ZzQLWSNQymoZN1HhciXTEMqi1botrXra8x"
+    wait_for_vote_to_start_leader = false
+[snapshots]
+    incremental_snapshots = false
+    [snapshots.sources]
+        servers = [ ] # list of http(s) addresses to download, optional
+        [snapshots.sources.gossip]
+            allow_any = false
+            allow_list = [ ] # list of pubkeys to download, optional
+```
+
+**Important:** current Firedancer does NOT treat stale wait-for-supermajority config as a no-op. Post-Restart, revert the changes to the config.toml (keeping expected_shred_version). This can be done while the validator is running. Future release(s) will not require this cleanup step.
 
 #### Frankendancer
 
