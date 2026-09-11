@@ -1,6 +1,6 @@
 ## Summary
 
-Testnet was intentionally halted on September 8, 2026 around 10:00 UTC as part of the routine stabilization process. The restart attempted on September 9 did not succeed: the cluster resumed block production but never advanced the root past slot 440004500.
+Testnet was intentionally halted on September 8, 2026 around 10:00 UTC as part of the routine stabilization process. The restart attempted on September 9 did not succeed as the cluster was unable to finalize a block past the restart slot of 440004500
 
 The restart slot is unchanged at 440004500, but the hard fork is now registered **at** slot 440004500 rather than at 440004501. 
 This changes both the shred version and the restart bank hash, so a node that restarts with a snapshot built from the old instructions cannot join the cluster.
