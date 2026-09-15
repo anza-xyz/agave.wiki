@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.0 <br> FD: v26.08.0 <br> FRD: v0.1105.40200 |
-| Next expected floor * |  |  | Agave: v4.2.2 <br> FRD: v0.1106.40201 |
+| Current floor | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
+| Next expected floor * |  |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -17,8 +17,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0437-2: Set lamports per byte to 5080 | 61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81 | v4.2.0-beta.1 | v0.1105.40200 |v26.08.0 |  | 1026 | 1141 |  |
-| SIMD-0385: Transaction V1 | txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL | v4.2.2 | v0.1106.40201 |v26.08.0 |  | 1025 | 1140 | apfitzge |
 | SIMD-0525: Reduce Slot Time to 250ms | iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1004 | 1123 | bw-solana |
 | SIMD-0525: Reduce Slot Time to 200ms | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1006 | 1128 | bw-solana |
 | SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | deanmlittle |
