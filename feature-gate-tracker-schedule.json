@@ -5912,5 +5912,31 @@
     }
   ],
   "Pending Devnet Activation": [],
-  "Pending Testnet Activation": []
+  "Pending Testnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS",
+      "Min Agave Versions": [
+        "v4.3.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0326"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
+    }
+  ]
 }

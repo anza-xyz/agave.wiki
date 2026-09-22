@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
-| Next expected floor * |  |  |  |
+| Next expected floor * | Agave: v4.3.0 |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -30,3 +30,4 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 |  | |  |  |  | AshwinSekar |
