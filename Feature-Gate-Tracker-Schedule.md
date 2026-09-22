@@ -30,4 +30,4 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 |  | |  |  |  | AshwinSekar |
+| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  |  |  | AshwinSekar |
