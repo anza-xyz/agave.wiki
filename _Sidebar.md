@@ -14,8 +14,6 @@
   * [Conformance Testing](Conformance-Testing)
 * **Policy**
   * [Backport Guidelines](Backport-Guidelines)
-* **Schedule**
-  * [v4.3 Release Schedule](v4.3-Release-Schedule)
-  * [v4.4 Release Schedule](v4.4-Release-Schedule)
+* **[Release Schedules](Release-Schedules)**
 * **Restart Instructions**
   * [2026-09-11 Testnet Restart](2026-09-11-Testnet-Restart)
