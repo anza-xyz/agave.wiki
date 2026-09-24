@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
-| Next expected floor * | Agave: v4.3.0 |  |  |
+| Current floor | Agave: v4.3.0 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
+| Next expected floor * |  | Agave: v4.3.0 |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -26,8 +26,8 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  | 1042 |  | AshwinSekar |
 
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  |  |  | AshwinSekar |

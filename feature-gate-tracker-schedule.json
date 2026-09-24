@@ -5911,8 +5911,7 @@
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
-  "Pending Devnet Activation": [],
-  "Pending Testnet Activation": [
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -5935,8 +5934,9 @@
       "SIMDs": [
         "0326"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1042,
       "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
     }
-  ]
+  ],
+  "Pending Testnet Activation": []
 }
