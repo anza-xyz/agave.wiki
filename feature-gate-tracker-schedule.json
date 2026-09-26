@@ -5787,6 +5787,31 @@
   "Pending Mainnet Beta Activation": [
     {
       "Description": null,
+      "Devnet Epoch": 1167,
+      "Feature ID": "A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS",
+      "Min Agave Versions": [
+        "v4.3.0"
+      ],
+      "Min FD Versions": [
+        "NOT SUPPORTED"
+      ],
+      "Min FRD Versions": [
+        "NOT SUPPORTED"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0326"
+      ],
+      "Testnet Epoch": 1042,
+      "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1128,
       "Feature ID": "iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW",
       "Min Agave Versions": [
@@ -5911,32 +5936,6 @@
       "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
-  "Pending Devnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS",
-      "Min Agave Versions": [
-        "v4.3.0"
-      ],
-      "Min FD Versions": [
-        "NOT SUPPORTED"
-      ],
-      "Min FRD Versions": [
-        "NOT SUPPORTED"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "AshwinSekar"
-      ],
-      "SIMDs": [
-        "0326"
-      ],
-      "Testnet Epoch": 1042,
-      "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
-    }
-  ],
+  "Pending Devnet Activation": [],
   "Pending Testnet Activation": []
 }
