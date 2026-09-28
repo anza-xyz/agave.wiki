@@ -7,15 +7,15 @@
     },
     "next": {
       "Agave": "v4.3.0",
-      "FD": "",
-      "FRD": ""
+      "FD": "NOT SUPPORTED",
+      "FRD": "NOT SUPPORTED"
     }
   },
   "Devnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "v26.08.0",
-      "FRD": "v0.1106.40201"
+      "FD": "NOT SUPPORTED",
+      "FRD": "NOT SUPPORTED"
     },
     "next": {
       "Agave": "",
@@ -26,8 +26,8 @@
   "Testnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "v26.08.0",
-      "FRD": "v0.1106.40201"
+      "FD": "NOT SUPPORTED",
+      "FRD": "NOT SUPPORTED"
     },
     "next": {
       "Agave": "",

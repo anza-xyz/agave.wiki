@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.3.0 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.3.0 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
-| Next expected floor * |  |  | Agave: v4.3.0 |
+| Current floor | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
+| Next expected floor * |  |  | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
