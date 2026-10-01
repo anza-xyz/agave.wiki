@@ -17,8 +17,8 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  | 1042 | 1167 | AshwinSekar |
 | SIMD-0525: Reduce Slot Time to 200ms | iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW | v4.2.0-beta.1 | v0.1102.40201 |v1.1.1 |  | 1006 | 1128 | bw-solana |
+| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  | 1042 | 1167 | AshwinSekar |
 | SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | deanmlittle |
 | SIMD-0460: Virtual Address Space Adjustments | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | Lichtso |
 | Account Data Direct Mapping | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 958 | 1074 | Lichtso |
