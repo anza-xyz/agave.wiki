@@ -51,11 +51,18 @@ by entrypoint into per-category directories (`elf_loader/`, `instr/`, `txn/`,
 Protobuf-encoded `<Category>Fixture` holding the recorded input and expected
 output for a single entrypoint invocation.
 
-Until fixtures are published as release tarballs, clone the repository and point
-a runner directly at the relevant `<category>/fixtures/` directory:
+Fixtures are published as release tarballs according to each commit SHA of the
+test-vectors repository.
+
+You can see one such release here: https://github.com/firedancer-io/test-vectors/releases/tag/0074649d
+
+You are welcome to clone the repository, and we recommend `--depth 1`, but it's
+typically going to be faster to download the tarballs from the release and unpack
+them.
 
 ```bash
-git clone https://github.com/firedancer-io/test-vectors.git
+curl -fsSL -O "https://github.com/firedancer-io/test-vectors/releases/download/0074649d/elf_loader.targ.gz"
+tar -xzf elf_loader.targ.gz
 ```
 
 ### Running the Vectors
@@ -68,7 +75,7 @@ compares the result against the expected output.
 Build the desired runner:
 
 ```bash
-cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance
+cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --bin test_exec_elf_loader
 ```
 
 Run it against its fixtures:
