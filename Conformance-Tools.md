@@ -16,8 +16,6 @@ well as the necessary instructions to run them yourself.
 Thank you to the Firedancer team for spearheading this effort and enabling it
 for Agave contributions.
 
-# Tooling
-
 ## Entrypoints
 
 | Entrypoint | Responsibility | Primary Crates Exercised |
@@ -35,8 +33,7 @@ for Agave contributions.
 
 ## Vectors
 
-Fixtures live in the
-[test-vectors](https://github.com/firedancer-io/test-vectors) repository, grouped
+Fixtures live in the [test-vectors] repository, grouped
 by entrypoint into per-category directories (`elf_loader/`, `instr/`, `txn/`,
 ...), each with a `fixtures/` directory of `.fix` files. A `.fix` is a
 Protobuf-encoded `<Category>Fixture` holding the recorded input and expected
@@ -45,34 +42,15 @@ output for a single entrypoint invocation.
 Fixtures are published as release tarballs according to each commit SHA of the
 test-vectors repository.
 
-You can see one such release here: https://github.com/firedancer-io/test-vectors/releases/tag/0074649d
-
-### Running Test Vectors
-
-```bash
-curl -fsSL -O "https://github.com/firedancer-io/test-vectors/releases/download/0074649d/elf_loader.tar.gz"
-tar -xzf elf_loader.tar.gz
-```
-
-Each entrypoint has a runner binary in its respective conformance crate. It
-decodes each `.fix`, runs it through Agave, and compares the result against
-the expected output.
-
-```bash
-cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --bin test_exec_elf_loader
-dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix
-```
-
-Each fixture prints `OK: "<file>"` or `FAIL: "<file>"`.
+You can see one such release here: [0074649d][test-vectors-0074649d]
 
 ## Conformance CLI
 
-[solana-conformance](https://github.com/firedancer-io/solfuzz/tree/main/solana-conformance)
-is a CLI for running fixtures against one or more clients and diffing the
-results. It is the main tool for debugging conformance mismatches.
+[solana-conformance] is a CLI for running fixtures against one or more clients
+and diffing the results. It is the main tool for debugging conformance
+mismatches.
 
-Setup instructions live in the
-[solfuzz wiki](https://github.com/firedancer-io/solfuzz/wiki/Debugging-Fuzz-Mismatches).
+Setup instructions live in the [solfuzz wiki][solfuzz-wiki].
 Note: the solfuzz repository is currently private, so the link requires access.
 
 ### Building the Agave Target
@@ -80,79 +58,138 @@ Note: the solfuzz repository is currently private, so the link requires access.
 solana-conformance does not run Agave code directly. It loads a shared object
 (`.so`) that exports the `sol_compat_*` entrypoints.
 
-Build it from this repository:
+Each conformance crate builds its own `.so`, covering different fixture sets:
+
+| Package | Library | Fixture sets |
+|---|---|---|
+| `agave-conformance` | `libagave_conformance.so` | `block`, `cost`, `gossip`, `shred`, `txn` |
+| `solana-svm-conformance` | `libsolana_svm_conformance.so` | `elf_loader`, `instr`, `syscall`, `vm_serialization` |
+
+Build one from this repository:
 
 ```bash
-cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --lib
+./cargo stable build --release --manifest-path dev-bins/Cargo.toml -p <package> --lib
 ```
 
-This produces `dev-bins/target/debug/libsolana_svm_conformance.so`.
+This produces `dev-bins/target/release/<library>`.
 
-### Usage Examples
+### Claude Skills
 
-Set a variable to keep the commands short:
+[claude-skills] is a collection of Claude Code skills for Firedancer's
+conformance-fuzzing workflow, such as `debug-fuzz-mismatch` and
+`regenerate-test-vectors`. See its README for installation. Note: the
+repository is currently private, so the link requires access.
+
+## Workflows
+
+### Inspecting a Failed CI Run
+
+If a conformance CI job has failed, you can inspect the regression.
+
+Download the job's fixtures and run them exactly as CI does:
 
 ```bash
-AGAVE_SO=dev-bins/target/debug/libsolana_svm_conformance.so
+ci/download-test-vectors.sh txn
+ci/test-conformance.sh agave-conformance test_exec_txn fd-vectors/txn
 ```
 
-**Check fixtures against their expected output.** Each `.fix` file embeds the
-expected effects. `run-fixtures` executes the input and diffs the result
-against them:
+### Debugging a Mismatch
+
+If `ci/test-conformance.sh` is showing failures, you may need to debug them one
+at a time. Pick a failing fixture from the `FAIL:` lines in the output.
+
+Simply placing `eprintln!` throughout the code, rebuilding the target, and
+running the fixture standalone works just fine:
 
 ```bash
-solana-conformance run-fixtures -i test-vectors/instr/fixtures/system -t $AGAVE_SO -o results
+ci/test-conformance.sh agave-conformance test_exec_txn fd-vectors/txn/fixtures/<hash>.fix
 ```
 
-A summary line reports the counts, e.g. `Results: 7400 passed, 0 failed, 0 skipped`.
+However, [solana-conformance] offers some more powerful debugging tools.
 
-**Inspect a fixture.** Decode it into readable text:
+To see the transaction, accounts, and features a fixture feeds in, decode it:
 
 ```bash
-solana-conformance decode-protobufs -i <fixture or dir> -o decoded
+solana-conformance decode-protobufs -i <fixture> -o decoded
 ```
 
-**Execute a fixture and print its effects.** Best for one fixture or a small
-directory. This is also how you see log output (e.g. `eprintln!`) from the
-target:
+To see only your own prints,
+[build the Agave target](#building-the-agave-target) and `execute` the fixture
+with `-n`, which hides the effects:
 
 ```bash
-solana-conformance execute -i <fixture or dir> -t $AGAVE_SO
+solana-conformance execute -n -i <fixture> -t dev-bins/target/release/libagave_conformance.so
 ```
 
-Pass `-n` to hide the effects and only show logs.
-
-**Diff two clients.** `run-tests` runs each fixture through a reference target
-(`-s`) and one or more test targets (`-t`), then diffs the outputs:
+To step through in a debugger, build the runner with debug info and run it
+under `gdb`:
 
 ```bash
-solana-conformance run-tests -i <fixture or dir> \
-  -s $AGAVE_SO \
-  -t <firedancer>/build/native/clang/lib/libfd_exec_sol_compat.so \
-  -o results
+./cargo stable build --profile release-with-debug --manifest-path dev-bins/Cargo.toml -p agave-conformance --bin test_exec_txn
+gdb --args dev-bins/target/release-with-debug/test_exec_txn <fixture>
 ```
 
-Each target's effects are written under `results/`, one text file per target:
+To check whether your change caused a failure, compare against a `master`
+build (e.g. from a separate worktree). Give the two `.so` files different
+names, since results are written per file name:
 
 ```bash
-diff results/libsolana_svm_conformance.so.txt results/libfd_exec_sol_compat.so.txt
+cp <master-worktree>/dev-bins/target/release/libagave_conformance.so master.so
+cp dev-bins/target/release/libagave_conformance.so pr.so
+solana-conformance run-tests -i <fixture or dir> -s master.so -t pr.so -o results
+git diff --no-index results/master.so.txt results/pr.so.txt
 ```
 
-### Debugging a Failing Fixture
+Pass Firedancer's `libfd_exec_sol_compat.so` as `-t` instead to check whether
+Firedancer agrees with Agave.
 
-The general loop:
+### Regenerating Fixtures
 
-1. Run `run-fixtures` (or `run-tests`) to find failing fixtures.
-2. Re-run on a single failing `.fix` — `-i` accepts one file.
-3. Run `execute` against your target to see its effects.
-4. Add debug prints (e.g. `eprintln!`) to the Agave code in question.
-5. Rebuild the `.so` and re-run `execute`.
-6. Repeat until the divergence has been identified.
+If a failure is expected, such as an error code change or something
+unreachable, you can regenerate fixtures.
 
-Tips:
+> **Warning:** Regenerating fixtures should be rare. Fixtures are the reference
+> for correct behavior, so regenerating them rewrites what "correct" means.
+> Only do it once you've confirmed the breakage is intentional using the
+> [inspection](#inspecting-a-failed-ci-run) and
+> [debugging](#debugging-a-mismatch) workflows above.
 
-- `run-tests` hides target stderr. Use `execute` to see your log output.
-- `-l 2` raises the target log level. Firedancer's `FD_LOG_NOTICE` /
-  `FD_LOG_WARNING` prints only show at `-l 2` or lower. The default (`-l 5`)
-  hides them.
-- `-d` runs single-threaded, which is easier to follow while debugging.
+[Build the Agave target](#building-the-agave-target) from your branch, pick a
+failing fixture from the `FAIL:` lines, and regenerate it with
+[solana-conformance]. `create-fixtures` reruns the fixture's input against the
+target and records the new output:
+
+```bash
+solana-conformance create-fixtures -i fd-vectors/txn/fixtures/<hash>.fix \
+  -t dev-bins/target/release/libagave_conformance.so -o regenerated
+```
+
+`create-fixtures` deletes its output directory before writing, so never point
+`-o` at a directory you want to keep. To regenerate several fixtures at once,
+copy them into one directory and pass that to `-i` instead.
+
+Check that the regenerated fixture passes, and that only the fields you expect
+changed:
+
+```bash
+ci/test-conformance.sh agave-conformance test_exec_txn regenerated/<hash>.fix
+solana-conformance decode-protobufs -i fd-vectors/txn/fixtures/<hash>.fix -o decoded-old
+solana-conformance decode-protobufs -i regenerated/<hash>.fix -o decoded-new
+git diff --no-index decoded-old decoded-new
+```
+
+Finally, copy the regenerated fixtures over the originals in a [test-vectors]
+checkout (e.g. `cp regenerated/<hash>.fix <test-vectors>/txn/fixtures/`) and
+open a PR there. Once it merges, test-vectors publishes a release tagged with
+the first 8 characters of the merge commit. Point your Agave PR at it by
+updating `TEST_VECTORS_COMMIT` and `TEST_VECTORS_SHA256SUMS` in
+`ci/download-test-vectors.sh`, where the latter is the output of
+`curl -fsSL <release-url>/SHA256SUMS | sha256sum`.
+
+[test-vectors]: https://github.com/firedancer-io/test-vectors
+[test-vectors-0074649d]: https://github.com/firedancer-io/test-vectors/releases/tag/0074649d
+[solana-conformance]: https://github.com/firedancer-io/solfuzz/tree/main/solana-conformance
+[solfuzz-wiki]: https://github.com/firedancer-io/solfuzz/wiki/Debugging-Fuzz-Mismatches
+[claude-skills]: https://github.com/firedancer-io/claude-skills
+[kunorpus]: https://github.com/firedancer-io/solfuzz/tree/main/kunorpus
+[solfuzz]: https://github.com/firedancer-io/solfuzz
