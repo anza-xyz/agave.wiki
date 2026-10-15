@@ -50,7 +50,7 @@ You can see one such release here: https://github.com/firedancer-io/test-vectors
 ### Running Test Vectors
 
 ```bash
-curl -fsSL -O "https://github.com/firedancer-io/test-vectors/releases/download/0074649d/elf_loader.targ.gz"
+curl -fsSL -O "https://github.com/firedancer-io/test-vectors/releases/download/0074649d/elf_loader.tar.gz"
 tar -xzf elf_loader.tar.gz
 ```
 
@@ -63,7 +63,7 @@ cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --bin 
 dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix
 ```
 
-Each fixture prints `OK: <file>` or `FAIL: <file>`.
+Each fixture prints `OK: "<file>"` or `FAIL: "<file>"`.
 
 ## Conformance CLI
 
