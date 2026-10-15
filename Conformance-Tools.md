@@ -186,6 +186,38 @@ updating `TEST_VECTORS_COMMIT` and `TEST_VECTORS_SHA256SUMS` in
 `ci/download-test-vectors.sh`, where the latter is the output of
 `curl -fsSL <release-url>/SHA256SUMS | sha256sum`.
 
+### Generating Fixtures for New Features
+
+You're adding a new feature or behavior, and test-vectors has no fixtures for
+it yet. Start by deciding which cases the fixtures should cover: the success
+path, each failure path, and edge cases such as boundary values. Each case
+becomes a fixture input.
+
+> Generating new fixtures is still a work in progress. The approaches below
+> work, but none of them is smooth yet.
+
+**kunorpus generators.** The primary approach is [kunorpus], the corpus
+generator in solfuzz. Modify or add a generator so it produces inputs for your
+cases, then run them through the pipeline that turns them into fixtures with
+Agave's output. The pipeline has several steps; the `generate-new-test-vectors`
+skill in [claude-skills] walks through it.
+
+**Rust tests.** Alternatively, write the cases as Rust tests in the
+conformance crate, and have them write each input and its effects out as a
+`.fix` file. `conformance/tests/gossip/fixtures.rs` does this for gossip: an
+`#[ignore]`d test that writes fixtures to `FIXTURE_DIR` when run manually. This
+duplicates each case between the tests and the fixtures, which we intend to
+remove later.
+
+**Fuzzing.** You can also run the [solfuzz] fuzzer against your change until it
+builds up a corpus, then derive new fixtures from that corpus. If the fuzzer
+finds a crash or mismatch along the way, it saves the input that caused it,
+which can become a fixture too. The `run-fuzzer` skill in [claude-skills] covers
+running it.
+
+Whichever approach you use, add the new fixtures to [test-vectors] as
+described in [Regenerating Fixtures](#regenerating-fixtures).
+
 [test-vectors]: https://github.com/firedancer-io/test-vectors
 [test-vectors-0074649d]: https://github.com/firedancer-io/test-vectors/releases/tag/0074649d
 [solana-conformance]: https://github.com/firedancer-io/solfuzz/tree/main/solana-conformance
