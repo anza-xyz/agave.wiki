@@ -1,5 +1,4 @@
-This guide details how to test your changes to Agave for conformance with the
-Solana protocol.
+This guide details how to use Firedancer's conformance tooling on Agave changes.
 
 This guide is intended for all contributors making changes to Agave who wish to
 ensure their changes:
@@ -17,13 +16,9 @@ well as the necessary instructions to run them yourself.
 Thank you to the Firedancer team for spearheading this effort and enabling it
 for Agave contributions.
 
-## Fixture-Based Testing
+# Tooling
 
-First identify the entrypoints you wish to invoke with test vectors (fixtures).
-This will depend on which Agave components you've modified, and can include more
-than one.
-
-The table below details each vector entrypoint and its associated coverage.
+## Entrypoints
 
 | Entrypoint | Responsibility | Primary Crates Exercised |
 |---|---|---|
@@ -38,11 +33,7 @@ The table below details each vector entrypoint and its associated coverage.
 | `sol_compat_vm_syscall_execute_v1` | Set up an sBPF VM and invoke a single syscall, checking memory mapping, CU consumption, and post-syscall effects. | `solana-syscalls`, `solana-program-runtime`, `solana-sbpf` |
 | `sol_compat_elf_loader_v1` | Load and verify an sBPF program ELF under a program-runtime environment; reports rodata hash, entry PC, text section layout, and call destinations. | `solana-sbpf`, `solana-syscalls` |
 
-The rest of this section walks through running fixtures for one entrypoint,
-using the ELF loader (`sol_compat_elf_loader_v1`) as the worked example. The same
-steps apply to every entrypoint — only the category name changes.
-
-### Getting the Test Vectors
+## Vectors
 
 Fixtures live in the
 [test-vectors](https://github.com/firedancer-io/test-vectors) repository, grouped
@@ -56,44 +47,25 @@ test-vectors repository.
 
 You can see one such release here: https://github.com/firedancer-io/test-vectors/releases/tag/0074649d
 
-You are welcome to clone the repository, and we recommend `--depth 1`, but it's
-typically going to be faster to download the tarballs from the release and unpack
-them.
+### Running Test Vectors
 
 ```bash
 curl -fsSL -O "https://github.com/firedancer-io/test-vectors/releases/download/0074649d/elf_loader.targ.gz"
-tar -xzf elf_loader.targ.gz
+tar -xzf elf_loader.tar.gz
 ```
 
-### Running the Vectors
-
-Each entrypoint has a runner binary in the `solana-svm-conformance` crate
-(`dev-bins` workspace), named `test_exec_<category>` — here,
-`test_exec_elf_loader`. It decodes each `.fix`, runs it through Agave, and
-compares the result against the expected output.
-
-Build the desired runner:
+Each entrypoint has a runner binary in its respective conformance crate. It
+decodes each `.fix`, runs it through Agave, and compares the result against
+the expected output.
 
 ```bash
 cargo build --manifest-path dev-bins/Cargo.toml -p solana-svm-conformance --bin test_exec_elf_loader
-```
-
-Run it against its fixtures:
-
-```bash
 dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix
 ```
 
-Each fixture prints `OK: <file>` or `FAIL: <file>` (with the expected and actual
-effects on failure); the process exits with the number of failures, so `0` means
-every vector passed. For the tally alone:
+Each fixture prints `OK: <file>` or `FAIL: <file>`.
 
-```bash
-dev-bins/target/debug/test_exec_elf_loader -- test-vectors/elf_loader/fixtures/*.fix \
-  | grep -c '^OK:'
-```
-
-## Debugging Mismatches with solana-conformance
+## Conformance CLI
 
 [solana-conformance](https://github.com/firedancer-io/solfuzz/tree/main/solana-conformance)
 is a CLI for running fixtures against one or more clients and diffing the
