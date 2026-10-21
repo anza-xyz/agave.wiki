@@ -5,7 +5,7 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.3.0 <br> FD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED |
+| Current floor | Agave: v4.3.0 <br> FD: v26.10.2 | Agave: v4.3.0 <br> FD: v26.10.2 | Agave: v4.3.0 <br> FD: v26.10.2 |
 | Next expected floor * |  |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
@@ -16,7 +16,7 @@ The schedule is also available in machine readable format: https://raw.githubuse
 
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
-|-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+|-------------|-----|---------------|------------|--------------|---------|--------|-------|
 | SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v1.0 |  | 977 | 1092 | deanmlittle |
 | SIMD-0460: Virtual Address Space Adjustments | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | Lichtso |
 | Account Data Direct Mapping | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Lichtso |
@@ -24,8 +24,8 @@ The schedule is also available in machine readable format: https://raw.githubuse
 
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
-|-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+|-------------|-----|---------------|------------|--------------|---------|--------|-------|
 
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
-|-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
+|-------------|-----|---------------|------------|--------------|---------|--------|-------|
