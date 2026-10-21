@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED | Agave: v4.2.2 <br> FD: v26.08.0 <br> FRD: v0.1106.40201 |
-| Next expected floor * |  |  | Agave: v4.3.0 <br> FD: NOT SUPPORTED <br> FRD: NOT SUPPORTED |
+| Current floor | Agave: v4.3.0 <br> FD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED | Agave: v4.3.0 <br> FD: NOT SUPPORTED |
+| Next expected floor * |  |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -15,18 +15,17 @@ The version floor is also availablein machine readable format: https://raw.githu
 The schedule is also available in machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/feature-gate-tracker-schedule.json
 
 ### Pending Mainnet Beta Activation
-| Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
+| Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
-| SIMD-0326: Alpenglow: new consensus algorithm | A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS | v4.3.0 | NOT SUPPORTED |NOT SUPPORTED |  | 1042 | 1167 | AshwinSekar |
-| SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 977 | 1092 | deanmlittle |
-| SIMD-0460: Virtual Address Space Adjustments | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 957 | 1073 | Lichtso |
-| Account Data Direct Mapping | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE | v4.0.0-beta.0 | v0.903.40004 |v1.0 | v4.0.0-beta.0 | 958 | 1074 | Lichtso |
-| SIMD-0449: Direct Account Pointers in Program Input | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | v4.1.0-beta.0 | v0.1001.40101 |v1.0 |  | 981 | 1099 | febo |
+| SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v1.0 |  | 977 | 1092 | deanmlittle |
+| SIMD-0460: Virtual Address Space Adjustments | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | Lichtso |
+| Account Data Direct Mapping | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Lichtso |
+| SIMD-0449: Direct Account Pointers in Program Input | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | v4.1.0-beta.0 | v1.0 |  | 981 | 1099 | febo |
 
 ### Pending Devnet Activation
-| Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
+| Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|
 
 ### Pending Testnet Activation
-| Description | Key | Agave Version | FRD Version | FD Version | Jito Version | Testnet | Devnet | Owner |
+| Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|-------------|------------|--------------|---------|--------|-------|

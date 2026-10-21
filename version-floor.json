@@ -1,38 +1,32 @@
 {
   "Mainnet Beta": {
     "current": {
-      "Agave": "v4.2.2",
-      "FD": "v26.08.0",
-      "FRD": "v0.1106.40201"
+      "Agave": "v4.3.0",
+      "FD": "NOT SUPPORTED"
     },
     "next": {
-      "Agave": "v4.3.0",
-      "FD": "NOT SUPPORTED",
-      "FRD": "NOT SUPPORTED"
+      "Agave": "",
+      "FD": ""
     }
   },
   "Devnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "NOT SUPPORTED",
-      "FRD": "NOT SUPPORTED"
+      "FD": "NOT SUPPORTED"
     },
     "next": {
       "Agave": "",
-      "FD": "",
-      "FRD": ""
+      "FD": ""
     }
   },
   "Testnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "NOT SUPPORTED",
-      "FRD": "NOT SUPPORTED"
+      "FD": "NOT SUPPORTED"
     },
     "next": {
       "Agave": "",
-      "FD": "",
-      "FRD": ""
+      "FD": ""
     }
   }
 }
