@@ -2,7 +2,7 @@
   "Mainnet Beta": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "v26.10.2"
+      "FD": "v26.10.4"
     },
     "next": {
       "Agave": "",
@@ -12,7 +12,7 @@
   "Devnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "v26.10.2"
+      "FD": "v26.10.4"
     },
     "next": {
       "Agave": "",
@@ -22,7 +22,7 @@
   "Testnet": {
     "current": {
       "Agave": "v4.3.0",
-      "FD": "v26.10.2"
+      "FD": "v26.10.4"
     },
     "next": {
       "Agave": "",
