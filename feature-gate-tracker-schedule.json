@@ -4383,9 +4383,1483 @@
       ],
       "Testnet Epoch": 516,
       "Title": "stop the search in get_processed_sibling_instruction when the parent instruction is reached #27289"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 571,
+      "Feature ID": "A8xyMHZovGXFkorFqEmVH2PKGLiBip5JD7jt4zsUWo4H",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 519,
+      "Title": "Remove congestion multiplier from transaction fee calculation #29881"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 584,
+      "Feature ID": "B9cdB55u4jQsDNsdTK525yE9dmSc5Ga7YBaBrDFvEhM9",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 520,
+      "Title": "disable setting is_executable and_rent_epoch in CPI #26987"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 562,
+      "Feature ID": "Hr1nUA9b7NJ6eChS26o7Vi8gYYDDwWD3YeBfzJkTbU86",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 524,
+      "Title": "Enable transaction to request heap frame using compute budget instruction #30076"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 572,
+      "Feature ID": "2HmTkCj9tXuPE4ueHzdD7jPeMf9JGCoZh5AsyoATiWEe",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 532,
+      "Title": "stop incorrectly throwing IncorrectProgramId in bpf_loader #30747"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 574,
+      "Feature ID": "Ffswd3egL3tccB6Rv3XY6oqfdzn913vUcjCSnpvCKpfx",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 533,
+      "Title": "better error codes for tx lamport check #33353"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 576,
+      "Feature ID": "16FMCmgLzCNNz6eTwGanbyN2ZxvTBSLuQ6DZhgeMshg",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 582,
+      "Title": "Stop truncating strings in syscalls #31029"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 581,
+      "Feature ID": "8pgXCMNXC8qyEFypuwpXyRxLXZdpM4Qo72gJ6k87A6wL",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 582,
+      "Title": "Native program should consume compute units #30620"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 582,
+      "Feature ID": "5ZCcFAzJ1zsFKe1KSZa9K92jhx7gkcKj97ci2DBo1vwj",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 582,
+      "Title": "Simplify checks performed for writable upgradeable program accounts #30559"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 542,
+      "Feature ID": "Cdkc8PPTeTNUPoZEfCY5AyetUrEdkZtNPMgz58nqyaHD",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "switch to new ELF parser #30497"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 546,
+      "Feature ID": "A16q37opZdQMCbe5qJ6xpBB9usykfv8jZaMkxvZQi4GJ",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "add alt_bn128 syscalls #27961"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 583,
+      "Feature ID": "25vqsfjk7Nv1prsQJmA4Xu1bN61s8LXCBGUPp8Rfy1UF",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "only hash accounts in incremental snapshot during incremental snapshot creation #26799"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 584,
+      "Feature ID": "GwtDQBghCTBgmX2cpEGNPxTEBUTQRaDMGTr5qychdGMj",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "reduce stake warmup cooldown from 25% to 9%"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 587,
+      "Feature ID": "BTWmtJC8U5ZLMbBUUA1k6As62sYjPEjAiNAT55xYGdJU",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "revise turbine epoch stakes"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 588,
+      "Feature ID": "5wAGiy15X1Jb2hkHnPDCM8oB9V42VNA9ftNVFK84dEgv",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "set rent epoch to Epoch::MAX for rent-exempt accounts #28683"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 590,
+      "Feature ID": "D31EFnLgdiysi84Woo3of4JMu7VmasUS3Z7j9HYXCeLY",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "enable turbine fanout experiments #29393"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 591,
+      "Feature ID": "FKAcEvNgSY79RpqsPNUV5gDyumopH4cEHqUxyfm8b8Ap",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "relax authority signer check for lookup table creation #27205"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 592,
+      "Feature ID": "5x3825XS7M2A3Ekbn5VGGkvFoAg5qrRWkTrY4bARP1GL",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "enable bpf upgradeable loader SetAuthorityChecked instruction #28424"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 594,
+      "Feature ID": "D2aip4BBr8NPWtU9vLrwrBvbuaQ8w1zV38zFLxx4pfBV",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "Require stake split destination account to be rent exempt"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 597,
+      "Feature ID": "7axKe5BTYBDD87ftzWbk5DfzWMGyRvqmWTduuo22Yaqy",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 586,
+      "Title": "replace Lockout with LandedVote (including vote latency) in vote state #31264"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 636,
+      "Feature ID": "EWme9uFqfy1ikK1jhJs8fM5hxWnK336QJpbscNtizkTU",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 588,
+      "Title": "Update desired hashes per tick to 2.8M"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 639,
+      "Feature ID": "8C8MCtsab5SsfammbzvYz65HHauuUYdbY2DZ4sznH6h5",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 589,
+      "Title": "Update desired hashes per tick to 4.4M"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 640,
+      "Feature ID": "8We4E7DPwF2WfAN8tRTtWQNhi98B99Qpuj7JoZ3Aikgg",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 591,
+      "Title": "Update desired hashes per tick to 7.6M"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 642,
+      "Feature ID": "BsKLKAn1WM4HVhPRDsjosmqSg2J8Tq5xP2s2daDS6Ni4",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 592,
+      "Title": "Update desired hashes per tick to 9.2M"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 647,
+      "Feature ID": "FKu1qYwLQSiehz644H6Si65U5ZQ2cp9GxsyFUfYcuADv",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 594,
+      "Title": "Update desired hashes per tick to 10M"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 647,
+      "Feature ID": "prpFrMtgNmzaNzkPJg9o753fVvbHKqNrNTm76foJ2wm",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 596,
+      "Title": "validate fee collector account #33888"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 656,
+      "Feature ID": "GV49KKQdBNaiv2pgqhS2Dy3GWYJGXMTVYbYkdk91orRy",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 605,
+      "Title": "drops legacy shreds #34328"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 659,
+      "Feature ID": "7WeS1vfPRgeeoXArLh7879YcB9mgE9ktjPDtajXeWfXn",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 608,
+      "Title": "disable bpf loader management instructions #34194"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 667,
+      "Feature ID": "6YsBCejwK96GZCkJ6mkZ4b68oP63z2PLoQmWjC7ggTqZ",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 614,
+      "Title": "consume duplicate proofs from blockstore in consensus #34372"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 670,
+      "Feature ID": "dupPajaLy2SSn8ko42aZz4mHANDNrLe8Nw8VQgFecLa",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 617,
+      "Title": "generate duplicate proofs for index and erasure conflicts #34360"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 678,
+      "Feature ID": "eca6zf6JJRjQsYYPkBHF3N32MTzur4n2WL4QiiacPCL",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 624,
+      "Title": "restrict curve25519 multiscalar multiplication vector lengths #34763"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 556,
+      "Feature ID": "7rcw5UtqgDTBBv2EcynNfYckgdAaH1MAsCjKgXMkN7Ri",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 634,
+      "Title": "enable curve25519 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 714,
+      "Feature ID": "JDn5q3GBeqzvUa7z67BbmVHVdE3EbUAjvFep3weR3jxX",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 657,
+      "Title": "SIMD-0129: simplify alt_bn128 syscall error codes"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 716,
+      "Feature ID": "EJJewYSddEEtSZHiqugnvhQHiWyZKjkFDQASd7oKSagn",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 659,
+      "Title": "add alt_bn128 compression syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 719,
+      "Feature ID": "FL9RsQA6TVUoh5xJQ9d936RHSebA1NLQqe3Zv9sXZRpr",
+      "Min Agave Versions": [
+        ""
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 663,
+      "Title": "Enable Poseidon syscall"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1067,
+      "Feature ID": "vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.904.40006"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.6"
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0340 validate chained block id"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1137,
+      "Feature ID": "4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": 1019,
+      "Title": "SIMD-0437-1: Set lamports per byte to 6333"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1058,
+      "Feature ID": "bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0302"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0302: Add alt_bn128 G2 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1093,
+      "Feature ID": "Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0291"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0291: Commission rate in basis points"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1084,
+      "Feature ID": "AnAP9zPV4KL7czAPQbFhpDKV2tx7g4UGNbK9wvXwjaRo",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0387"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0387: BLS Pubkey Management in Vote Account"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1044,
+      "Feature ID": "ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP",
+      "Min Agave Versions": [
+        "v3.1.7"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.811.30108"
+      ],
+      "Min Jito Versions": [
+        "v3.1.7"
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0266"
+      ],
+      "Testnet Epoch": 930,
+      "Title": "SIMD-0266: Efficient Token program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1056,
+      "Feature ID": "bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0284"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0284: Add little-endian compatibility for alt_bn128"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1141,
+      "Feature ID": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": 1026,
+      "Title": "SIMD-0437-2: Set lamports per byte to 5080"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1059,
+      "Feature ID": "b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ",
+      "Min Agave Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.2"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0388"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0388: BLS12-381 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1054,
+      "Feature ID": "2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.909.40001"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [],
+      "SIMDs": [
+        "0458"
+      ],
+      "Testnet Epoch": 954,
+      "Title": "SIMD-0458: Stop use static SimpleVote transaction cost"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1095,
+      "Feature ID": "disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0337"
+      ],
+      "Testnet Epoch": 978,
+      "Title": "SIMD-0337: Markers for Alpenglow Fast Leader Handover, DATA_COMPLETE_SHRED placement rules"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1055,
+      "Feature ID": "zkexuyPRdyTVbZqEAREueqL2xvvoBhRgth9xGSc1tMN",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.902.40002"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 954,
+      "Title": "Re-enables zk-elgamal-proof program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1043,
+      "Feature ID": "rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h",
+      "Min Agave Versions": [
+        "v3.1.7"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.811.30108"
+      ],
+      "Min Jito Versions": [
+        "v3.1.7"
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0444"
+      ],
+      "Testnet Epoch": 928,
+      "Title": "SIMD-0444: Relax program data account check in migration"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1096,
+      "Feature ID": "VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0357"
+      ],
+      "Testnet Epoch": 979,
+      "Title": "SIMD-0357: Alpenglow VAT implementation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1138,
+      "Feature ID": "3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "joncinque"
+      ],
+      "SIMDs": [
+        "0232"
+      ],
+      "Testnet Epoch": 1020,
+      "Title": "SIMD-0232: Custom Commission Collector"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1065,
+      "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
+      "Min Agave Versions": [
+        "v4.0.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.3"
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "490"
+      ],
+      "Testnet Epoch": 955,
+      "Title": "SIMD-0490: Upgrade BPF Stake Program to v5.0.0"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1090,
+      "Feature ID": "YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0431"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0431: Loader V3 minimum extend program size"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1132,
+      "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
+      "Min Agave Versions": [
+        "v4.2.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1105.40200"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [],
+      "SIMDs": [
+        "0392"
+      ],
+      "Testnet Epoch": 1018,
+      "Title": "SIMD-0392: Relaxation of post-execution min_balance check"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1140,
+      "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
+      "Min Agave Versions": [
+        "v4.2.2"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1106.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0385"
+      ],
+      "Testnet Epoch": 1025,
+      "Title": "SIMD-0385: Transaction V1"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1098,
+      "Feature ID": "LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD",
+      "Min Agave Versions": [
+        "v4.1.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "0186"
+      ],
+      "Testnet Epoch": 980,
+      "Title": "SIMD-0186 Amendment: Define fee-only semantics"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1115,
+      "Feature ID": "iBRL5RuWhw4yqaAZu96RUULHckHTZAoe2b77qaV38JZ",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1000,
+      "Title": "SIMD-0525: Reduce Slot Time to 350ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1118,
+      "Feature ID": "iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1002,
+      "Title": "SIMD-0525: Reduce Slot Time to 300ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1123,
+      "Feature ID": "iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1004,
+      "Title": "SIMD-0525: Reduce Slot Time to 250ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1128,
+      "Feature ID": "iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW",
+      "Min Agave Versions": [
+        "v4.2.0-beta.1"
+      ],
+      "Min FD Versions": [
+        "v1.1.1"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "bw-solana"
+      ],
+      "SIMDs": [
+        "0525"
+      ],
+      "Testnet Epoch": 1006,
+      "Title": "SIMD-0525: Reduce Slot Time to 200ms"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1091,
+      "Feature ID": "vcmrw431aNM8ngQ46derkZXipoTGQdbHkEygBDh12dA",
+      "Min Agave Versions": [
+        "v4.0.2 / v4.1.0-beta.3"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1002.40103"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0340"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-340: Encompassing check for validate chained block ID"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1131,
+      "Feature ID": "s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr",
+      "Min Agave Versions": [
+        "v4.2.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.08.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1102.40201"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "grod220"
+      ],
+      "SIMDs": [
+        "0391"
+      ],
+      "Testnet Epoch": 1011,
+      "Title": "SIMD-0391: Upgrade BPF Stake Program to v5.1.0 (fixed-point warmup/cooldown)"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1167,
+      "Feature ID": "A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS",
+      "Min Agave Versions": [
+        "v4.3.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.4"
+      ],
+      "Min FRD Versions": [
+        "NOT SUPPORTED"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "AshwinSekar"
+      ],
+      "SIMDs": [
+        "0326"
+      ],
+      "Testnet Epoch": 1042,
+      "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
     }
   ],
   "Pending Mainnet Beta Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": 1092,
+      "Feature ID": "s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "deanmlittle"
+      ],
+      "SIMDs": [
+        "0512"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0512: SHA512 Syscall"
+    },
     {
       "Description": null,
       "Devnet Epoch": 1073,
@@ -4435,6 +5909,31 @@
       ],
       "Testnet Epoch": 958,
       "Title": "Account Data Direct Mapping"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1099,
+      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": 981,
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
     }
   ],
   "Pending Devnet Activation": [],
