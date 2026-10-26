@@ -32,7 +32,7 @@ agave-ledger-tool blockstore latest-optimistic-slots \
 The expected output is:
 ```
 Slot: 457066978
-Bank hash: Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e
+Bank hash: EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
 ```
 
 ### Step 3: Create restart snapshot in 2 steps
