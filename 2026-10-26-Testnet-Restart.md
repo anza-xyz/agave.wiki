@@ -76,11 +76,11 @@ Add these arguments to your validator startup script:
 
 #### Firedancer
 
-Add these parameters into `[consensus]` section of the configuration file:
+Remove any stale snapshots, then add these parameters into [consensus] section of the configuration file:
 ```
 expected_shred_version = TBD
 wait_for_supermajority_at_slot = 457066978
-expected_bank_hash = "EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw"
+wait_for_supermajority_with_bank_hash = "EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw"
 ```
 
 ### Step 6: Restart validator and wait for supermajority
