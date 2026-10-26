@@ -31,8 +31,8 @@ agave-ledger-tool blockstore latest-optimistic-slots \
 
 The expected output is:
 ```
-Slot: TBD
-Bank hash: TBD
+Slot: 457066978
+Bank hash: EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
 ```
 
 ### Step 3: Create restart snapshot
@@ -42,9 +42,9 @@ Run the following command to create a snapshot with several activated feature ga
 agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
---hard-fork TBD \
+--hard-fork 457066978 \
 --enable-capitalization-change \
---  TBD $LEDGER_DIR
+--  457066978 $LEDGER_DIR
 ```
 ### Step 4: Verify created snapshot
 
@@ -57,8 +57,8 @@ Shred version: ...
 The values should match the following
 
 ```
-Slot: TBD
-Hash TBD
+Slot: 457066978
+Hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
 Shred version: TBD
 ```
 
@@ -69,9 +69,9 @@ Perform the following client specific configuration
 #### Agave
 Add these arguments to your validator startup script:
 
---wait-for-supermajority TBD \
+--wait-for-supermajority 457066978 \
 --expected-shred-version TBD \
---expected-bank-hash TBD \
+--expected-bank-hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw \
 
 
 #### Firedancer
@@ -79,17 +79,17 @@ Add these arguments to your validator startup script:
 Add these parameters into `[consensus]` section of the configuration file:
 ```
 expected_shred_version = TBD
-wait_for_supermajority_at_slot = TBD
-expected_bank_hash = "TBD"
+wait_for_supermajority_at_slot = 457066978
+expected_bank_hash = "EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw"
 ```
 
 ### Step 6: Restart validator and wait for supermajority
 
-The restarted validator will load the snapshot for slot TBD and wait for 80% of stake to come online before resuming normal block production/validation.
+The restarted validator will load the snapshot for slot 457066978 and wait for 80% of stake to come online before resuming normal block production/validation.
 
 If running Agave, look for the following periodic log message to confirm the node is waiting:
 ```
-Waiting for 80% of activated stake at slot TBD to be in gossip...
+Waiting for 80% of activated stake at slot 457066978 to be in gossip...
 ```
 
 Stake participation can be tracked by running the following command:
