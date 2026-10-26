@@ -35,29 +35,45 @@ Slot: 457066978
 Bank hash: EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
 ```
 
-### Step 3: Create restart snapshot
+### Step 3: Create restart snapshot in 2 steps
 
-Run the following command to create a snapshot with several activated feature gate accounts removed:
+1) Run the following command to create a snapshot:
 ```
 agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
---hard-fork 457066978 \
 --enable-capitalization-change \
 --  457066978 $LEDGER_DIR
 ```
+
+The output should include this at (or near) the end:
+
+```
+Successfully created snapshot for slot 457066978, hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw: ledger/snapshot-457066978-XXXXX.tar.zst
+Shred version: 4457
+```
+
+2) Hard fork
+
+```
+agave-ledger-tool create-snapshot \
+--ledger $LEDGER_DIR \
+--snapshots $SNAPSHOTS_DIR \
+--hard-fork 457066979 \
+--  457066978 $LEDGER_DIR
+```
+
 ### Step 4: Verify created snapshot
 
 The output from the previous step should include the following at (or near) the end:
 ```
-Successfully created snapshot for slot ...
-Capitalization change: ...
+Successfully created snapshot for slot ..., hash ...: ledger/snapshot-2580606-XXXX.tar.zst
 Shred version: ...
 ```
 The values should match the following
 
 ```
-Slot: 457066978
+Slot: 457066979
 Hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
 Shred version: TBD
 ```
@@ -69,7 +85,7 @@ Perform the following client specific configuration
 #### Agave
 Add these arguments to your validator startup script:
 
---wait-for-supermajority 457066978 \
+--wait-for-supermajority 457066979 \
 --expected-shred-version TBD \
 --expected-bank-hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw \
 
@@ -79,17 +95,19 @@ Add these arguments to your validator startup script:
 Remove any stale snapshots, then add these parameters into [consensus] section of the configuration file:
 ```
 expected_shred_version = TBD
-wait_for_supermajority_at_slot = 457066978
+wait_for_supermajority_at_slot = 457066979
 wait_for_supermajority_with_bank_hash = "EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw"
 ```
 
+**Important:** wait_for_vote_to_start_leader must be set to "auto" (the default)
+
 ### Step 6: Restart validator and wait for supermajority
 
-The restarted validator will load the snapshot for slot 457066978 and wait for 80% of stake to come online before resuming normal block production/validation.
+The restarted validator will load the snapshot for slot 457066979 and wait for 80% of stake to come online before resuming normal block production/validation.
 
 If running Agave, look for the following periodic log message to confirm the node is waiting:
 ```
-Waiting for 80% of activated stake at slot 457066978 to be in gossip...
+Waiting for 80% of activated stake at slot 457066979 to be in gossip...
 ```
 
 Stake participation can be tracked by running the following command:
