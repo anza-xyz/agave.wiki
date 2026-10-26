@@ -19,5 +19,4 @@
   * [v4.3 Release Schedule (Stable) ](v4.3-Release-Schedule)
   * [All Schedules](Release-Schedules)
 * **Restart Instructions**
-  * [2026-10-26 Testnet Restart](2026-10-26-Testnet-Restart)
   * [2026-09-11 Testnet Restart](2026-09-11-Testnet-Restart)
