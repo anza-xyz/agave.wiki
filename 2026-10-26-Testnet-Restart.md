@@ -40,9 +40,9 @@ Bank hash: Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e
 1) Run the following command to create a snapshot:
 ```
 agave-ledger-tool create-snapshot \
+--incremental \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
---enable-capitalization-change \
 --  457066978 $SNAPSHOTS_DIR
 ```
 
