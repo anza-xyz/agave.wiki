@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.3.0 <br> FD: v26.10.4 | Agave: v4.3.0 <br> FD: v26.10.4 | Agave: v4.3.0 <br> FD: v26.10.4 |
-| Next expected floor * |  |  |  |
+| Next expected floor * | Agave: v4.4.0-beta.0 |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -29,3 +29,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
+| SIMD-0599: Remove inactive stakes from stake delegations | RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg | v4.4.0-beta.0 | v26.10.0 |  |  |  | 2501babe |
+| SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set | turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5 | v4.4.0-beta.0 | v26.10.0 |  |  |  | alexpyattaev |
+| SIMD-0433: Loader V3 Set Program Data to ELF Length | EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy | v4.4.0-beta.0 | v26.10.0 |  |  |  | buffalojoec |
