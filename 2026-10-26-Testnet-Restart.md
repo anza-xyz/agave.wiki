@@ -32,7 +32,7 @@ agave-ledger-tool blockstore latest-optimistic-slots \
 The expected output is:
 ```
 Slot: 457066978
-Bank hash: EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
+Bank hash: Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e
 ```
 
 ### Step 3: Create restart snapshot in 2 steps
@@ -75,8 +75,8 @@ The values should match the following
 
 ```
 Slot: 457066979
-Hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw
-Shred version: TBD
+Hash Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e
+Shred version: 52352
 ```
 
 ### Step 5: Update validator configuration
@@ -87,17 +87,17 @@ Perform the following client specific configuration
 Add these arguments to your validator startup script:
 
 --wait-for-supermajority 457066979 \
---expected-shred-version TBD \
---expected-bank-hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw \
+--expected-shred-version 52352 \
+--expected-bank-hash Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e \
 
 
 #### Firedancer
 
 Remove any stale snapshots, then add these parameters into [consensus] section of the configuration file:
 ```
-expected_shred_version = TBD
+expected_shred_version = 52352
 wait_for_supermajority_at_slot = 457066979
-wait_for_supermajority_with_bank_hash = "EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw"
+wait_for_supermajority_with_bank_hash = "Dq36Y8g1hrsRNCGJjTGhrBUoF8x7o1QuFYLFQPQy6W1e"
 ```
 
 **Important:** wait_for_vote_to_start_leader must be set to "auto" (the default)
