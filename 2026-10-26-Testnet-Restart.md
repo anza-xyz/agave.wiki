@@ -43,13 +43,13 @@ agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
 --enable-capitalization-change \
---  457066978 $LEDGER_DIR
+--  457066978 $SNAPSHOTS_DIR
 ```
 
 The output should include this at (or near) the end:
 
 ```
-Successfully created snapshot for slot 457066978, hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw: ledger/snapshot-457066978-XXXXX.tar.zst
+Successfully created snapshot for slot 457066978, hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw: ledger-snapshots/snapshot-457066978-XXXXX.tar.zst
 Shred version: 4457
 ```
 
@@ -61,7 +61,7 @@ agave-ledger-tool create-snapshot \
 --snapshots $SNAPSHOTS_DIR \
 --hard-fork 457066979 \
 --hashes-per-tick sleep \
---  457066978 $LEDGER_DIR
+--  457066978 $SNAPSHOTS_DIR
 ```
 
 ### Step 4: Verify created snapshot
