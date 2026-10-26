@@ -60,6 +60,7 @@ agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
 --hard-fork 457066979 \
+--hashes-per-tick sleep \
 --  457066978 $LEDGER_DIR
 ```
 
