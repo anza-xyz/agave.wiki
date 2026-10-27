@@ -67,7 +67,7 @@
         "0047"
       ],
       "Testnet Epoch": 670,
-      "Title": "last restart slot sysvar/syscallFeature Gate: "
+      "Title": "SIMD-0047: last restart slot sysvar/syscallFeature Gate: "
     },
     {
       "Description": null,
@@ -182,7 +182,7 @@
         "0079"
       ],
       "Testnet Epoch": 676,
-      "Title": "Allow commission decreases at any time"
+      "Title": "SIMD-0079: Allow commission decreases at any time"
     },
     {
       "Description": null,
@@ -842,7 +842,7 @@
         "0174"
       ],
       "Testnet Epoch": 814,
-      "Title": "Feature Gate: Enables deployment and execution of SBPFv2 programs"
+      "Title": "SIMD-0173/0174: Feature Gate: Enables deployment and execution of SBPFv2 programs"
     },
     {
       "Description": null,
@@ -940,7 +940,7 @@
         "0220"
       ],
       "Testnet Epoch": 810,
-      "Title": "Snapshots use Accounts Lt Hash"
+      "Title": "SIMD-0220: Snapshots use Accounts Lt Hash"
     },
     {
       "Description": "Migrates Stake program to Core BPF for simpler maintenance and cross-client compatibility",
@@ -965,7 +965,7 @@
         "0196"
       ],
       "Testnet Epoch": 813,
-      "Title": "Feature Gate: Migrate Stake program to Core BPF"
+      "Title": "SIMD-0196: Migrate Stake program to Core BPF"
     },
     {
       "Description": null,
@@ -1061,7 +1061,7 @@
         "0313"
       ],
       "Testnet Epoch": 811,
-      "Title": "drop unchained Merkle shreds"
+      "Title": "SIMD-0313: Drop unchained Merkle shreds"
     },
     {
       "Description": "Removes redundant Accounts Delta Hash to improve validator performance and enable account scaling.",
@@ -1134,7 +1134,7 @@
         "0256"
       ],
       "Testnet Epoch": 812,
-      "Title": "Raise Block Limits to 60M CU"
+      "Title": "SIMD-0256: Raise Block Limits to 60M CU"
     },
     {
       "Description": "Sets rent_epoch to a constant to prevent VM divergence and enable future account format changes.",
@@ -1301,7 +1301,7 @@
         "0222"
       ],
       "Testnet Epoch": 816,
-      "Title": "Fix alt_bn128_multiplication input length"
+      "Title": "SIMD-0222: Fix alt_bn128_multiplication input length"
     },
     {
       "Description": "Raises block limits to 100M CUs, expanding network capacity for more transactions",
@@ -1349,7 +1349,7 @@
         "0306"
       ],
       "Testnet Epoch": 845,
-      "Title": "Increase Account Limit to 40% of Block CU"
+      "Title": "SIMD-0306: Increase Account Limit to 40% of Block CU"
     },
     {
       "Description": null,
