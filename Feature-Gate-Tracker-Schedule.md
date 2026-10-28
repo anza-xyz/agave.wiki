@@ -17,10 +17,10 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
-| SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v1.0 |  | 977 | 1092 | deanmlittle |
 | SIMD-0460: Virtual Address Space Adjustments | 7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 957 | 1073 | Lichtso |
 | Account Data Direct Mapping | CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE | v4.0.0-beta.0 | v1.0 | v4.0.0-beta.0 | 958 | 1074 | Lichtso |
 | SIMD-0449: Direct Account Pointers in Program Input | ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK | v4.1.0-beta.0 | v1.0 |  | 981 | 1099 | febo |
+| SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v1.0 |  | 977 | 1092 | deanmlittle |
 
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
