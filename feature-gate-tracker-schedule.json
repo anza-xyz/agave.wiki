@@ -5936,7 +5936,33 @@
       "Title": "SIMD-0512: SHA512 Syscall"
     }
   ],
-  "Pending Devnet Activation": [],
+  "Pending Devnet Activation": [
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
+      "Min Agave Versions": [
+        "v4.4.1"
+      ],
+      "Min FD Versions": [
+        "26.10.6"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": "",
+      "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
+    }
+  ],
   "Pending Testnet Activation": [
     {
       "Description": null,
