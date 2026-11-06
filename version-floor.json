@@ -16,13 +16,13 @@
     },
     "next": {
       "Agave": "v4.4.1",
-      "FD": ""
+      "FD": "v26.10.6"
     }
   },
   "Testnet": {
     "current": {
       "Agave": "v4.4.1",
-      "FD": "v26.10.4"
+      "FD": "v26.10.6"
     },
     "next": {
       "Agave": "",
