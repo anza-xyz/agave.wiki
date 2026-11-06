@@ -5,18 +5,18 @@
       "FD": "v26.10.4"
     },
     "next": {
-      "Agave": "",
-      "FD": ""
+      "Agave": "v4.4.1",
+      "FD": "v26.10.6"
     }
   },
   "Devnet": {
     "current": {
-      "Agave": "v4.3.0",
-      "FD": "v26.10.4"
-    },
-    "next": {
       "Agave": "v4.4.1",
       "FD": "v26.10.6"
+    },
+    "next": {
+      "Agave": "",
+      "FD": ""
     }
   },
   "Testnet": {
