@@ -5,28 +5,28 @@
       "FD": "v26.10.4"
     },
     "next": {
-      "Agave": "v4.4.1",
-      "FD": "v26.10.6"
+      "Agave": "",
+      "FD": ""
     }
   },
   "Devnet": {
     "current": {
-      "Agave": "v4.4.1",
-      "FD": "v26.10.6"
+      "Agave": "v4.3.0",
+      "FD": "v26.10.4"
     },
     "next": {
-      "Agave": "",
+      "Agave": "v4.4.0-beta.0",
       "FD": ""
     }
   },
   "Testnet": {
     "current": {
-      "Agave": "v4.4.1",
-      "FD": "v26.10.6"
+      "Agave": "v4.4.0-beta.0",
+      "FD": "v26.10.4"
     },
     "next": {
-      "Agave": "",
-      "FD": ""
+      "Agave": "v4.5.0-beta.0",
+      "FD": "v26.10.6"
     }
   }
 }
