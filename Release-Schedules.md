@@ -1,5 +1,5 @@
 ### Releases
-
+* [v4.5 Release Schedule](v4.5-Release-Schedule)
 * [v4.4 Release Schedule](v4.4-Release-Schedule)
 * [v4.3 Release Schedule](v4.3-Release-Schedule)
 * [v4.2 Release Schedule](v4.2-Release-Schedule)
