@@ -2,31 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1202,
-      "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
-      "Min Agave Versions": [
-        "v4.4.1"
-      ],
-      "Min FD Versions": [
-        "v26.10.6"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "apfitzge"
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Testnet Epoch": 1085,
-      "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5857,6 +5832,31 @@
       ],
       "Testnet Epoch": 1042,
       "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1202,
+      "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
+      "Min Agave Versions": [
+        "v4.4.1"
+      ],
+      "Min FD Versions": [
+        "v26.10.6"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 1085,
+      "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
     }
   ],
   "Pending Mainnet Beta Activation": [
@@ -6063,6 +6063,31 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+      "Min Agave Versions": [
+        "v4.3.0-rc.1"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "brooksprumo"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-4: Set lamports per byte to 1322"
     },
     {
       "Description": null,
