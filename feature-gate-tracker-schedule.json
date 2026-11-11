@@ -2,6 +2,31 @@
   "Fully Activated": [
     {
       "Description": null,
+      "Devnet Epoch": 1202,
+      "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
+      "Min Agave Versions": [
+        "v4.4.1"
+      ],
+      "Min FD Versions": [
+        "v26.10.6"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 1085,
+      "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5964,31 +5989,6 @@
     }
   ],
   "Pending Testnet Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1202,
-      "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
-      "Min Agave Versions": [
-        "v4.5.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.6"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "apfitzge"
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Testnet Epoch": "",
-      "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
-    },
     {
       "Description": null,
       "Devnet Epoch": null,

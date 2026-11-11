@@ -5,8 +5,8 @@ The version floor is the current minimum supported software version for a cluste
 The version floor is also availablein machine readable format: https://raw.githubusercontent.com/wiki/anza-xyz/agave/version-floor.json
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
-| Current floor | Agave: v4.4.0-beta.0 <br> FD: v26.10.4 | Agave: v4.3.0 <br> FD: v26.10.4 | Agave: v4.3.0 <br> FD: v26.10.4 |
-| Next expected floor * | Agave: v4.5.0-beta.0 <br> FD: v26.10.6 | Agave: v4.4.0-beta.0 |  |
+| Current floor | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 |
+| Next expected floor * |  |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -30,7 +30,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
-| Apply a minimum loaded data size to loader-v3 ProgramData accounts | 8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1 | v4.5.0-beta.0 | v26.10.6 |  |  | 1202 | apfitzge |
 | SIMD-0437-3: Set lamports per byte to 2575 | rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D | v4.3.0-rc.1 | v26.10.0 |  |  |  | brooksprumo |
 | SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set | turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5 | v4.4.0-beta.0 | v26.10.0 |  |  |  | alexpyattaev |
 | SIMD-0433: Loader V3 Set Program Data to ELF Length | EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy | v4.4.0-beta.0 | v26.10.0 |  |  |  | buffalojoec |
