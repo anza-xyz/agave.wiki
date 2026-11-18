@@ -5992,31 +5992,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D",
-      "Min Agave Versions": [
-        "v4.3.0-rc.1"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "brooksprumo"
-      ],
-      "SIMDs": [
-        "0437"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0437-3: Set lamports per byte to 2575"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5",
       "Min Agave Versions": [
         "v4.4.0-beta.0"
@@ -6038,6 +6013,31 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D",
+      "Min Agave Versions": [
+        "v4.3.0-rc.1"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "brooksprumo"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-3: Set lamports per byte to 2575"
     },
     {
       "Description": null,
