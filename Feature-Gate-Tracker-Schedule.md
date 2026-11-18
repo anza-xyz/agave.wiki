@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 |
-| Next expected floor * |  |  |  |
+| Next expected floor * | Agave: v4.5.0-beta.0 |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -33,5 +33,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | SIMD-0437-3: Set lamports per byte to 2575 | rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D | v4.3.0-rc.1 | v26.10.0 |  |  |  | brooksprumo |
 | SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set | turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5 | v4.4.0-beta.0 | v26.10.0 |  |  |  | alexpyattaev |
 | SIMD-0433: Loader V3 Set Program Data to ELF Length | EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy | v4.4.0-beta.0 | v26.10.0 |  |  |  | buffalojoec |
-| SIMD-0437-4: Set lamports per byte to 1322 | rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N | v4.3.0-rc.1 | v26.10.0 |  |  |  | brooksprumo |
 | SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | v4.1.0-beta.0 | v1.0 |  |  |  | Lichtso |
+| SIMD-0437-4: Set lamports per byte to 1322 | rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N | v4.3.0-rc.1 | v26.10.0 |  |  |  | brooksprumo |
+| SIMD-0290: Relax block constraint requiring valid fee-payer | FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai | v4.5.0-beta.0 | v26.10.0 |  |  |  | 2501babe |
