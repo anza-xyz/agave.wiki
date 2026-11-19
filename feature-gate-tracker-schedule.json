@@ -6092,31 +6092,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
-      "Min Agave Versions": [
-        "v4.5.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "brooksprumo"
-      ],
-      "SIMDs": [
-        "0437"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0437-4: Set lamports per byte to 1322"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
@@ -6138,6 +6113,31 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0290: Relax block constraint requiring valid fee-payer"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "brooksprumo"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-4: Set lamports per byte to 1322"
     }
   ]
 }
