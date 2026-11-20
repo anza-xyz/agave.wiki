@@ -6011,9 +6011,7 @@
       ],
       "Testnet Epoch": 1092,
       "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -6036,9 +6034,11 @@
       "SIMDs": [
         "0437"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1093,
       "Title": "SIMD-0437-3: Set lamports per byte to 2575"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
