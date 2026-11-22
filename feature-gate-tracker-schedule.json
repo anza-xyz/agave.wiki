@@ -6036,9 +6036,7 @@
       ],
       "Testnet Epoch": 1093,
       "Title": "SIMD-0437-3: Set lamports per byte to 2575"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -6061,9 +6059,11 @@
       "SIMDs": [
         "0433"
       ],
-      "Testnet Epoch": "",
+      "Testnet Epoch": 1094,
       "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
