@@ -5965,31 +5965,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
-      "Min Agave Versions": [
-        "v4.4.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "SIMDs": [
-        "0599"
-      ],
-      "Testnet Epoch": 1081,
-      "Title": "SIMD-0599: Remove inactive stakes from stake delegations"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5",
       "Min Agave Versions": [
         "v4.4.0-beta.0"
@@ -6011,6 +5986,31 @@
       ],
       "Testnet Epoch": 1092,
       "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
+      "Min Agave Versions": [
+        "v4.4.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "0599"
+      ],
+      "Testnet Epoch": 1081,
+      "Title": "SIMD-0599: Remove inactive stakes from stake delegations"
     },
     {
       "Description": null,
