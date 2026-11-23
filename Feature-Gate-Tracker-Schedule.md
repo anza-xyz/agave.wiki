@@ -6,7 +6,7 @@ The version floor is also availablein machine readable format: https://raw.githu
 || Testnet | Devnet | Mainnet Beta |
 | :-----: | :------: | :------: | :------: |
 | Current floor | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 | Agave: v4.4.1 <br> FD: v26.10.6 |
-| Next expected floor * | Agave: v4.5.0-beta.0 |  |  |
+| Next expected floor * | Agave: v4.5.0-beta.0 <br> FD: v26.11.0 |  |  |
 
 \* These dates are tentative. Please keep an eye out for comms as the dates near
 
@@ -36,3 +36,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | v4.1.0-beta.0 | v1.0 |  |  |  | Lichtso |
 | SIMD-0290: Relax block constraint requiring valid fee-payer | FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai | v4.5.0-beta.0 | v26.10.0 |  |  |  | 2501babe |
 | SIMD-0437-4: Set lamports per byte to 1322 | rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N | v4.5.0-beta.0 | v26.10.0 |  |  |  | brooksprumo |
+| SIMD-0565: Enable secp256r1 syscalls | SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC | v4.5.0-beta.0 | v26.11.0 |  |  |  | samkim-crypto |
+| SIMD-0690: Hash validation in Core BPF program migrations and upgrades | FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u | v4.5.0-beta.0 | v26.11.0 |  |  |  | buffalojoec |
+| SIMD-0567: CU-optimized ATA program | pata6uFabFDejC1U7rpmFj9s1FhmiPyWk6D51U1ksx3 | v4.5.0-beta.0 | v26.11.0 |  |  |  | grod220 |

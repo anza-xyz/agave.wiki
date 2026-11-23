@@ -6138,6 +6138,81 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0437-4: Set lamports per byte to 1322"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "samkim-crypto"
+      ],
+      "SIMDs": [
+        "0565"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0565: Enable secp256r1 syscalls"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0690"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0690: Hash validation in Core BPF program migrations and upgrades"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "pata6uFabFDejC1U7rpmFj9s1FhmiPyWk6D51U1ksx3",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "grod220"
+      ],
+      "SIMDs": [
+        "0567"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0567: CU-optimized ATA program"
     }
   ]
 }
