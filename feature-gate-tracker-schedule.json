@@ -5959,12 +5959,10 @@
       ],
       "Testnet Epoch": 977,
       "Title": "SIMD-0512: SHA512 Syscall"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1217,
       "Feature ID": "turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5",
       "Min Agave Versions": [
         "v4.4.0-beta.0"
@@ -5986,7 +5984,9 @@
       ],
       "Testnet Epoch": 1092,
       "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
@@ -6117,31 +6117,6 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
-      "Min Agave Versions": [
-        "v4.5.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "brooksprumo"
-      ],
-      "SIMDs": [
-        "0437"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0437-4: Set lamports per byte to 1322"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
       "Feature ID": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
@@ -6238,6 +6213,31 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0567: CU-optimized ATA program"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "brooksprumo"
+      ],
+      "SIMDs": [
+        "0437"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0437-4: Set lamports per byte to 1322"
     }
   ]
 }
