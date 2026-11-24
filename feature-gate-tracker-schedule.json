@@ -6061,12 +6061,10 @@
       ],
       "Testnet Epoch": 1094,
       "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
-    }
-  ],
-  "Pending Testnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1097,
       "Feature ID": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
       "Min Agave Versions": [
         "v4.1.0-beta.0"
@@ -6088,7 +6086,9 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs"
-    },
+    }
+  ],
+  "Pending Testnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,

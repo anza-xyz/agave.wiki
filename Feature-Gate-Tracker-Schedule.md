@@ -29,11 +29,11 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | SIMD-0599: Remove inactive stakes from stake delegations | RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg | v4.4.0-beta.0 | v26.10.0 |  | 1081 |  | 2501babe |
 | SIMD-0437-3: Set lamports per byte to 2575 | rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D | v4.3.0-rc.1 | v26.10.0 |  | 1093 |  | brooksprumo |
 | SIMD-0433: Loader V3 Set Program Data to ELF Length | EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy | v4.4.0-beta.0 | v26.10.0 |  | 1094 |  | buffalojoec |
+| SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | v4.1.0-beta.0 | v1.0 |  |  | 1097 | Lichtso |
 
 ### Pending Testnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
-| SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs | B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g | v4.1.0-beta.0 | v1.0 |  |  |  | Lichtso |
 | SIMD-0290: Relax block constraint requiring valid fee-payer | FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai | v4.5.0-beta.0 | v26.10.0 |  |  |  | 2501babe |
 | SIMD-0437-4: Set lamports per byte to 1322 | rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N | v4.5.0-beta.0 | v26.10.0 |  |  |  | brooksprumo |
 | SIMD-0529: big_integer mod_exp syscall | expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7 | v4.5.0-beta.0 | v26.11.0 |  |  |  | zz-sol |
