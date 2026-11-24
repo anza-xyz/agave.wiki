@@ -6142,6 +6142,31 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "zz-sol"
+      ],
+      "SIMDs": [
+        "0529"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0529: big_integer mod_exp syscall"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
