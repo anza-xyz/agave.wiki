@@ -5984,12 +5984,10 @@
       ],
       "Testnet Epoch": 1092,
       "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1218,
       "Feature ID": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
       "Min Agave Versions": [
         "v4.4.0-beta.0"
@@ -6011,7 +6009,9 @@
       ],
       "Testnet Epoch": 1081,
       "Title": "SIMD-0599: Remove inactive stakes from stake delegations"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": null,
