@@ -59,7 +59,7 @@ Shred version: 52352
 agave-ledger-tool create-snapshot \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
---hard-fork TBD \
+--hard-fork 470864757 \
 --hashes-per-tick sleep \
 --  470864757 $SNAPSHOTS_DIR
 ```
@@ -74,7 +74,7 @@ Shred version: ...
 The values should match the following
 
 ```
-Slot: TBD
+Slot: 470864757
 Hash TBD
 Shred version: TBD
 ```
@@ -86,7 +86,7 @@ Perform the following client specific configuration
 #### Agave
 Add these arguments to your validator startup script:
 
---wait-for-supermajority TBD \
+--wait-for-supermajority 470864757 \
 --expected-shred-version TBD \
 --expected-bank-hash TBD \
 
@@ -96,7 +96,7 @@ Add these arguments to your validator startup script:
 Remove any stale snapshots, then add these parameters into [consensus] section of the configuration file:
 ```
 expected_shred_version = TBD
-wait_for_supermajority_at_slot = TBD
+wait_for_supermajority_at_slot = 470864757
 wait_for_supermajority_with_bank_hash = "TBD"
 ```
 
@@ -104,11 +104,11 @@ wait_for_supermajority_with_bank_hash = "TBD"
 
 ### Step 6: Restart validator and wait for supermajority
 
-The restarted validator will load the snapshot for slot TBD and wait for 80% of stake to come online before resuming normal block production/validation.
+The restarted validator will load the snapshot for slot 470864757 and wait for 80% of stake to come online before resuming normal block production/validation.
 
 If running Agave, look for the following periodic log message to confirm the node is waiting:
 ```
-Waiting for 80% of activated stake at slot TBD to be in gossip...
+Waiting for 80% of activated stake at slot 470864757 to be in gossip...
 ```
 
 Stake participation can be tracked by running the following command:
