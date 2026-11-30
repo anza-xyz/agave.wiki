@@ -16,7 +16,7 @@ export SNAPSHOTS_DIR=<your-snapshots-path>
 
 The latest recommended software versions are as follows:
 - Agave: v4.5.0-rc.1
-- Firedancer: v26.10.6
+- Firedancer: v26.11.1
 
 ### Step 1: Stop the validator process if you have not already done so
 
