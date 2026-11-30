@@ -31,8 +31,8 @@ agave-ledger-tool blockstore latest-optimistic-slots \
 
 The expected output is:
 ```
-Slot: TBD
-Bank hash: TBD
+Slot: 470864757
+Bank hash: B33qbsmwXQmB9JXgqAikU6jcSNL7ZAX4rwg2GeJJ2L89
 ```
 
 ### Step 3: Create restart snapshot in 2 steps
@@ -43,13 +43,13 @@ agave-ledger-tool create-snapshot \
 --incremental \
 --ledger $LEDGER_DIR \
 --snapshots $SNAPSHOTS_DIR \
---  TBD $SNAPSHOTS_DIR
+--  470864757 $SNAPSHOTS_DIR
 ```
 
 The output should include this at (or near) the end:
 
 ```
-Successfully created snapshot for slot TBD, hash EuNFjT2f2qNjhBX1zvGTaezjkvnLopvJ5qSaHfStoPsw: ledger-snapshots/snapshot-TBD-XXXXX.tar.zst
+Successfully created snapshot for slot 470864757, hash TBD: ledger-snapshots/snapshot-470864757-XXXXX.tar.zst
 Shred version: TBD
 ```
 
@@ -61,7 +61,7 @@ agave-ledger-tool create-snapshot \
 --snapshots $SNAPSHOTS_DIR \
 --hard-fork TBD \
 --hashes-per-tick sleep \
---  TBD $SNAPSHOTS_DIR
+--  470864757 $SNAPSHOTS_DIR
 ```
 
 ### Step 4: Verify created snapshot
