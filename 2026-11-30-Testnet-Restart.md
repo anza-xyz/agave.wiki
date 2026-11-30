@@ -75,8 +75,8 @@ The values should match the following
 
 ```
 Slot: 470864758
-Hash TBD
-Shred version: TBD
+Hash DvrxZ13ieqpQBRBC9ChWxDsDwLg3fbRDZn9cDMiDnnSB
+Shred version: 35908
 ```
 
 ### Step 5: Update validator configuration
@@ -87,17 +87,17 @@ Perform the following client specific configuration
 Add these arguments to your validator startup script:
 
 --wait-for-supermajority 470864758 \
---expected-shred-version TBD \
---expected-bank-hash TBD \
+--expected-shred-version 35908 \
+--expected-bank-hash DvrxZ13ieqpQBRBC9ChWxDsDwLg3fbRDZn9cDMiDnnSB \
 
 
 #### Firedancer
 
 Remove any stale snapshots, then add these parameters into [consensus] section of the configuration file:
 ```
-expected_shred_version = TBD
+expected_shred_version = 35908
 wait_for_supermajority_at_slot = 470864758
-wait_for_supermajority_with_bank_hash = "TBD"
+wait_for_supermajority_with_bank_hash = "DvrxZ13ieqpQBRBC9ChWxDsDwLg3fbRDZn9cDMiDnnSB"
 ```
 
 **Important:** wait_for_vote_to_start_leader must be set to "auto" (the default)
