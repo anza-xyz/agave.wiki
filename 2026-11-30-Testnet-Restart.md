@@ -49,8 +49,8 @@ agave-ledger-tool create-snapshot \
 The output should include this at (or near) the end:
 
 ```
-Successfully created snapshot for slot 470864757, hash TBD: ledger-snapshots/snapshot-470864757-XXXXX.tar.zst
-Shred version: TBD
+Successfully created snapshot for slot 470864757, hash B33qbsmwXQmB9JXgqAikU6jcSNL7ZAX4rwg2GeJJ2L89: ledger-snapshots/snapshot-470864757-XXXXX.tar.zst
+Shred version: 52352
 ```
 
 2) Hard fork
