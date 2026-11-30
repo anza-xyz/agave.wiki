@@ -100,7 +100,7 @@ wait_for_supermajority_at_slot = 470864758
 wait_for_supermajority_with_bank_hash = "DvrxZ13ieqpQBRBC9ChWxDsDwLg3fbRDZn9cDMiDnnSB"
 ```
 
-**Important:** wait_for_vote_to_start_leader must be set to "auto" (the default)
+**Important:** remove wait_for_vote_to_start_leader from the configuration file
 
 ### Step 6: Restart validator and wait for supermajority
 
