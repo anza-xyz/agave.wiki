@@ -6238,6 +6238,81 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0437-4: Set lamports per byte to 1322"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "alexpyattaev"
+      ],
+      "SIMDs": [
+        "0504"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0504: Stricter shred validation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "7AzqUCKQjoCKhWDDHgEYkTY8iRwWtuuxHogcmx1UJzR8",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0607"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0607: Remove floating point from runtime inflation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "ddibiks7RHZR69QXYMCmk4EZNt6WckspTqEEWv6cS38",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "apfitzge"
+      ],
+      "SIMDs": [
+        "0550"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0550: Double disinflation rate"
     }
   ]
 }
