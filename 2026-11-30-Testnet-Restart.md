@@ -1,3 +1,9 @@
+
+## Edit
+As of 2026-12-01 05:00 UTC testnet is back online. The instructions below are no longer relevant. Nodes that haven't yet joined the cluster will need to update their shred version, download a snapshot, and start normally:
+
+    --expected-shred-version 35908 \
+
 ***
 
 ## Summary
