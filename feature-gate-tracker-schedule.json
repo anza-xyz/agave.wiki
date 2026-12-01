@@ -52,6 +52,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1099,
+      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": 981,
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5910,31 +5935,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1099,
-      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0449"
-      ],
-      "Testnet Epoch": 981,
-      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1092,
