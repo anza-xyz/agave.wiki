@@ -2,81 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1073,
-      "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.903.40004"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0460"
-      ],
-      "Testnet Epoch": 957,
-      "Title": "SIMD-0460: Virtual Address Space Adjustments"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1074,
-      "Feature ID": "CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE",
-      "Min Agave Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.903.40004"
-      ],
-      "Min Jito Versions": [
-        "v4.0.0-beta.0"
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        ""
-      ],
-      "Testnet Epoch": 958,
-      "Title": "Account Data Direct Mapping"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1099,
-      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "febo"
-      ],
-      "SIMDs": [
-        "0449"
-      ],
-      "Testnet Epoch": 981,
-      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -1721,6 +1646,56 @@
       ],
       "Testnet Epoch": 956,
       "Title": "SIMD-0459: Syscall Parameter Address Restrictions"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1073,
+      "Feature ID": "7VgiehxNxu53KdxgLspGQY8myE6f7UokaWa4jsGcaSz",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0460"
+      ],
+      "Testnet Epoch": 957,
+      "Title": "SIMD-0460: Virtual Address Space Adjustments"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1074,
+      "Feature ID": "CR3dVN2Yoo95Y96kLSTaziWDAQT2MNEpiWh5cqVq2pNE",
+      "Min Agave Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.903.40004"
+      ],
+      "Min Jito Versions": [
+        "v4.0.0-beta.0"
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        ""
+      ],
+      "Testnet Epoch": 958,
+      "Title": "Account Data Direct Mapping"
     },
     {
       "Description": null,
@@ -5612,6 +5587,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1099,
+      "Feature ID": "ptr9umikaeAS7ZBBp2fsfRhie16F1V2jCKA2y6gXNAK",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "febo"
+      ],
+      "SIMDs": [
+        "0449"
+      ],
+      "Testnet Epoch": 981,
+      "Title": "SIMD-0449: Direct Account Pointers in Program Input"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1065,
       "Feature ID": "STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk",
       "Min Agave Versions": [
@@ -6034,12 +6034,10 @@
       ],
       "Testnet Epoch": 1093,
       "Title": "SIMD-0437-3: Set lamports per byte to 2575"
-    }
-  ],
-  "Pending Devnet Activation": [
+    },
     {
       "Description": null,
-      "Devnet Epoch": null,
+      "Devnet Epoch": 1223,
       "Feature ID": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
       "Min Agave Versions": [
         "v4.4.0-beta.0"
@@ -6061,7 +6059,9 @@
       ],
       "Testnet Epoch": 1094,
       "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
-    },
+    }
+  ],
+  "Pending Devnet Activation": [
     {
       "Description": null,
       "Devnet Epoch": 1097,
