@@ -6117,6 +6117,31 @@
     {
       "Description": null,
       "Devnet Epoch": null,
+      "Feature ID": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+      "Min Agave Versions": [
+        "v4.5.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.11.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "alexpyattaev"
+      ],
+      "SIMDs": [
+        "0504"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0504: Stricter shred validation"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
       "Feature ID": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
@@ -6238,31 +6263,6 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0437-4: Set lamports per byte to 1322"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": null,
-      "Feature ID": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
-      "Min Agave Versions": [
-        "v4.5.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.11.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "alexpyattaev"
-      ],
-      "SIMDs": [
-        "0504"
-      ],
-      "Testnet Epoch": "",
-      "Title": "SIMD-0504: Stricter shred validation"
     },
     {
       "Description": null,
