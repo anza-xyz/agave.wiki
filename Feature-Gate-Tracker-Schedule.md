@@ -17,7 +17,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
-| SIMD-0512: SHA512 Syscall | s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh | v4.1.0-beta.0 | v1.0 |  | 977 | 1092 | deanmlittle |
 | SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set | turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5 | v4.4.0-beta.0 | v26.10.0 |  | 1092 | 1217 | alexpyattaev |
 | SIMD-0599: Remove inactive stakes from stake delegations | RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg | v4.4.0-beta.0 | v26.10.0 |  | 1081 | 1218 | 2501babe |
 | SIMD-0437-3: Set lamports per byte to 2575 | rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D | v4.3.0-rc.1 | v26.10.0 |  | 1093 | 1222 | brooksprumo |
