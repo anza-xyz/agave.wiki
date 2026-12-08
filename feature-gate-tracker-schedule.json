@@ -5960,6 +5960,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1218,
+      "Feature ID": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
+      "Min Agave Versions": [
+        "v4.4.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "2501babe"
+      ],
+      "SIMDs": [
+        "0599"
+      ],
+      "Testnet Epoch": 1081,
+      "Title": "SIMD-0599: Remove inactive stakes from stake delegations"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1202,
       "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
       "Min Agave Versions": [
@@ -5985,31 +6010,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1218,
-      "Feature ID": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
-      "Min Agave Versions": [
-        "v4.4.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "2501babe"
-      ],
-      "SIMDs": [
-        "0599"
-      ],
-      "Testnet Epoch": 1081,
-      "Title": "SIMD-0599: Remove inactive stakes from stake delegations"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1222,
