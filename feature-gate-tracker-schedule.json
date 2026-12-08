@@ -2,56 +2,6 @@
   "Fully Activated": [
     {
       "Description": null,
-      "Devnet Epoch": 1092,
-      "Feature ID": "s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "deanmlittle"
-      ],
-      "SIMDs": [
-        "0512"
-      ],
-      "Testnet Epoch": 977,
-      "Title": "SIMD-0512: SHA512 Syscall"
-    },
-    {
-      "Description": null,
-      "Devnet Epoch": 1217,
-      "Feature ID": "turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5",
-      "Min Agave Versions": [
-        "v4.4.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "alexpyattaev"
-      ],
-      "SIMDs": [
-        "0317"
-      ],
-      "Testnet Epoch": 1092,
-      "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
-    },
-    {
-      "Description": null,
       "Devnet Epoch": 502,
       "Feature ID": "3NKRSwpySNwD3TvP5pHnRmkAQRsdkXWRr1WaQh8p4PWX",
       "Min Agave Versions": [
@@ -5712,6 +5662,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1092,
+      "Feature ID": "s512oDwgx8hjMnaQjXfqqrZroVj4HvC6TkN3iSSWXCh",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "deanmlittle"
+      ],
+      "SIMDs": [
+        "0512"
+      ],
+      "Testnet Epoch": 977,
+      "Title": "SIMD-0512: SHA512 Syscall"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1132,
       "Feature ID": "BY4JhHLahVzS9ynfDz4exzGPbVXhFmJvEyMWsXbDBqME",
       "Min Agave Versions": [
@@ -5957,6 +5932,31 @@
       ],
       "Testnet Epoch": 1042,
       "Title": "SIMD-0326: Alpenglow: new consensus algorithm"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": 1217,
+      "Feature ID": "turbzzBJLGMJJikLvgCCJu9e1hTmfxwarrbLndYAsK5",
+      "Min Agave Versions": [
+        "v4.4.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "alexpyattaev"
+      ],
+      "SIMDs": [
+        "0317"
+      ],
+      "Testnet Epoch": 1092,
+      "Title": "SIMD-0317: Enforce the Merkle proof size of a fixed 32:32 FEC set"
     },
     {
       "Description": null,
