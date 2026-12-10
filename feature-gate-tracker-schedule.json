@@ -6116,9 +6116,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+      "Feature ID": "eQawdFmPYtusoXybbD8yMAh2rK7ZtaFseYYTfeEvzK5",
       "Min Agave Versions": [
-        "v4.5.0-beta.0"
+        "v4.5.0"
       ],
       "Min FD Versions": [
         "v26.11.0"
@@ -6166,7 +6166,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
+      "Feature ID": "9zGxwrbGA4BUxBPYFiwHWqGLG1D5W48SrT9V5PRBqMtv",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
       ],
@@ -6191,9 +6191,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u",
+      "Feature ID": "D7AQ88Bo1vGMrnWubZUe66MGHPdfH6irbSSrcCDrxA8C",
       "Min Agave Versions": [
-        "v4.5.0-beta.0"
+        "v4.5.0"
       ],
       "Min FD Versions": [
         "v26.11.0"
@@ -6241,7 +6241,7 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+      "Feature ID": "4FHGMQnBFgEQWE9YVqPQq1gdNUNJGWUC2xkHRgaiQGx6",
       "Min Agave Versions": [
         "v4.5.0-beta.0"
       ],
@@ -6266,9 +6266,9 @@
     {
       "Description": null,
       "Devnet Epoch": null,
-      "Feature ID": "7AzqUCKQjoCKhWDDHgEYkTY8iRwWtuuxHogcmx1UJzR8",
+      "Feature ID": "CJytyQPpbdLUwqyDHdDYxWK4p8opzVd1mXS1gP5NZgAX",
       "Min Agave Versions": [
-        "v4.5.0-beta.0"
+        "v4.5.0"
       ],
       "Min FD Versions": [
         "v26.11.0"
