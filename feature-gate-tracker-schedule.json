@@ -5735,6 +5735,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1224,
+      "Feature ID": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
+      "Min Agave Versions": [
+        "v4.1.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v1.0"
+      ],
+      "Min FRD Versions": [
+        "v0.1001.40101"
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "Lichtso"
+      ],
+      "SIMDs": [
+        "0500"
+      ],
+      "Testnet Epoch": 1097,
+      "Title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1140,
       "Feature ID": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
       "Min Agave Versions": [
@@ -6035,31 +6060,6 @@
     }
   ],
   "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1224,
-      "Feature ID": "B8JJXCy5amZyWG9r7EnUYLwzXSXTxG7GZ1qZ1qggo83g",
-      "Min Agave Versions": [
-        "v4.1.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v1.0"
-      ],
-      "Min FRD Versions": [
-        "v0.1001.40101"
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "Lichtso"
-      ],
-      "SIMDs": [
-        "0500"
-      ],
-      "Testnet Epoch": 1097,
-      "Title": "SIMD-0500: Disable deployment of SBPF v0, v1 and v2 programs"
-    },
     {
       "Description": null,
       "Devnet Epoch": 1223,
