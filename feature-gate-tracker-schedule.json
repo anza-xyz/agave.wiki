@@ -6035,6 +6035,31 @@
     },
     {
       "Description": null,
+      "Devnet Epoch": 1223,
+      "Feature ID": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
+      "Min Agave Versions": [
+        "v4.4.0-beta.0"
+      ],
+      "Min FD Versions": [
+        "v26.10.0"
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0433"
+      ],
+      "Testnet Epoch": 1094,
+      "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
+    },
+    {
+      "Description": null,
       "Devnet Epoch": 1202,
       "Feature ID": "8whkDenELnfwYLirBc4Wb4H2Z1z5K7tiykpdxJS7cWg1",
       "Min Agave Versions": [
@@ -6059,33 +6084,7 @@
       "Title": "Apply a minimum loaded data size to loader-v3 ProgramData accounts"
     }
   ],
-  "Pending Mainnet Beta Activation": [
-    {
-      "Description": null,
-      "Devnet Epoch": 1223,
-      "Feature ID": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
-      "Min Agave Versions": [
-        "v4.4.0-beta.0"
-      ],
-      "Min FD Versions": [
-        "v26.10.0"
-      ],
-      "Min FRD Versions": [
-        ""
-      ],
-      "Min Jito Versions": [
-        ""
-      ],
-      "Owners": [
-        "buffalojoec"
-      ],
-      "SIMDs": [
-        "0433"
-      ],
-      "Testnet Epoch": 1094,
-      "Title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
-    }
-  ],
+  "Pending Mainnet Beta Activation": [],
   "Pending Devnet Activation": [],
   "Pending Testnet Activation": [
     {

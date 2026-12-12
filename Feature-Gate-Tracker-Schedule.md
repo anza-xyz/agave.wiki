@@ -17,7 +17,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 ### Pending Mainnet Beta Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
 |-------------|-----|---------------|------------|--------------|---------|--------|-------|
-| SIMD-0433: Loader V3 Set Program Data to ELF Length | EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy | v4.4.0-beta.0 | v26.10.0 |  | 1094 | 1223 | buffalojoec |
 
 ### Pending Devnet Activation
 | Description | Key | Agave Version | FD Version | Jito Version | Testnet | Devnet | Owner |
