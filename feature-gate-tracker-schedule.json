@@ -6311,6 +6311,31 @@
       ],
       "Testnet Epoch": "",
       "Title": "SIMD-0550: Double disinflation rate"
+    },
+    {
+      "Description": null,
+      "Devnet Epoch": null,
+      "Feature ID": "646WmqJeuJ8HTPyt7dZ6nVsYPGm2ZtF7gC6K9WWdFtMY",
+      "Min Agave Versions": [
+        "v4.5.0"
+      ],
+      "Min FD Versions": [
+        ""
+      ],
+      "Min FRD Versions": [
+        ""
+      ],
+      "Min Jito Versions": [
+        ""
+      ],
+      "Owners": [
+        "buffalojoec"
+      ],
+      "SIMDs": [
+        "0685"
+      ],
+      "Testnet Epoch": "",
+      "Title": "SIMD-0685: Loader V3 Remove ExtendProgram"
     }
   ]
 }
