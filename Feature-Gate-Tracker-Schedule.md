@@ -32,6 +32,6 @@ The schedule is also available in machine readable format: https://raw.githubuse
 | SIMD-0690: Hash validation in Core BPF program migrations and upgrades | D7AQ88Bo1vGMrnWubZUe66MGHPdfH6irbSSrcCDrxA8C | v4.5.0 | v26.11.0 |  |  |  | buffalojoec |
 | SIMD-0567: CU-optimized ATA program | 7rRBtF8bufLcKdLQ4ZvGhtkSpxMXGs9EHSMavkkXAAqF | v4.5.0 | v26.11.0 |  |  |  | grod220 |
 | SIMD-0437-4: Set lamports per byte to 1322 | 4FHGMQnBFgEQWE9YVqPQq1gdNUNJGWUC2xkHRgaiQGx6 | v4.5.0 | v26.10.0 |  |  |  | brooksprumo |
-| SIMD-0607: Remove floating point from runtime inflation | CJytyQPpbdLUwqyDHdDYxWK4p8opzVd1mXS1gP5NZgAX | v4.5.0 | v26.11.0 |  |  |  | apfitzge |
-| SIMD-0550: Double disinflation rate | 3jcLEDNBGKmoMcr92WadR7ZWKHqX52im2V7vRrrStz7v | v4.5.0 | v26.11.0 |  |  |  | apfitzge |
+| SIMD-0607: Remove floating point from runtime inflation | CJytyQPpbdLUwqyDHdDYxWK4p8opzVd1mXS1gP5NZgAX | v4.5.0 | v26.12.1 |  |  |  | apfitzge |
+| SIMD-0550: Double disinflation rate | 3jcLEDNBGKmoMcr92WadR7ZWKHqX52im2V7vRrrStz7v | v4.5.0 | v26.12.1 |  |  |  | apfitzge |
 | SIMD-0685: Loader V3 Remove ExtendProgram | 646WmqJeuJ8HTPyt7dZ6nVsYPGm2ZtF7gC6K9WWdFtMY | v4.5.0 | v26.12.0 |  |  |  | buffalojoec |
